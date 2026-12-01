@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="artifact-type" content="tool">
   <meta name="design-style" content="sticker">
-  <title>영어 단어 듣기 퀴즈 — Day 01~05, 33~40</title>
+  <title>영어 단어 듣기 퀴즈 — Day 01~06, 33~40</title>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
   <style>
@@ -1460,10 +1460,10 @@
             <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
             <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
           </svg>
-          <span>Previous Check · Day 01–05, 33–40</span>
+          <span>Previous Check · Day 01–06, 33–40</span>
         </div>
         <h1 class="display">영단어 <em>듣기</em> 퀴즈</h1>
-        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day 01(성격), Day 02(사람 묘사), Day 03(감정), Day 04(직업), Day 05(의복), Day 33(우주), Day 34(에너지), Day 35(교육), Day 36(학교), Day 37(사회와 경제), Day 38(정치와 법률), Day 39(역사와 종교), Day 40(세계)의 390개 단어만 출제됩니다.</p>
+        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day 01(성격), Day 02(사람 묘사), Day 03(감정), Day 04(직업), Day 05(의복), Day 06(음식), Day 33(우주), Day 34(에너지), Day 35(교육), Day 36(학교), Day 37(사회와 경제), Day 38(정치와 법률), Day 39(역사와 종교), Day 40(세계)의 420개 단어만 출제됩니다.</p>
       </div>
 
       <nav class="segmented" aria-label="화면 전환">
@@ -1526,7 +1526,7 @@
         <div class="control-group">
           <span class="field-label">
             <span>출제 범위 (Day 선택)</span>
-            <span id="pool-size-label">390단어 선택됨</span>
+            <span id="pool-size-label">420단어 선택됨</span>
           </span>
           <div class="chip-row" id="day-filter-chips">
             <button type="button" class="chip selected" data-day="all" onclick="toggleDayFilter('all')">전체</button>
@@ -1535,6 +1535,7 @@
             <button type="button" class="chip selected" data-day="3" onclick="toggleDayFilter(3)">Day 03 감정</button>
             <button type="button" class="chip selected" data-day="4" onclick="toggleDayFilter(4)">Day 04 직업</button>
             <button type="button" class="chip selected" data-day="5" onclick="toggleDayFilter(5)">Day 05 의복</button>
+            <button type="button" class="chip selected" data-day="6" onclick="toggleDayFilter(6)">Day 06 음식</button>
             <button type="button" class="chip selected" data-day="33" onclick="toggleDayFilter(33)">Day 33 우주</button>
             <button type="button" class="chip selected" data-day="34" onclick="toggleDayFilter(34)">Day 34 에너지</button>
             <button type="button" class="chip selected" data-day="35" onclick="toggleDayFilter(35)">Day 35 교육</button>
@@ -1739,12 +1740,13 @@
         <div class="control-group" style="margin-bottom: 0;">
           <span class="field-label">단어장 필터</span>
           <div class="chip-row" id="wb-filter-chips">
-            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (390)</button>
+            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (420)</button>
             <button type="button" class="chip" data-wb="1" onclick="setWordbookFilter(1)">Day 01 성격</button>
             <button type="button" class="chip" data-wb="2" onclick="setWordbookFilter(2)">Day 02 사람 묘사</button>
             <button type="button" class="chip" data-wb="3" onclick="setWordbookFilter(3)">Day 03 감정</button>
             <button type="button" class="chip" data-wb="4" onclick="setWordbookFilter(4)">Day 04 직업</button>
             <button type="button" class="chip" data-wb="5" onclick="setWordbookFilter(5)">Day 05 의복</button>
+            <button type="button" class="chip" data-wb="6" onclick="setWordbookFilter(6)">Day 06 음식</button>
             <button type="button" class="chip" data-wb="33" onclick="setWordbookFilter(33)">Day 33 우주</button>
             <button type="button" class="chip" data-wb="34" onclick="setWordbookFilter(34)">Day 34 에너지</button>
             <button type="button" class="chip" data-wb="35" onclick="setWordbookFilter(35)">Day 35 교육</button>
@@ -1773,12 +1775,12 @@
       <div id="wb-grid" class="card-grid"></div>
       <div id="wb-empty-state" class="empty-state hidden">
         <p style="font-weight: 700; margin: 0;" id="wb-empty-msg">표시할 단어가 없습니다.</p>
-        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 390단어 보기</button>
+        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 420단어 보기</button>
       </div>
     </section>
 
     <footer class="source-footer">
-      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World) 총 390개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
+      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 06 Food · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World) 총 420개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
     </footer>
   </div>
 
@@ -2220,7 +2222,37 @@
       { id: 387, day: 5, topic: `Clothes`, topicKr: `의복`, word: `athletic shoes`, speakText: `athletic shoes`, pos: `명사`, meaning: `운동화`, accept: [`운동화`, `스포츠신발`, `스니커즈`], hint: `달리기나 체육 활동을 할 때 편하게 신도록 만든 신발입니다.` },
       { id: 388, day: 5, topic: `Clothes`, topicKr: `의복`, word: `put on`, speakText: `put on`, pos: `숙어/표현`, meaning: `~을 입다, 신다, 쓰다`, accept: [`~을 입다`, `~을 신다`, `~을 쓰다`, `입다`, `신다`, `쓰다`, `착용하다`, `끼다`], hint: `옷을 입거나 신발을 신고 모자·안경 등을 몸에 걸치는 동작을 나타내는 표현입니다.` },
       { id: 389, day: 5, topic: `Clothes`, topicKr: `의복`, word: `try on`, speakText: `try on`, pos: `숙어/표현`, meaning: `~을 입어 보다, 신어 보다`, accept: [`~을 입어 보다`, `~을 입어보다`, `~을 신어 보다`, `~을 신어보다`, `입어보다`, `신어보다`, `써보다`, `시착하다`], hint: `옷이나 신발이 몸에 잘 맞는지 확인하기 위해 시험 삼아 착용해 보는 표현입니다.` },
-      { id: 390, day: 5, topic: `Clothes`, topicKr: `의복`, word: `take off`, speakText: `take off`, pos: `숙어/표현`, meaning: `~을 벗다, 이륙하다`, accept: [`~을 벗다`, `벗다`, `이륙하다`, `떼다`], hint: `입고 있던 옷이나 신발을 벗거나, 비행기가 땅에서 하늘로 날아오르는 뜻입니다.` }
+      { id: 390, day: 5, topic: `Clothes`, topicKr: `의복`, word: `take off`, speakText: `take off`, pos: `숙어/표현`, meaning: `~을 벗다, 이륙하다`, accept: [`~을 벗다`, `벗다`, `이륙하다`, `떼다`], hint: `입고 있던 옷이나 신발을 벗거나, 비행기가 땅에서 하늘로 날아오르는 뜻입니다.` },
+      { id: 391, day: 6, topic: `Food`, topicKr: `음식`, word: `butter`, speakText: `butter`, pos: `명사`, meaning: `버터`, accept: [`버터`], hint: `우유의 지방을 굳혀 만든 고소한 유제품으로 빵에 발라 먹거나 요리에 씁니다.` },
+      { id: 392, day: 6, topic: `Food`, topicKr: `음식`, word: `bread`, speakText: `bread`, pos: `명사`, meaning: `빵`, accept: [`빵`, `식빵`], hint: `밀가루 반죽을 오븐에 구워 만든 대표적인 주식 음식입니다.` },
+      { id: 393, day: 6, topic: `Food`, topicKr: `음식`, word: `jam`, speakText: `jam`, pos: `명사`, meaning: `잼`, accept: [`잼`, `과일잼`], hint: `과일을 설탕과 함께 달콤하게 졸여 빵에 발라 먹는 음식입니다.` },
+      { id: 394, day: 6, topic: `Food`, topicKr: `음식`, word: `meat`, speakText: `meat`, pos: `명사`, meaning: `고기, 육류`, accept: [`고기`, `육류`, `살코기`], hint: `소, 돼지, 닭 등 동물의 살을 식용으로 일컫는 말입니다.` },
+      { id: 395, day: 6, topic: `Food`, topicKr: `음식`, word: `sugar`, speakText: `sugar`, pos: `명사`, meaning: `설탕`, accept: [`설탕`], hint: `단맛을 내기 위해 음식이나 음료에 넣는 하얀 가루나 결정입니다.` },
+      { id: 396, day: 6, topic: `Food`, topicKr: `음식`, word: `salt`, speakText: `salt`, pos: `명사`, meaning: `소금`, accept: [`소금`], hint: `짠맛을 내고 음식을 간할 때 쓰는 기본 조미료입니다.` },
+      { id: 397, day: 6, topic: `Food`, topicKr: `음식`, word: `soup`, speakText: `soup`, pos: `명사`, meaning: `수프, 국`, accept: [`수프`, `스프`, `국`, `탕`], hint: `채소나 고기 등을 넣고 물이나 육수와 함께 끓인 국물 요리입니다.` },
+      { id: 398, day: 6, topic: `Food`, topicKr: `음식`, word: `fish`, speakText: `fish`, pos: `명사`, meaning: `물고기, 생선`, accept: [`물고기`, `생선`, `어류`], hint: `물속에 사는 물고기나 음식 재료로 먹는 생선을 뜻합니다.` },
+      { id: 399, day: 6, topic: `Food`, topicKr: `음식`, word: `grab`, speakText: `grab`, pos: `동사`, meaning: `붙잡다, 움켜잡다, 급히 먹다`, accept: [`붙잡다`, `움켜잡다`, `잡다`, `급히먹다`, `~을 붙잡다`, `~을 움켜잡다`, `간단히먹다`], hint: `손으로 재빨리 꽉 잡거나, 바쁜 중에 음식을 간단히 급하게 먹는 뜻입니다.` },
+      { id: 400, day: 6, topic: `Food`, topicKr: `음식`, word: `beef`, speakText: `beef`, pos: `명사`, meaning: `쇠고기, 소고기`, accept: [`쇠고기`, `소고기`, `비프`], hint: `소의 고기를 가리키는 명사입니다.` },
+      { id: 401, day: 6, topic: `Food`, topicKr: `음식`, word: `steak`, speakText: `steak`, pos: `명사`, meaning: `스테이크`, accept: [`스테이크`], hint: `두툼하게 썬 소고기나 생선 등을 팬이나 그릴에 구운 요리입니다.` },
+      { id: 402, day: 6, topic: `Food`, topicKr: `음식`, word: `pork`, speakText: `pork`, pos: `명사`, meaning: `돼지고기`, accept: [`돼지고기`, `돈육`], hint: `돼지의 고기를 가리키는 명사입니다.` },
+      { id: 403, day: 6, topic: `Food`, topicKr: `음식`, word: `pepper`, speakText: `pepper`, pos: `명사`, meaning: `후추, 고추, 피망`, accept: [`후추`, `고추`, `피망`, `후춧가루`], hint: `매콤한 향신료인 후추나 채소인 고추·피망을 가리킵니다.` },
+      { id: 404, day: 6, topic: `Food`, topicKr: `음식`, word: `diet`, speakText: `diet`, pos: `명사/동사`, meaning: `식단, 식이 요법, 다이어트`, accept: [`식단`, `식이요법`, `다이어트`, `음식물`, `다이어트하다`, `체중조절`], hint: `평소 먹는 음식의 구성이나 건강·체중 조절을 위한 식사 제한을 뜻합니다.` },
+      { id: 405, day: 6, topic: `Food`, topicKr: `음식`, word: `snack`, speakText: `snack`, pos: `명사`, meaning: `간식, 스낵, 가벼운 식사`, accept: [`간식`, `스낵`, `과자`, `가벼운식사`], hint: `끼니 사이에 배고픔을 달래기 위해 가볍게 먹는 음식이나 과자입니다.` },
+      { id: 406, day: 6, topic: `Food`, topicKr: `음식`, word: `egg`, speakText: `egg`, pos: `명사`, meaning: `달걀, 계란, 알`, accept: [`달걀`, `계란`, `알`], hint: `닭이나 새가 낳은 알로 요리 재료로 널리 쓰입니다.` },
+      { id: 407, day: 6, topic: `Food`, topicKr: `음식`, word: `rice`, speakText: `rice`, pos: `명사`, meaning: `쌀, 밥, 벼`, accept: [`쌀`, `밥`, `벼`], hint: `논에서 자라는 곡식인 쌀이나 그것을 지은 밥을 뜻합니다.` },
+      { id: 408, day: 6, topic: `Food`, topicKr: `음식`, word: `flour`, speakText: `flour`, pos: `명사`, meaning: `밀가루`, accept: [`밀가루`, `곡물가루`], hint: `밀 등의 곡식을 곱게 빻아 빵이나 면을 만들 때 쓰는 하얀 가루입니다.` },
+      { id: 409, day: 6, topic: `Food`, topicKr: `음식`, word: `honey`, speakText: `honey`, pos: `명사`, meaning: `꿀, 여보`, accept: [`꿀`, `벌꿀`, `여보`, `자기야`], hint: `벌이 꽃에서 모아 만든 달콤한 액체이며, 다정한 호칭으로도 쓰입니다.` },
+      { id: 410, day: 6, topic: `Food`, topicKr: `음식`, word: `mustard`, speakText: `mustard`, pos: `명사`, meaning: `겨자, 머스터드`, accept: [`겨자`, `머스터드`, `머스타드`, `겨자소스`], hint: `노란빛을 띠며 톡 쏘는 매운맛이 나는 양념 소스입니다.` },
+      { id: 411, day: 6, topic: `Food`, topicKr: `음식`, word: `noodle`, speakText: `noodle`, pos: `명사`, meaning: `국수, 면`, accept: [`국수`, `면`, `라면`, `면류`], hint: `밀가루나 쌀가루 반죽을 가늘고 길게 뽑아 만든 면 요리입니다.` },
+      { id: 412, day: 6, topic: `Food`, topicKr: `음식`, word: `pickle`, speakText: `pickle`, pos: `명사`, meaning: `피클, 절임`, accept: [`피클`, `절임`, `오이피클`, `채소절임`], hint: `오이 등의 채소를 식초와 소금물 등에 새콤하게 절여 만든 반찬입니다.` },
+      { id: 413, day: 6, topic: `Food`, topicKr: `음식`, word: `stew`, speakText: `stew`, pos: `명사/동사`, meaning: `스튜, 찌개, 푹 끓이다`, accept: [`스튜`, `찌개`, `푹끓이다`, `조림`, `찜`], hint: `고기와 채소를 넣고 걸쭉해질 때까지 약한 불에서 뭉근히 끓인 요리입니다.` },
+      { id: 414, day: 6, topic: `Food`, topicKr: `음식`, word: `cereal`, speakText: `cereal`, pos: `명사`, meaning: `시리얼, 곡물`, accept: [`시리얼`, `곡물`, `곡류`], hint: `우유에 말아 아침 식사로 자주 먹는 바삭한 곡물 가공식품이나 곡식을 말합니다.` },
+      { id: 415, day: 6, topic: `Food`, topicKr: `음식`, word: `meal`, speakText: `meal`, pos: `명사`, meaning: `식사, 끼니`, accept: [`식사`, `끼니`, `한끼`], hint: `아침, 점심, 저녁처럼 일정한 시간에 먹는 밥과 음식 한 끼를 가리킵니다.` },
+      { id: 416, day: 6, topic: `Food`, topicKr: `음식`, word: `side dish`, speakText: `side dish`, pos: `명사`, meaning: `반찬, 곁들이는 요리`, accept: [`반찬`, `곁들이는요리`, `사이드메뉴`, `사이드디시`, `밑반찬`], hint: `주된 요리와 함께 작은 접시에 곁들여 먹는 음식입니다.` },
+      { id: 417, day: 6, topic: `Food`, topicKr: `음식`, word: `appetizer`, speakText: `appetizer`, pos: `명사`, meaning: `전채 요리, 애피타이저`, accept: [`전채요리`, `전채`, `애피타이저`, `에피타이저`, `식전요리`], hint: `식욕을 돋우기 위해 주요리 전에 가볍게 먼저 나오는 음식입니다.` },
+      { id: 418, day: 6, topic: `Food`, topicKr: `음식`, word: `powder`, speakText: `powder`, pos: `명사`, meaning: `가루, 분말`, accept: [`가루`, `분말`, `파우더`], hint: `고체를 곱게 부수거나 갈아 만든 미세한 가루 형태를 뜻합니다.` },
+      { id: 419, day: 6, topic: `Food`, topicKr: `음식`, word: `set the table`, speakText: `set the table`, pos: `숙어/표현`, meaning: `식탁을 차리다, 상을 차리다`, accept: [`식탁을차리다`, `상을차리다`, `밥상을차리다`, `상차리다`, `식탁차리다`], hint: `식사 전에 식탁 위에 접시와 수저, 음식을 가지런히 놓아 준비하는 표현입니다.` },
+      { id: 420, day: 6, topic: `Food`, topicKr: `음식`, word: `eat out`, speakText: `eat out`, pos: `숙어/표현`, meaning: `외식하다`, accept: [`외식하다`, `밖에서먹다`, `외식`], hint: `집에서 밥을 해 먹지 않고 식당 등 밖에 나가서 식사한다는 뜻의 표현입니다.` }
     ];
 
     const DAY_INFO = {
@@ -2229,6 +2261,7 @@
       3: { en: `Emotions`, kr: `감정` },
       4: { en: `Jobs`, kr: `직업` },
       5: { en: `Clothes`, kr: `의복` },
+      6: { en: `Food`, kr: `음식` },
       33: { en: `Space`, kr: `우주` },
       34: { en: `Energy`, kr: `에너지` },
       35: { en: `Education`, kr: `교육` },
