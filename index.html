@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="artifact-type" content="tool">
   <meta name="design-style" content="sticker">
-  <title>영어 단어 듣기 퀴즈 — Day 01~06, 33~40</title>
+  <title>영어 단어 듣기 퀴즈 — Day 01~07, 33~40 · Lesson 1</title>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
   <style>
@@ -387,6 +387,73 @@
     #day-filter-chips [data-day="all"],
     #chip-mistakes-only {
       grid-column: 1 / -1;
+    }
+
+    #day-filter-chips .chip-group-heading {
+      grid-column: 1 / -1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.76rem;
+      font-weight: 800;
+      color: var(--muted);
+      margin-top: 0.35rem;
+      padding-top: 0.45rem;
+      border-top: 1px dashed var(--outline-variant);
+    }
+
+    #day-filter-chips .chip-lesson-wide {
+      grid-column: 1 / -1;
+    }
+
+    .lesson-form {
+      display: grid;
+      gap: var(--space-md);
+    }
+
+    .lesson-fields-grid {
+      display: grid;
+      gap: var(--space-sm);
+    }
+
+    .lesson-prompt-meaning {
+      font-size: clamp(1.35rem, 3vw, 1.85rem);
+      font-weight: 800;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+      text-align: center;
+      margin-top: 0.25rem;
+    }
+
+    .lesson-mic-box {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+      padding: 0.65rem 0.9rem;
+      border-radius: var(--radius-md);
+      background: var(--surface-soft);
+      border: 1.5px dashed var(--outline-variant);
+    }
+
+    .lesson-mic-btn.listening {
+      background: var(--err);
+      color: #fff;
+      border-color: var(--err);
+    }
+
+    .lesson-mic-status {
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .lesson-mic-status.pass {
+      color: var(--ok);
+    }
+
+    .lesson-mic-status.fail {
+      color: var(--err);
     }
 
     #count-chips {
@@ -1460,10 +1527,10 @@
             <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
             <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
           </svg>
-          <span>Previous Check · Day 01–06, 33–40</span>
+          <span>Previous Check (Day 01–07, 33–40) · Lesson 1</span>
         </div>
         <h1 class="display">영단어 <em>듣기</em> 퀴즈</h1>
-        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day 01(성격), Day 02(사람 묘사), Day 03(감정), Day 04(직업), Day 05(의복), Day 06(음식), Day 33(우주), Day 34(에너지), Day 35(교육), Day 36(학교), Day 37(사회와 경제), Day 38(정치와 법률), Day 39(역사와 종교), Day 40(세계)의 420개 단어만 출제됩니다.</p>
+        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day(01~07, 33~40 · 450단어)와 Lesson(Lesson 1 Color Me Healthy · 15단어) 총 465개 단어를 따로 또는 함께 선택해 테스트할 수 있습니다. Lesson은 발음·뜻 랜덤 출제와 스펠링 테스트를 지원합니다.</p>
       </div>
 
       <nav class="segmented" aria-label="화면 전환">
@@ -1525,17 +1592,21 @@
 
         <div class="control-group">
           <span class="field-label">
-            <span>출제 범위 (Day 선택)</span>
-            <span id="pool-size-label">420단어 선택됨</span>
+            <span>출제 범위 (Day / Lesson 선택)</span>
+            <span id="pool-size-label">465단어 선택됨</span>
           </span>
           <div class="chip-row" id="day-filter-chips">
-            <button type="button" class="chip selected" data-day="all" onclick="toggleDayFilter('all')">전체</button>
+            <button type="button" class="chip selected" data-day="all" onclick="toggleDayFilter('all')">전체 (Day + Lesson)</button>
+            <button type="button" class="chip" data-day="group-day" onclick="toggleDayFilter('group-day')">Day 전체</button>
+            <button type="button" class="chip" data-day="group-lesson" onclick="toggleDayFilter('group-lesson')">Lesson 전체</button>
+            <div class="chip-group-heading"><span>Day</span><span>450단어</span></div>
             <button type="button" class="chip selected" data-day="1" onclick="toggleDayFilter(1)">Day 01 성격</button>
             <button type="button" class="chip selected" data-day="2" onclick="toggleDayFilter(2)">Day 02 사람 묘사</button>
             <button type="button" class="chip selected" data-day="3" onclick="toggleDayFilter(3)">Day 03 감정</button>
             <button type="button" class="chip selected" data-day="4" onclick="toggleDayFilter(4)">Day 04 직업</button>
             <button type="button" class="chip selected" data-day="5" onclick="toggleDayFilter(5)">Day 05 의복</button>
             <button type="button" class="chip selected" data-day="6" onclick="toggleDayFilter(6)">Day 06 음식</button>
+            <button type="button" class="chip selected" data-day="7" onclick="toggleDayFilter(7)">Day 07 요리</button>
             <button type="button" class="chip selected" data-day="33" onclick="toggleDayFilter(33)">Day 33 우주</button>
             <button type="button" class="chip selected" data-day="34" onclick="toggleDayFilter(34)">Day 34 에너지</button>
             <button type="button" class="chip selected" data-day="35" onclick="toggleDayFilter(35)">Day 35 교육</button>
@@ -1544,6 +1615,8 @@
             <button type="button" class="chip selected" data-day="38" onclick="toggleDayFilter(38)">Day 38 정치·법률</button>
             <button type="button" class="chip selected" data-day="39" onclick="toggleDayFilter(39)">Day 39 역사·종교</button>
             <button type="button" class="chip selected" data-day="40" onclick="toggleDayFilter(40)">Day 40 세계</button>
+            <div class="chip-group-heading"><span>Lesson</span><span>15단어</span></div>
+            <button type="button" class="chip selected chip-lesson-wide" data-day="101" onclick="toggleDayFilter(101)">Lesson 1 · Color Me Healthy (15)</button>
             <button type="button" class="chip" id="chip-mistakes-only" data-day="mistakes" onclick="toggleDayFilter('mistakes')">오답만 복습</button>
           </div>
         </div>
@@ -1613,6 +1686,7 @@
             <div class="badge-group">
               <span class="badge badge-pink" id="q-day-badge">Day 33 · 우주</span>
               <span class="badge badge-grape" id="q-pos-badge">명사</span>
+              <span class="badge badge-pos hidden" id="q-lesson-mode-badge"></span>
               <span class="badge badge-sky" id="q-streak-badge">연속 정답 0</span>
             </div>
             <button type="button" class="btn btn-quiet" onclick="finishQuizEarly()">지금 결과 보기</button>
@@ -1642,6 +1716,7 @@
 
             <div class="word-reveal-box">
               <div id="masked-word-prompt" class="masked-prompt">소리를 듣고 알맞은 한국어 뜻을 선택하세요</div>
+              <div id="lesson-meaning-prompt" class="lesson-prompt-meaning hidden"></div>
               <div id="revealed-word-text" class="english-word-display hidden"></div>
             </div>
 
@@ -1674,16 +1749,43 @@
             </div>
           </form>
 
+          <!-- Lesson Spelling / Meaning / Pronunciation Container -->
+          <form id="lesson-container" class="lesson-form hidden" onsubmit="submitLessonAnswer(event)">
+            <div id="lesson-pronunciation-box" class="lesson-mic-box hidden">
+              <button type="button" id="lesson-mic-btn" class="btn btn-soft lesson-mic-btn" onclick="startLessonPronunciationTest()">
+                <span>🎤 마이크로 영어 발음 테스트</span>
+              </button>
+              <span id="lesson-mic-status" class="lesson-mic-status">버튼을 눌러 영어 단어를 직접 말해보세요 (선택)</span>
+            </div>
+
+            <div class="lesson-fields-grid">
+              <div id="lesson-meaning-field" class="typing-input-wrap hidden">
+                <label class="field-label" for="lesson-meaning-input">한국어 뜻 입력</label>
+                <input type="text" id="lesson-meaning-input" class="input-pill" autocomplete="off" placeholder="예: 혜택, 수박, 개선하다">
+              </div>
+
+              <div class="typing-input-wrap">
+                <label class="field-label" for="lesson-spelling-input">영어 스펠링 입력</label>
+                <input type="text" id="lesson-spelling-input" class="input-pill" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="예: benefit">
+              </div>
+            </div>
+
+            <div class="typing-row">
+              <button type="submit" id="lesson-submit-btn" class="btn btn-primary">정답 확인</button>
+              <button type="button" id="lesson-skip-btn" class="btn btn-quiet" onclick="skipLessonQuestion()">잘 모르겠어요 (정답 확인)</button>
+            </div>
+          </form>
+
           <!-- Instant Feedback Panel -->
           <div id="feedback-panel" class="feedback-panel hidden">
             <div class="feedback-header">
               <span class="feedback-status" id="feedback-status-text"></span>
-              <button type="button" class="btn btn-soft" onclick="speakCurrentWord()">
+              <button type="button" class="btn btn-soft" onclick="speakCurrentEnglishWord()">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
                   <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
                 </svg>
-                <span>다시 듣기</span>
+                <span>영어 발음 듣기</span>
               </button>
             </div>
 
@@ -1740,13 +1842,16 @@
         <div class="control-group" style="margin-bottom: 0;">
           <span class="field-label">단어장 필터</span>
           <div class="chip-row" id="wb-filter-chips">
-            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (420)</button>
+            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (465)</button>
+            <button type="button" class="chip" data-wb="group-day" onclick="setWordbookFilter('group-day')">Day 전체 (450)</button>
+            <button type="button" class="chip" data-wb="group-lesson" onclick="setWordbookFilter('group-lesson')">Lesson 전체 (15)</button>
             <button type="button" class="chip" data-wb="1" onclick="setWordbookFilter(1)">Day 01 성격</button>
             <button type="button" class="chip" data-wb="2" onclick="setWordbookFilter(2)">Day 02 사람 묘사</button>
             <button type="button" class="chip" data-wb="3" onclick="setWordbookFilter(3)">Day 03 감정</button>
             <button type="button" class="chip" data-wb="4" onclick="setWordbookFilter(4)">Day 04 직업</button>
             <button type="button" class="chip" data-wb="5" onclick="setWordbookFilter(5)">Day 05 의복</button>
             <button type="button" class="chip" data-wb="6" onclick="setWordbookFilter(6)">Day 06 음식</button>
+            <button type="button" class="chip" data-wb="7" onclick="setWordbookFilter(7)">Day 07 요리</button>
             <button type="button" class="chip" data-wb="33" onclick="setWordbookFilter(33)">Day 33 우주</button>
             <button type="button" class="chip" data-wb="34" onclick="setWordbookFilter(34)">Day 34 에너지</button>
             <button type="button" class="chip" data-wb="35" onclick="setWordbookFilter(35)">Day 35 교육</button>
@@ -1755,6 +1860,7 @@
             <button type="button" class="chip" data-wb="38" onclick="setWordbookFilter(38)">Day 38 정치·법률</button>
             <button type="button" class="chip" data-wb="39" onclick="setWordbookFilter(39)">Day 39 역사·종교</button>
             <button type="button" class="chip" data-wb="40" onclick="setWordbookFilter(40)">Day 40 세계</button>
+            <button type="button" class="chip" data-wb="101" onclick="setWordbookFilter(101)">Lesson 1 Color Me Healthy</button>
             <button type="button" class="chip" data-wb="mistakes" onclick="setWordbookFilter('mistakes')">오답 노트</button>
           </div>
         </div>
@@ -1775,12 +1881,12 @@
       <div id="wb-grid" class="card-grid"></div>
       <div id="wb-empty-state" class="empty-state hidden">
         <p style="font-weight: 700; margin: 0;" id="wb-empty-msg">표시할 단어가 없습니다.</p>
-        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 420단어 보기</button>
+        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 465단어 보기</button>
       </div>
     </section>
 
     <footer class="source-footer">
-      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 06 Food · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World) 총 420개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
+      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 06 Food · Day 07 Cooking · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World · 450단어) &amp; Lesson 1 Color Me Healthy (15단어) 총 465개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
     </footer>
   </div>
 
@@ -2252,7 +2358,52 @@
       { id: 417, day: 6, topic: `Food`, topicKr: `음식`, word: `appetizer`, speakText: `appetizer`, pos: `명사`, meaning: `전채 요리, 애피타이저`, accept: [`전채요리`, `전채`, `애피타이저`, `에피타이저`, `식전요리`], hint: `식욕을 돋우기 위해 주요리 전에 가볍게 먼저 나오는 음식입니다.` },
       { id: 418, day: 6, topic: `Food`, topicKr: `음식`, word: `powder`, speakText: `powder`, pos: `명사`, meaning: `가루, 분말`, accept: [`가루`, `분말`, `파우더`], hint: `고체를 곱게 부수거나 갈아 만든 미세한 가루 형태를 뜻합니다.` },
       { id: 419, day: 6, topic: `Food`, topicKr: `음식`, word: `set the table`, speakText: `set the table`, pos: `숙어/표현`, meaning: `식탁을 차리다, 상을 차리다`, accept: [`식탁을차리다`, `상을차리다`, `밥상을차리다`, `상차리다`, `식탁차리다`], hint: `식사 전에 식탁 위에 접시와 수저, 음식을 가지런히 놓아 준비하는 표현입니다.` },
-      { id: 420, day: 6, topic: `Food`, topicKr: `음식`, word: `eat out`, speakText: `eat out`, pos: `숙어/표현`, meaning: `외식하다`, accept: [`외식하다`, `밖에서먹다`, `외식`], hint: `집에서 밥을 해 먹지 않고 식당 등 밖에 나가서 식사한다는 뜻의 표현입니다.` }
+      { id: 420, day: 6, topic: `Food`, topicKr: `음식`, word: `eat out`, speakText: `eat out`, pos: `숙어/표현`, meaning: `외식하다`, accept: [`외식하다`, `밖에서먹다`, `외식`], hint: `집에서 밥을 해 먹지 않고 식당 등 밖에 나가서 식사한다는 뜻의 표현입니다.` },
+      { id: 421, day: 7, topic: `Cooking`, topicKr: `요리`, word: `bake`, speakText: `bake`, pos: `동사`, meaning: `굽다, 빵을 굽다`, accept: [`굽다`, `빵을굽다`, `오븐에굽다`], hint: `오븐의 뜨거운 열기로 빵이나 케이크, 과자 등을 구워 내는 조리법입니다.` },
+      { id: 422, day: 7, topic: `Cooking`, topicKr: `요리`, word: `fry`, speakText: `fry`, pos: `동사`, meaning: `기름에 튀기다, 볶다`, accept: [`튀기다`, `볶다`, `기름에튀기다`, `프라이하다`, `굽다`], hint: `달군 프라이팬이나 끓는 기름에 식재료를 넣고 튀기거나 볶는 뜻입니다.` },
+      { id: 423, day: 7, topic: `Cooking`, topicKr: `요리`, word: `boil`, speakText: `boil`, pos: `동사`, meaning: `끓이다, 끓다, 삶다`, accept: [`끓이다`, `끓다`, `삶다`], hint: `물이나 국물이 거품이 오를 정도로 뜨겁게 끓거나 달걀·채소 등을 삶는 동작입니다.` },
+      { id: 424, day: 7, topic: `Cooking`, topicKr: `요리`, word: `glass`, speakText: `glass`, pos: `명사`, meaning: `유리, 유리잔, 컵`, accept: [`유리`, `유리잔`, `컵`, `잔`, `안경`], hint: `투명하고 단단한 물질인 유리나 물·주스를 담아 마시는 유리컵을 뜻합니다.` },
+      { id: 425, day: 7, topic: `Cooking`, topicKr: `요리`, word: `knife`, speakText: `knife`, pos: `명사`, meaning: `칼, 나이프`, accept: [`칼`, `나이프`, `식칼`], hint: `채소나 고기 등 음식을 자르거나 썰 때 쓰는 날카로운 조리 도구입니다.` },
+      { id: 426, day: 7, topic: `Cooking`, topicKr: `요리`, word: `basket`, speakText: `basket`, pos: `명사`, meaning: `바구니`, accept: [`바구니`, `장바구니`], hint: `과일이나 빵, 식재료 등을 담아 두거나 옮길 때 쓰는 그릇 모양의 용기입니다.` },
+      { id: 427, day: 7, topic: `Cooking`, topicKr: `요리`, word: `chop`, speakText: `chop`, pos: `동사`, meaning: `잘게 썰다, 다지다, 자르다`, accept: [`잘게썰다`, `다지다`, `썰다`, `자르다`, `토막내다`], hint: `칼로 양파나 채소 등을 톡톡 내려쳐서 작은 조각으로 썰거나 다지는 동작입니다.` },
+      { id: 428, day: 7, topic: `Cooking`, topicKr: `요리`, word: `lid`, speakText: `lid`, pos: `명사`, meaning: `뚜껑`, accept: [`뚜껑`, `덮개`], hint: `냄비나 병, 상자 등의 위쪽 입구를 덮어 닫는 뚜껑을 가리킵니다.` },
+      { id: 429, day: 7, topic: `Cooking`, topicKr: `요리`, word: `handle`, speakText: `handle`, pos: `명사/동사`, meaning: `손잡이, 다루다, 처리하다`, accept: [`손잡이`, `다루다`, `처리하다`, `취급하다`, `핸들`], hint: `냄비나 칼 등을 손으로 잡는 부분인 손잡이, 또는 어떤 일이나 물건을 다루는 뜻입니다.` },
+      { id: 430, day: 7, topic: `Cooking`, topicKr: `요리`, word: `pour`, speakText: `pour`, pos: `동사`, meaning: `붓다, 따르다, 쏟아지다`, accept: [`붓다`, `따르다`, `쏟아지다`, `부어주다`], hint: `물이나 우유 같은 액체를 컵이나 그릇에 흘려 붓거나 따르는 동작입니다.` },
+      { id: 431, day: 7, topic: `Cooking`, topicKr: `요리`, word: `roll`, speakText: `roll`, pos: `동사/명사`, meaning: `굴리다, 밀다, 말다, 빵`, accept: [`굴리다`, `굴러가다`, `밀다`, `말다`, `두루마리`, `롤빵`], hint: `반죽을 밀대로 밀어 펴거나 김밥처럼 돌돌 말아 둥글게 만드는 것을 뜻합니다.` },
+      { id: 432, day: 7, topic: `Cooking`, topicKr: `요리`, word: `slice`, speakText: `slice`, pos: `동사/명사`, meaning: `얇게 썰다, 조각, 한 장`, accept: [`얇게썰다`, `썰다`, `조각`, `한조각`, `한장`, `슬라이스`], hint: `빵이나 치즈, 고기 등을 납작하고 얇게 자르거나 그렇게 썬 한 조각을 말합니다.` },
+      { id: 433, day: 7, topic: `Cooking`, topicKr: `요리`, word: `refrigerator`, speakText: `refrigerator`, pos: `명사`, meaning: `냉장고`, accept: [`냉장고`], hint: `음식과 식재료가 상하지 않도록 차갑게 보관하는 주방 가전제품입니다.` },
+      { id: 434, day: 7, topic: `Cooking`, topicKr: `요리`, word: `pot`, speakText: `pot`, pos: `명사`, meaning: `냄비, 솥, 단지`, accept: [`냄비`, `솥`, `단지`, `항아리`, `화분`], hint: `국이나 찌개를 끓일 때 쓰는 깊고 둥근 조리 기구입니다.` },
+      { id: 435, day: 7, topic: `Cooking`, topicKr: `요리`, word: `bowl`, speakText: `bowl`, pos: `명사`, meaning: `사발, 그릇, 공깃그릇`, accept: [`사발`, `그릇`, `공깃그릇`, `볼`, `대접`], hint: `국이나 밥, 샐러드 등을 담을 수 있게 속이 오목하게 파인 그릇입니다.` },
+      { id: 436, day: 7, topic: `Cooking`, topicKr: `요리`, word: `plate`, speakText: `plate`, pos: `명사`, meaning: `접시`, accept: [`접시`, `그릇`, `플레이트`], hint: `음식을 담아 식탁에 내어놓는 납작하고 둥근 그릇입니다.` },
+      { id: 437, day: 7, topic: `Cooking`, topicKr: `요리`, word: `tray`, speakText: `tray`, pos: `명사`, meaning: `쟁반`, accept: [`쟁반`, `트레이`, `식판`], hint: `여러 그릇이나 컵을 위에 올려놓고 한 번에 옮길 때 쓰는 받침판입니다.` },
+      { id: 438, day: 7, topic: `Cooking`, topicKr: `요리`, word: `jar`, speakText: `jar`, pos: `명사`, meaning: `병, 단지, 항아리`, accept: [`병`, `유리병`, `단지`, `항아리`], hint: `잼이나 피클, 양념 등을 넣어 뚜껑을 닫아 보관하는 입구가 넓은 병입니다.` },
+      { id: 439, day: 7, topic: `Cooking`, topicKr: `요리`, word: `pan`, speakText: `pan`, pos: `명사`, meaning: `냄비, 프라이팬`, accept: [`냄비`, `프라이팬`, `팬`], hint: `손잡이가 길고 바닥이 평평해서 음식을 굽거나 볶는 데 쓰는 조리 기구입니다.` },
+      { id: 440, day: 7, topic: `Cooking`, topicKr: `요리`, word: `beat`, speakText: `beat`, pos: `동사`, meaning: `휘젓다, 두드리다, 이기다`, accept: [`휘젓다`, `세게젓다`, `두드리다`, `치다`, `이기다`, `때리다`], hint: `달걀이나 크림이 잘 섞이도록 거품기 등으로 빠르게 휘저어 푸는 동작입니다.` },
+      { id: 441, day: 7, topic: `Cooking`, topicKr: `요리`, word: `steam`, speakText: `steam`, pos: `명사/동사`, meaning: `증기, 수증기, 찌다`, accept: [`증기`, `수증기`, `김`, `찌다`, `찜하다`], hint: `물이 끓을 때 올라오는 뜨거운 김이나, 그 김을 이용해 음식을 익히는 조리법입니다.` },
+      { id: 442, day: 7, topic: `Cooking`, topicKr: `요리`, word: `scoop`, speakText: `scoop`, pos: `동사/명사`, meaning: `퍼내다, 뜨다, 국자`, accept: [`퍼내다`, `뜨다`, `퍼올리다`, `국자`, `스쿱`, `주걱`], hint: `아이스크림이나 가루, 국물 등을 둥글게 퍼 올리는 도구나 그 동작입니다.` },
+      { id: 443, day: 7, topic: `Cooking`, topicKr: `요리`, word: `grill`, speakText: `grill`, pos: `동사/명사`, meaning: `석쇠에 굽다, 그릴, 석쇠`, accept: [`석쇠에굽다`, `굽다`, `그릴`, `석쇠`, `불판`], hint: `직화 불 위의 석쇠에 고기나 채소를 올려놓고 굽는 조리 기구 또는 방법입니다.` },
+      { id: 444, day: 7, topic: `Cooking`, topicKr: `요리`, word: `kettle`, speakText: `kettle`, pos: `명사`, meaning: `주전자`, accept: [`주전자`, `물주전자`, `전기포트`], hint: `차나 커피를 마시기 위해 물을 담아 끓일 때 쓰는 주전자입니다.` },
+      { id: 445, day: 7, topic: `Cooking`, topicKr: `요리`, word: `opener`, speakText: `opener`, pos: `명사`, meaning: `병따개, 캔 따개, 여는 도구`, accept: [`병따개`, `캔따개`, `따개`, `오프너`, `여는도구`], hint: `병뚜껑이나 통조림 캔을 쉽게 열 수 있도록 만든 도구입니다.` },
+      { id: 446, day: 7, topic: `Cooking`, topicKr: `요리`, word: `cabinet`, speakText: `cabinet`, pos: `명사`, meaning: `찬장, 수납장, 캐비닛`, accept: [`찬장`, `수납장`, `캐비닛`, `장롱`, `내각`], hint: `그릇이나 조미료, 주방 용품 등을 깔끔하게 넣어 보관하는 문 달린 장입니다.` },
+      { id: 447, day: 7, topic: `Cooking`, topicKr: `요리`, word: `recipe`, speakText: `recipe`, pos: `명사`, meaning: `조리법, 요리법, 레시피`, accept: [`조리법`, `요리법`, `레시피`, `비결`], hint: `어떤 음식을 만드는 데 필요한 재료와 순서를 자세히 적어 놓은 설명서입니다.` },
+      { id: 448, day: 7, topic: `Cooking`, topicKr: `요리`, word: `blender`, speakText: `blender`, pos: `명사`, meaning: `믹서기, 블렌더`, accept: [`믹서기`, `믹서`, `블렌더`, `분쇄기`], hint: `과일이나 채소를 칼날로 곱게 갈아 주스나 소스를 만드는 전기 주방 기구입니다.` },
+      { id: 449, day: 7, topic: `Cooking`, topicKr: `요리`, word: `be used for`, speakText: `be used for`, pos: `숙어/표현`, meaning: `~에 사용되다, ~하는 데 쓰이다`, accept: [`~에 사용되다`, `~하는 데 쓰이다`, `~에 쓰이다`, `~을 위해 사용되다`, `사용되다`, `쓰이다`, `이용되다`], hint: `특정 도구나 재료가 어떤 목적이나 용도로 활용되는지 설명할 때 쓰는 표현입니다.` },
+      { id: 450, day: 7, topic: `Cooking`, topicKr: `요리`, word: `keep on ~ing`, speakText: `keep on doing`, pos: `숙어/표현`, meaning: `계속해서 ~하다, 계속 ~하다`, accept: [`계속해서 ~하다`, `계속 ~하다`, `계속하다`, `계속해서하다`, `이어서하다`], hint: `하던 동작이나 일을 멈추지 않고 연이어 계속 진행할 때 쓰는 표현입니다.` },
+      { id: 451, day: 101, topic: `Color Me Healthy`, topicKr: `건강한 식습관`, word: `benefit`, speakText: `benefit`, pos: `명사`, meaning: `혜택, 이득`, accept: [`혜택`, `이득`, `이익`, `이점`], hint: `영영 풀이: a good or helpful thing — 좋거나 도움이 되는 것.` },
+      { id: 452, day: 101, topic: `Color Me Healthy`, topicKr: `건강한 식습관`, word: `watermelon`, speakText: `watermelon`, pos: `명사`, meaning: `수박`, accept: [`수박`], hint: `영영 풀이: a round fruit that is green on the outside and red on the inside — 겉은 초록색이고 속은 빨간 둥근 과일.` },
+      { id: 453, day: 101, topic: `Color Me Healthy`, topicKr: `건강한 식습관`, word: `heart`, speakText: `heart`, pos: `명사`, meaning: `심장`, accept: [`심장`, `마음`, `가슴`], hint: `영영 풀이: the body part in charge of pumping blood throughout the body — 온몸으로 피를 뿜어내는 신체 기관.` },
+      { id: 454, day: 101, topic: `Color Me Healthy`, topicKr: `건강한 식습관`, word: `improve`, speakText: `improve`, pos: `동사`, meaning: `개선하다, 향상시키다`, accept: [`개선하다`, `향상시키다`, `나아지다`, `발전시키다`, `개선되다`], hint: `영영 풀이: to become better — 더 나아지거나 좋아지게 만드는 것.` },
+      { id: 455, day: 101, topic: `Color Me Healthy`, topicKr: `건강한 식습관`, word: `skin`, speakText: `skin`, pos: `명사`, meaning: `피부`, accept: [`피부`, `살갗`, `껍질`], hint: `영영 풀이: the layer that covers the whole body — 온몸을 덮고 있는 바깥 층.` },
+      { id: 456, day: 101, topic: `Color Me Healthy`, topicKr: `건강한 식습관`, word: `glow`, speakText: `glow`, pos: `동사`, meaning: `빛나다`, accept: [`빛나다`, `빛을내다`, `환하게빛나다`, `은은히빛나다`], hint: `영영 풀이: to be bright — 환하고 생기 있게 빛나는 모습.` },
+      { id: 457, day: 101, topic: `Color Me Healthy`, topicKr: `건강한 식습관`, word: `tangerine`, speakText: `tangerine`, pos: `명사`, meaning: `귤`, accept: [`귤`, `감귤`, `밀감`], hint: `영영 풀이: a small orange fruit — 작고 주황빛을 띠는 과일.` },
+      { id: 458, day: 101, topic: `Color Me Healthy`, topicKr: `건강한 식습관`, word: `repair`, speakText: `repair`, pos: `동사`, meaning: `고치다`, accept: [`고치다`, `수리하다`, `회복시키다`, `복구하다`], hint: `영영 풀이: to fix something — 망가지거나 손상된 것을 고치고 회복시키는 것.` },
+      { id: 459, day: 101, topic: `Color Me Healthy`, topicKr: `건강한 식습관`, word: `cell`, speakText: `cell`, pos: `명사`, meaning: `세포`, accept: [`세포`], hint: `영영 풀이: the smallest living thing — 생명체를 이루는 가장 작은 기본 단위.` },
+      { id: 460, day: 101, topic: `Color Me Healthy`, topicKr: `건강한 식습관`, word: `liver`, speakText: `liver`, pos: `명사`, meaning: `간`, accept: [`간`, `간장`], hint: `영영 풀이: the body part with several important jobs, such as cleaning one's blood and storing one's energy — 피를 정화하고 에너지를 저장하는 중요한 기관.` },
+      { id: 461, day: 101, topic: `Color Me Healthy`, topicKr: `건강한 식습관`, word: `bone`, speakText: `bone`, pos: `명사`, meaning: `뼈`, accept: [`뼈`, `뼈대`], hint: `영영 풀이: hard pieces in the body that form the skeleton of a person/animal — 사람이나 동물의 골격을 이루는 단단한 부분.` },
+      { id: 462, day: 101, topic: `Color Me Healthy`, topicKr: `건강한 식습관`, word: `blood`, speakText: `blood`, pos: `명사`, meaning: `피`, accept: [`피`, `혈액`], hint: `영영 풀이: the red fluid that travels throughout the body to bring oxygen and take away waste — 산소를 운반하고 노폐물을 내보내며 온몸을 도는 붉은 액체.` },
+      { id: 463, day: 101, topic: `Color Me Healthy`, topicKr: `건강한 식습관`, word: `remember`, speakText: `remember`, pos: `동사`, meaning: `기억하다`, accept: [`기억하다`, `생각해내다`, `떠올리다`], hint: `영영 풀이: to think of something again — 지나간 일이나 알고 있던 내용을 다시 떠올리는 것.` },
+      { id: 464, day: 101, topic: `Color Me Healthy`, topicKr: `건강한 식습관`, word: `pear`, speakText: `pear`, pos: `명사`, meaning: `배`, accept: [`배`, `서양배`], hint: `영영 풀이: a fruit that is green/brown on the outside and white on the inside — 겉은 초록빛·갈색이고 속은 하얀 과일.` },
+      { id: 465, day: 101, topic: `Color Me Healthy`, topicKr: `건강한 식습관`, word: `important`, speakText: `important`, pos: `형용사`, meaning: `중요한`, accept: [`중요한`, `중대한`, `소중한`], hint: `영영 풀이: having a lot of meaning or value — 큰 의미나 가치를 지닌 상태.` }
     ];
 
     const DAY_INFO = {
@@ -2262,6 +2413,7 @@
       4: { en: `Jobs`, kr: `직업` },
       5: { en: `Clothes`, kr: `의복` },
       6: { en: `Food`, kr: `음식` },
+      7: { en: `Cooking`, kr: `요리` },
       33: { en: `Space`, kr: `우주` },
       34: { en: `Energy`, kr: `에너지` },
       35: { en: `Education`, kr: `교육` },
@@ -2269,9 +2421,69 @@
       37: { en: `Society & Economy`, kr: `사회와 경제` },
       38: { en: `Politics & Law`, kr: `정치와 법률` },
       39: { en: `History & Religion`, kr: `역사와 종교` },
-      40: { en: `The World`, kr: `세계` }
+      40: { en: `The World`, kr: `세계` },
+      101: { en: `Color Me Healthy`, kr: `Color Me Healthy`, group: `lesson`, label: `Lesson 1` }
     };
     const ALL_DAYS = Object.keys(DAY_INFO).map(Number);
+    const DAY_GROUP_IDS = ALL_DAYS.filter(d => (DAY_INFO[d].group || `day`) === `day`);
+    const LESSON_GROUP_IDS = ALL_DAYS.filter(d => DAY_INFO[d].group === `lesson`);
+
+    function isLessonQuestion(w) {
+      return Boolean(w && DAY_INFO[w.day] && DAY_INFO[w.day].group === `lesson`);
+    }
+
+    function normalizeEnglishSpelling(str) {
+      if (!str) return ``;
+      return String(str).trim().toLowerCase().replace(/\s+/g, ` `);
+    }
+
+    function isSpellingMatch(userInput, wordObj) {
+      const norm = normalizeEnglishSpelling(userInput);
+      if (!norm || !wordObj) return false;
+      return norm === normalizeEnglishSpelling(wordObj.word) || norm === normalizeEnglishSpelling(wordObj.speakText);
+    }
+
+    function formatMaskedSpellingHint(word) {
+      const words = String(word || ``).trim().split(/\s+/);
+      const masked = words.map(part => {
+        if (part.length <= 1) return part;
+        return part[0] + ` ` + `_`.repeat(part.length - 1).split(``).join(` `);
+      }).join(`   `);
+      const letterCount = String(word || ``).replace(/\s+/g, ``).length;
+      return `${masked} (${letterCount}글자)`;
+    }
+
+    function getUnitLabel(dayId) {
+      const info = DAY_INFO[dayId];
+      return info && info.label ? info.label : `Day ${dayId}`;
+    }
+
+    function formatUnitBadge(w) {
+      const info = DAY_INFO[w.day];
+      const lbl = getUnitLabel(w.day);
+      if (info && info.group === `lesson`) {
+        return `${lbl} · ${w.topic}`;
+      }
+      return `${lbl} · ${w.topicKr} (${w.topic})`;
+    }
+
+    function formatUnitCompact(w) {
+      const info = DAY_INFO[w.day];
+      const lbl = getUnitLabel(w.day);
+      if (info && info.group === `lesson`) {
+        return `${lbl} · ${w.topic}`;
+      }
+      return `${lbl} · ${w.topicKr}`;
+    }
+
+    function formatDaysBadgeList(daysArr) {
+      const dayNums = daysArr.filter(d => !(DAY_INFO[d] && DAY_INFO[d].group === `lesson`));
+      const lessonLabels = daysArr.filter(d => DAY_INFO[d] && DAY_INFO[d].group === `lesson`).map(d => getUnitLabel(d));
+      const parts = [];
+      if (dayNums.length > 0) parts.push(`Day ${dayNums.join(`, `)}`);
+      if (lessonLabels.length > 0) parts.push(lessonLabels.join(`, `));
+      return parts.join(` · `);
+    }
 
     // App State
     let appState = {
@@ -2768,10 +2980,169 @@
       }
     }
 
+    function speakKoreanText(text, isHeroBtn) {
+      if (!ttsSupported || !text) return;
+      try {
+        window.speechSynthesis.cancel();
+        const utter = new SpeechSynthesisUtterance(text);
+        const voices = window.speechSynthesis.getVoices() || [];
+        const koPool = voices.filter(v => /^ko\b/i.test((v.lang || ``).trim()) || /korean/i.test(v.name || ``));
+        const pickedKo = koPool.find(v => HIGH_QUALITY_VOICE_RE.test(v.name)) || koPool[0] || null;
+        if (pickedKo) {
+          utter.voice = pickedKo;
+          utter.lang = pickedKo.lang || `ko-KR`;
+        } else {
+          utter.lang = `ko-KR`;
+        }
+        utter.rate = 1.0;
+        utter.pitch = 1.0;
+
+        const heroBtn = document.getElementById(`speak-hero-btn`);
+        const btnText = document.getElementById(`speak-btn-text`);
+
+        utter.onstart = function () {
+          if (isHeroBtn && heroBtn) {
+            heroBtn.classList.add(`speaking`);
+            if (btnText) btnText.textContent = `뜻 재생 중…`;
+          }
+        };
+        utter.onend = function () {
+          if (heroBtn) {
+            heroBtn.classList.remove(`speaking`);
+            if (btnText) btnText.textContent = `뜻 다시 듣기`;
+          }
+        };
+        utter.onerror = function () {
+          if (heroBtn) {
+            heroBtn.classList.remove(`speaking`);
+            if (btnText) btnText.textContent = `한국어 뜻 듣기`;
+          }
+        };
+
+        window.speechSynthesis.speak(utter);
+      } catch (e) {
+        // Fail gracefully
+      }
+    }
+
     function speakCurrentWord() {
       const q = quizSession.questions[quizSession.currentIndex];
       if (!q) return;
+      if (isLessonQuestion(q) && quizSession.currentLessonMode === `meaning` && !quizSession.answeredCurrent) {
+        speakKoreanText(q.meaning, true);
+        return;
+      }
       speakText(q.speakText, true);
+    }
+
+    function speakCurrentEnglishWord() {
+      const q = quizSession.questions[quizSession.currentIndex];
+      if (!q) return;
+      speakText(q.speakText, false);
+    }
+
+    const SpeechRecCtor = window.SpeechRecognition || window.webkitSpeechRecognition || null;
+    let activeRecognition = null;
+
+    function stopActiveRecognition() {
+      if (activeRecognition) {
+        try {
+          activeRecognition.abort();
+        } catch (e) {
+          // Ignore
+        }
+        activeRecognition = null;
+      }
+    }
+
+    function startLessonPronunciationTest() {
+      const q = quizSession.questions[quizSession.currentIndex];
+      const micBtn = document.getElementById(`lesson-mic-btn`);
+      const micStatus = document.getElementById(`lesson-mic-status`);
+      if (!q || quizSession.answeredCurrent) return;
+
+      if (!SpeechRecCtor) {
+        if (micStatus) {
+          micStatus.className = `lesson-mic-status`;
+          micStatus.textContent = `현재 브라우저에서는 마이크 음성 인식을 지원하지 않습니다. 스펠링만 입력해 제출해도 됩니다.`;
+        }
+        return;
+      }
+
+      stopActiveRecognition();
+      if (ttsSupported) window.speechSynthesis.cancel();
+
+      try {
+        const rec = new SpeechRecCtor();
+        activeRecognition = rec;
+        rec.lang = `en-US`;
+        rec.interimResults = false;
+        rec.maxAlternatives = 5;
+
+        if (micBtn) {
+          micBtn.classList.add(`listening`);
+          const sp = micBtn.querySelector(`span`);
+          if (sp) sp.textContent = `🎤 듣는 중… 영어로 말하세요`;
+        }
+        if (micStatus) {
+          micStatus.className = `lesson-mic-status`;
+          micStatus.textContent = `"${q.meaning}"에 해당하는 영어 단어를 말해보세요…`;
+        }
+
+        rec.onresult = function (event) {
+          const alts = [];
+          if (event.results && event.results[0]) {
+            for (let i = 0; i < event.results[0].length; i++) {
+              alts.push(event.results[0][i].transcript);
+            }
+          }
+          const primary = alts[0] || ``;
+          const targetNorm = normalizeEnglishSpelling(q.word);
+          const speakNorm = normalizeEnglishSpelling(q.speakText);
+          const matched = alts.some(t => {
+            const tn = normalizeEnglishSpelling(t);
+            return tn === targetNorm || tn === speakNorm;
+          });
+
+          quizSession.currentPronunciationPassed = matched;
+          quizSession.currentPronunciationText = primary;
+
+          if (micStatus) {
+            if (matched) {
+              micStatus.className = `lesson-mic-status pass`;
+              micStatus.textContent = `발음 인식 통과! ("${primary}")`;
+            } else {
+              micStatus.className = `lesson-mic-status fail`;
+              micStatus.textContent = `인식된 발음: "${primary}" — 다시 말하거나 아래에 스펠링을 입력하세요.`;
+            }
+          }
+        };
+
+        rec.onerror = function (ev) {
+          if (ev && ev.error === `aborted`) return;
+          if (micStatus) {
+            micStatus.className = `lesson-mic-status`;
+            micStatus.textContent = `음성을 인식하지 못했습니다. 다시 시도하거나 스펠링을 입력하세요.`;
+          }
+        };
+
+        rec.onend = function () {
+          activeRecognition = null;
+          if (micBtn) {
+            micBtn.classList.remove(`listening`);
+            const sp = micBtn.querySelector(`span`);
+            if (sp) sp.textContent = `🎤 마이크로 영어 발음 테스트`;
+          }
+        };
+
+        rec.start();
+      } catch (err) {
+        activeRecognition = null;
+        if (micStatus) {
+          micStatus.className = `lesson-mic-status`;
+          micStatus.textContent = `마이크를 시작할 수 없습니다. 아래에 스펠링을 입력하세요.`;
+        }
+      }
     }
 
     // ==================== Setup & Filters ====================
@@ -2791,11 +3162,17 @@
 
       // Day filter chips
       const allSelected = !appState.mistakesOnly && appState.selectedDays.length === ALL_DAYS.length;
+      const onlyDayGroupSelected = !appState.mistakesOnly && appState.selectedDays.length === DAY_GROUP_IDS.length && DAY_GROUP_IDS.every(d => appState.selectedDays.includes(d));
+      const onlyLessonGroupSelected = !appState.mistakesOnly && appState.selectedDays.length === LESSON_GROUP_IDS.length && LESSON_GROUP_IDS.every(d => appState.selectedDays.includes(d));
       const dayChips = document.querySelectorAll(`#day-filter-chips .chip`);
       dayChips.forEach(chip => {
         const val = chip.dataset.day;
         if (val === `all`) {
           chip.classList.toggle(`selected`, allSelected);
+        } else if (val === `group-day`) {
+          chip.classList.toggle(`selected`, onlyDayGroupSelected);
+        } else if (val === `group-lesson`) {
+          chip.classList.toggle(`selected`, onlyLessonGroupSelected);
         } else if (val === `mistakes`) {
           const count = appState.stats.mistakeIds.length;
           chip.disabled = count === 0;
@@ -2863,6 +3240,14 @@
         const allSelected = !appState.mistakesOnly && appState.selectedDays.length === ALL_DAYS.length;
         appState.mistakesOnly = false;
         appState.selectedDays = allSelected ? [] : ALL_DAYS.slice();
+      } else if (day === `group-day`) {
+        const onlyDay = !appState.mistakesOnly && appState.selectedDays.length === DAY_GROUP_IDS.length && DAY_GROUP_IDS.every(d => appState.selectedDays.includes(d));
+        appState.mistakesOnly = false;
+        appState.selectedDays = onlyDay ? [] : DAY_GROUP_IDS.slice();
+      } else if (day === `group-lesson`) {
+        const onlyLesson = !appState.mistakesOnly && appState.selectedDays.length === LESSON_GROUP_IDS.length && LESSON_GROUP_IDS.every(d => appState.selectedDays.includes(d));
+        appState.mistakesOnly = false;
+        appState.selectedDays = onlyLesson ? [] : LESSON_GROUP_IDS.slice();
       } else {
         appState.mistakesOnly = false;
         const idx = appState.selectedDays.indexOf(day);
@@ -2972,6 +3357,7 @@
     }
 
     function startNewQuiz(customWordList) {
+      stopActiveRecognition();
       let pool = Array.isArray(customWordList) ? customWordList.slice() : getFilteredPool();
       if (pool.length === 0) {
         if (appState.mistakesOnly) {
@@ -2994,20 +3380,26 @@
 
           const dayBadge = document.getElementById(`q-day-badge`);
           const posBadge = document.getElementById(`q-pos-badge`);
+          const lessonModeBadge = document.getElementById(`q-lesson-mode-badge`);
           const progText = document.getElementById(`q-progress-text`);
           const masked = document.getElementById(`masked-word-prompt`);
+          const lessonPrompt = document.getElementById(`lesson-meaning-prompt`);
           const revealed = document.getElementById(`revealed-word-text`);
           const choiceContainer = document.getElementById(`choice-container`);
+          const lessonContainer = document.getElementById(`lesson-container`);
           const fbPanel = document.getElementById(`feedback-panel`);
           if (dayBadge) dayBadge.textContent = `출제 범위 미선택`;
-          if (posBadge) posBadge.textContent = `Day 선택 대기`;
+          if (posBadge) posBadge.textContent = `선택 대기`;
+          if (lessonModeBadge) lessonModeBadge.classList.add(`hidden`);
           if (progText) progText.textContent = `문제 0 / 0`;
           if (masked) {
-            masked.textContent = `왼쪽 '출제 범위'에서 공부할 Day를 선택해 주세요`;
+            masked.textContent = `왼쪽 '출제 범위'에서 공부할 Day 또는 Lesson을 선택해 주세요`;
             masked.classList.remove(`hidden`);
           }
+          if (lessonPrompt) lessonPrompt.classList.add(`hidden`);
           if (revealed) revealed.classList.add(`hidden`);
           if (choiceContainer) choiceContainer.innerHTML = ``;
+          if (lessonContainer) lessonContainer.classList.add(`hidden`);
           if (fbPanel) fbPanel.classList.add(`hidden`);
           return;
         }
@@ -3015,9 +3407,27 @@
 
       const shuffled = shuffleArray(pool);
       const limit = appState.questionCount === `all` ? shuffled.length : Math.min(Number(appState.questionCount) || 20, shuffled.length);
+      const selectedQuestions = shuffled.slice(0, limit);
+
+      const lessonCount = selectedQuestions.filter(isLessonQuestion).length;
+      const poolModes = [];
+      const half = Math.floor(lessonCount / 2);
+      for (let i = 0; i < half; i++) {
+        poolModes.push(`meaning`, `audio`);
+      }
+      if (lessonCount % 2 === 1) {
+        poolModes.push(Math.random() < 0.5 ? `meaning` : `audio`);
+      }
+      const shuffledLessonModes = shuffleArray(poolModes);
+      let lIdx = 0;
+      const lessonModes = selectedQuestions.map(w => (isLessonQuestion(w) ? shuffledLessonModes[lIdx++] : null));
 
       quizSession = {
-        questions: shuffled.slice(0, limit),
+        questions: selectedQuestions,
+        lessonModes: lessonModes,
+        currentLessonMode: null,
+        currentPronunciationPassed: false,
+        currentPronunciationText: ``,
         currentIndex: 0,
         score: 0,
         streak: 0,
@@ -3037,23 +3447,41 @@
     }
 
     function renderCurrentQuestion(shouldAutoSpeak) {
+      stopActiveRecognition();
       const q = quizSession.questions[quizSession.currentIndex];
       if (!q) return;
 
       const total = quizSession.questions.length;
       const idx = quizSession.currentIndex;
 
+      const lessonQ = isLessonQuestion(q);
+      const lMode = lessonQ
+        ? ((quizSession.lessonModes && quizSession.lessonModes[idx]) || (Math.random() < 0.5 ? `meaning` : `audio`))
+        : null;
+      quizSession.currentLessonMode = lMode;
+      quizSession.currentPronunciationPassed = false;
+      quizSession.currentPronunciationText = ``;
+
       // Badges & Progress
       const dayBadge = document.getElementById(`q-day-badge`);
       const posBadge = document.getElementById(`q-pos-badge`);
+      const lessonModeBadge = document.getElementById(`q-lesson-mode-badge`);
       const streakBadge = document.getElementById(`q-streak-badge`);
       const progText = document.getElementById(`q-progress-text`);
       const scoreLive = document.getElementById(`q-score-live`);
       const progBar = document.getElementById(`q-progress-bar`);
       const progFill = document.getElementById(`q-progress-fill`);
 
-      if (dayBadge) dayBadge.textContent = `Day ${q.day} · ${q.topicKr} (${q.topic})`;
+      if (dayBadge) dayBadge.textContent = formatUnitBadge(q);
       if (posBadge) posBadge.textContent = q.pos;
+      if (lessonModeBadge) {
+        if (lessonQ) {
+          lessonModeBadge.textContent = lMode === `meaning` ? `랜덤: 뜻 → 발음·스펠링` : `랜덤: 발음 → 뜻·스펠링`;
+          lessonModeBadge.classList.remove(`hidden`);
+        } else {
+          lessonModeBadge.classList.add(`hidden`);
+        }
+      }
       if (streakBadge) streakBadge.textContent = `연속 정답 ${quizSession.streak}`;
       if (progText) progText.textContent = `문제 ${idx + 1} / ${total}`;
       if (scoreLive) scoreLive.textContent = `현재 점수 ${quizSession.score}점`;
@@ -3075,57 +3503,117 @@
       // Render Answer Controls
       const choiceContainer = document.getElementById(`choice-container`);
       const typingContainer = document.getElementById(`typing-container`);
+      const lessonContainer = document.getElementById(`lesson-container`);
+      const lessonMeaningPrompt = document.getElementById(`lesson-meaning-prompt`);
       const shortcutNote = document.getElementById(`shortcut-note`);
+      const btnText = document.getElementById(`speak-btn-text`);
 
-      if (appState.answerMode === `choice`) {
-        if (choiceContainer) choiceContainer.classList.remove(`hidden`);
-        if (typingContainer) typingContainer.classList.add(`hidden`);
-        if (shortcutNote) shortcutNote.textContent = `단축키: Space(다시 듣기) · 1~4(선택) · Enter(다음)`;
-
-        const options = buildChoicesForWord(q);
-        quizSession.currentOptions = options;
-
-        if (choiceContainer) {
-          choiceContainer.innerHTML = ``;
-          options.forEach((opt, i) => {
-            const btn = document.createElement(`button`);
-            btn.type = `button`;
-            btn.className = `option-btn`;
-            btn.dataset.optionId = String(opt.id);
-            btn.onclick = function () { selectChoiceOption(opt.id); };
-
-            const numSpan = document.createElement(`span`);
-            numSpan.className = `option-num`;
-            numSpan.textContent = String(i + 1);
-
-            const txtSpan = document.createElement(`span`);
-            txtSpan.className = `option-text`;
-            txtSpan.textContent = opt.meaning;
-
-            btn.appendChild(numSpan);
-            btn.appendChild(txtSpan);
-            choiceContainer.appendChild(btn);
-          });
-        }
-      } else {
+      if (lessonQ) {
         if (choiceContainer) choiceContainer.classList.add(`hidden`);
-        if (typingContainer) typingContainer.classList.remove(`hidden`);
-        if (shortcutNote) shortcutNote.textContent = `뜻을 입력하고 Enter로 확인하세요`;
+        if (typingContainer) typingContainer.classList.add(`hidden`);
+        if (lessonContainer) lessonContainer.classList.remove(`hidden`);
 
-        const input = document.getElementById(`typing-answer-input`);
-        const submitBtn = document.getElementById(`typing-submit-btn`);
-        const skipBtn = document.getElementById(`typing-skip-btn`);
-        if (input) {
-          input.value = ``;
-          input.disabled = false;
-          setTimeout(() => input.focus(), 60);
+        const pronBox = document.getElementById(`lesson-pronunciation-box`);
+        const micBtn = document.getElementById(`lesson-mic-btn`);
+        const micStatus = document.getElementById(`lesson-mic-status`);
+        const meaningField = document.getElementById(`lesson-meaning-field`);
+        const meaningInput = document.getElementById(`lesson-meaning-input`);
+        const spellingInput = document.getElementById(`lesson-spelling-input`);
+        const submitBtn = document.getElementById(`lesson-submit-btn`);
+        const skipBtn = document.getElementById(`lesson-skip-btn`);
+
+        if (meaningInput) {
+          meaningInput.value = ``;
+          meaningInput.disabled = false;
+        }
+        if (spellingInput) {
+          spellingInput.value = ``;
+          spellingInput.disabled = false;
         }
         if (submitBtn) submitBtn.disabled = false;
         if (skipBtn) skipBtn.disabled = false;
-      }
+        if (micBtn) {
+          micBtn.disabled = false;
+          micBtn.classList.remove(`listening`);
+          const sp = micBtn.querySelector(`span`);
+          if (sp) sp.textContent = `🎤 마이크로 영어 발음 테스트`;
+        }
 
-      const btnText = document.getElementById(`speak-btn-text`);
-      if (btnText) btnText.textContent = `영어 발음 듣기`;
+        if (lMode === `meaning`) {
+          if (pronBox) pronBox.classList.remove(`hidden`);
+          if (micStatus) {
+            micStatus.className = `lesson-mic-status`;
+            micStatus.textContent = `버튼을 눌러 영어 단어를 직접 말해보세요 (선택)`;
+          }
+          if (meaningField) meaningField.classList.add(`hidden`);
+          if (lessonMeaningPrompt) {
+            lessonMeaningPrompt.textContent = q.meaning;
+            lessonMeaningPrompt.classList.remove(`hidden`);
+          }
+          if (btnText) btnText.textContent = `한국어 뜻 듣기`;
+          if (shortcutNote) shortcutNote.textContent = `뜻을 보고 영어로 말해보고 스펠링을 입력한 뒤 Enter를 누르세요`;
+          if (spellingInput) setTimeout(() => spellingInput.focus(), 60);
+        } else {
+          if (pronBox) pronBox.classList.add(`hidden`);
+          if (meaningField) meaningField.classList.remove(`hidden`);
+          if (lessonMeaningPrompt) lessonMeaningPrompt.classList.add(`hidden`);
+          if (btnText) btnText.textContent = `영어 발음 듣기`;
+          if (shortcutNote) shortcutNote.textContent = `영어 발음을 듣고 한국어 뜻과 스펠링을 입력한 뒤 Enter를 누르세요`;
+          if (meaningInput) setTimeout(() => meaningInput.focus(), 60);
+        }
+      } else {
+        if (lessonContainer) lessonContainer.classList.add(`hidden`);
+        if (lessonMeaningPrompt) lessonMeaningPrompt.classList.add(`hidden`);
+
+        if (appState.answerMode === `choice`) {
+          if (choiceContainer) choiceContainer.classList.remove(`hidden`);
+          if (typingContainer) typingContainer.classList.add(`hidden`);
+          if (shortcutNote) shortcutNote.textContent = `단축키: Space(다시 듣기) · 1~4(선택) · Enter(다음)`;
+
+          const options = buildChoicesForWord(q);
+          quizSession.currentOptions = options;
+
+          if (choiceContainer) {
+            choiceContainer.innerHTML = ``;
+            options.forEach((opt, i) => {
+              const btn = document.createElement(`button`);
+              btn.type = `button`;
+              btn.className = `option-btn`;
+              btn.dataset.optionId = String(opt.id);
+              btn.onclick = function () { selectChoiceOption(opt.id); };
+
+              const numSpan = document.createElement(`span`);
+              numSpan.className = `option-num`;
+              numSpan.textContent = String(i + 1);
+
+              const txtSpan = document.createElement(`span`);
+              txtSpan.className = `option-text`;
+              txtSpan.textContent = opt.meaning;
+
+              btn.appendChild(numSpan);
+              btn.appendChild(txtSpan);
+              choiceContainer.appendChild(btn);
+            });
+          }
+        } else {
+          if (choiceContainer) choiceContainer.classList.add(`hidden`);
+          if (typingContainer) typingContainer.classList.remove(`hidden`);
+          if (shortcutNote) shortcutNote.textContent = `뜻을 입력하고 Enter로 확인하세요`;
+
+          const input = document.getElementById(`typing-answer-input`);
+          const submitBtn = document.getElementById(`typing-submit-btn`);
+          const skipBtn = document.getElementById(`typing-skip-btn`);
+          if (input) {
+            input.value = ``;
+            input.disabled = false;
+            setTimeout(() => input.focus(), 60);
+          }
+          if (submitBtn) submitBtn.disabled = false;
+          if (skipBtn) skipBtn.disabled = false;
+        }
+
+        if (btnText) btnText.textContent = `영어 발음 듣기`;
+      }
 
       if (shouldAutoSpeak && appState.autoSpeak && ttsSupported) {
         setTimeout(() => speakCurrentWord(), 120);
@@ -3138,7 +3626,9 @@
       const hintBtn = document.getElementById(`spelling-hint-btn`);
 
       if (!q) return;
-      if (quizSession.spellingRevealed || quizSession.answeredCurrent) {
+      const lessonQ = isLessonQuestion(q);
+
+      if (quizSession.answeredCurrent || (!lessonQ && quizSession.spellingRevealed)) {
         if (masked) masked.classList.add(`hidden`);
         if (revealed) {
           revealed.textContent = q.word;
@@ -3149,18 +3639,35 @@
           const span = hintBtn.querySelector(`span`);
           if (span) span.textContent = quizSession.answeredCurrent ? `철자 공개됨` : `철자 숨기기`;
         }
+      } else if (lessonQ && quizSession.spellingRevealed) {
+        if (masked) masked.classList.add(`hidden`);
+        if (revealed) {
+          revealed.textContent = formatMaskedSpellingHint(q.word);
+          revealed.classList.remove(`hidden`);
+        }
+        if (hintBtn) {
+          hintBtn.disabled = false;
+          const span = hintBtn.querySelector(`span`);
+          if (span) span.textContent = `힌트 숨기기`;
+        }
       } else {
         if (masked) {
-          masked.textContent = appState.answerMode === `choice`
-            ? `소리를 듣고 알맞은 한국어 뜻을 선택하세요`
-            : `소리를 듣고 한국어 뜻을 직접 입력해 보세요`;
+          if (lessonQ) {
+            masked.textContent = quizSession.currentLessonMode === `meaning`
+              ? `한국어 뜻을 보고 영어 발음과 스펠링을 테스트하세요`
+              : `영어 발음을 듣고 한국어 뜻과 영어 스펠링을 모두 입력하세요`;
+          } else {
+            masked.textContent = appState.answerMode === `choice`
+              ? `소리를 듣고 알맞은 한국어 뜻을 선택하세요`
+              : `소리를 듣고 한국어 뜻을 직접 입력해 보세요`;
+          }
           masked.classList.remove(`hidden`);
         }
         if (revealed) revealed.classList.add(`hidden`);
         if (hintBtn) {
           hintBtn.disabled = false;
           const span = hintBtn.querySelector(`span`);
-          if (span) span.textContent = `철자 힌트 보기`;
+          if (span) span.textContent = lessonQ ? `첫 글자 힌트 보기` : `철자 힌트 보기`;
         }
       }
     }
@@ -3309,7 +3816,7 @@
       }
 
       if (fbWordEn) fbWordEn.textContent = q.word;
-      if (fbWordMeta) fbWordMeta.textContent = `Day ${q.day} ${q.topicKr} · ${q.pos}`;
+      if (fbWordMeta) fbWordMeta.textContent = `${formatUnitCompact(q)} · ${q.pos}`;
       if (fbMeaningKr) fbMeaningKr.textContent = `정답 뜻: ${q.meaning}`;
       if (fbHintText) fbHintText.textContent = q.hint;
 
@@ -3319,7 +3826,91 @@
       }
     }
 
+    function submitLessonAnswer(event) {
+      if (event) event.preventDefault();
+      if (quizSession.answeredCurrent) {
+        goToNextQuestion();
+        return;
+      }
+      stopActiveRecognition();
+      const q = quizSession.questions[quizSession.currentIndex];
+      const meaningInput = document.getElementById(`lesson-meaning-input`);
+      const spellingInput = document.getElementById(`lesson-spelling-input`);
+      const submitBtn = document.getElementById(`lesson-submit-btn`);
+      const skipBtn = document.getElementById(`lesson-skip-btn`);
+      const micBtn = document.getElementById(`lesson-mic-btn`);
+      if (!q || !spellingInput) return;
+
+      const lMode = quizSession.currentLessonMode;
+      const spellingVal = spellingInput.value.trim();
+      let isCorrect = false;
+      let userAnswerText = ``;
+
+      if (lMode === `audio`) {
+        const meaningVal = meaningInput ? meaningInput.value.trim() : ``;
+        if (!meaningVal) {
+          if (meaningInput) meaningInput.focus();
+          return;
+        }
+        if (!spellingVal) {
+          spellingInput.focus();
+          return;
+        }
+        const meaningOk = isTypingMatch(meaningVal, q);
+        const spellingOk = isSpellingMatch(spellingVal, q);
+        isCorrect = meaningOk && spellingOk;
+        userAnswerText = isCorrect
+          ? `${meaningVal} / ${spellingVal}`
+          : `뜻: ${meaningVal} (${meaningOk ? `O` : `X`}) · 철자: ${spellingVal} (${spellingOk ? `O` : `X`})`;
+      } else {
+        if (!spellingVal) {
+          spellingInput.focus();
+          return;
+        }
+        isCorrect = isSpellingMatch(spellingVal, q);
+        userAnswerText = quizSession.currentPronunciationText
+          ? `${spellingVal} (발음: ${quizSession.currentPronunciationPassed ? `통과` : quizSession.currentPronunciationText})`
+          : spellingVal;
+      }
+
+      if (meaningInput) meaningInput.disabled = true;
+      spellingInput.disabled = true;
+      if (submitBtn) submitBtn.disabled = true;
+      if (skipBtn) skipBtn.disabled = true;
+      if (micBtn) micBtn.disabled = true;
+
+      recordAnswerResult(q, userAnswerText, isCorrect);
+      if (lMode === `meaning` && appState.autoSpeak && ttsSupported) {
+        setTimeout(() => speakText(q.speakText, false), 150);
+      }
+    }
+
+    function skipLessonQuestion() {
+      if (quizSession.answeredCurrent) return;
+      stopActiveRecognition();
+      const q = quizSession.questions[quizSession.currentIndex];
+      const meaningInput = document.getElementById(`lesson-meaning-input`);
+      const spellingInput = document.getElementById(`lesson-spelling-input`);
+      const submitBtn = document.getElementById(`lesson-submit-btn`);
+      const skipBtn = document.getElementById(`lesson-skip-btn`);
+      const micBtn = document.getElementById(`lesson-mic-btn`);
+      if (!q) return;
+
+      const lMode = quizSession.currentLessonMode;
+      if (meaningInput) meaningInput.disabled = true;
+      if (spellingInput) spellingInput.disabled = true;
+      if (submitBtn) submitBtn.disabled = true;
+      if (skipBtn) skipBtn.disabled = true;
+      if (micBtn) micBtn.disabled = true;
+
+      recordAnswerResult(q, `(건너뜀)`, false);
+      if (lMode === `meaning` && appState.autoSpeak && ttsSupported) {
+        setTimeout(() => speakText(q.speakText, false), 150);
+      }
+    }
+
     function goToNextQuestion() {
+      stopActiveRecognition();
       if (quizSession.currentIndex >= quizSession.questions.length - 1) {
         showQuizSummary();
         return;
@@ -3331,6 +3922,7 @@
     }
 
     function finishQuizEarly() {
+      stopActiveRecognition();
       if (quizSession.records.length === 0) {
         // Record nothing and jump to summary or restart cleanly
       }
@@ -3397,7 +3989,7 @@
           tile.className = `breakdown-tile`;
           tile.innerHTML = `
             <div class="progress-meta" style="margin-bottom: 0;">
-              <span>Day ${day} · ${DAY_INFO[day].kr}</span>
+              <span>${getUnitLabel(day)} · ${DAY_INFO[day].kr}</span>
               <span>${dayCorrect} / ${dayRecs.length} (${dayPct}%)</span>
             </div>
             <div class="progress-track" style="height: 10px;">
@@ -3442,8 +4034,8 @@
           const metaLine = document.createElement(`div`);
           metaLine.className = `stat-caption`;
           metaLine.textContent = rec.isCorrect
-            ? `Day ${w.day} ${w.topicKr} · 정답`
-            : `Day ${w.day} ${w.topicKr} · 내 답: ${rec.userAnswer}`;
+            ? `${formatUnitCompact(w)} · 정답`
+            : `${formatUnitCompact(w)} · 내 답: ${rec.userAnswer}`;
 
           txtBox.appendChild(wordLine);
           txtBox.appendChild(metaLine);
@@ -3522,6 +4114,10 @@
       let list = VOCAB_BANK.filter(w => {
         if (appState.wordbookFilter === `mistakes`) {
           if (!mistakeSet.has(w.id)) return false;
+        } else if (appState.wordbookFilter === `group-day`) {
+          if (((DAY_INFO[w.day] && DAY_INFO[w.day].group) || `day`) !== `day`) return false;
+        } else if (appState.wordbookFilter === `group-lesson`) {
+          if (!(DAY_INFO[w.day] && DAY_INFO[w.day].group === `lesson`)) return false;
         } else if (appState.wordbookFilter !== `all`) {
           if (w.day !== Number(appState.wordbookFilter)) return false;
         }
@@ -3557,8 +4153,8 @@
         badges.className = `badge-group`;
 
         const dayB = document.createElement(`span`);
-        dayB.className = `badge badge-grape`;
-        dayB.textContent = `Day ${w.day} · ${w.topicKr}`;
+        dayB.className = DAY_INFO[w.day] && DAY_INFO[w.day].group === `lesson` ? `badge badge-sky` : `badge badge-grape`;
+        dayB.textContent = formatUnitCompact(w);
         badges.appendChild(dayB);
 
         if (mistakeSet.has(w.id)) {
@@ -3686,7 +4282,7 @@
         if (Array.isArray(item.days) && item.days.length > 0) {
           const dayBadge = document.createElement(`span`);
           dayBadge.className = `badge badge-sky`;
-          dayBadge.textContent = `Day ${item.days.join(`, `)}`;
+          dayBadge.textContent = formatDaysBadgeList(item.days);
           titleRow.appendChild(dayBadge);
         }
 
@@ -3875,7 +4471,8 @@
         return;
       }
 
-      if (appState.answerMode === `choice` && !quizSession.answeredCurrent) {
+      const currentQ = quizSession.questions[quizSession.currentIndex];
+      if (appState.answerMode === `choice` && !quizSession.answeredCurrent && !(currentQ && isLessonQuestion(currentQ))) {
         if ([`1`, `2`, `3`, `4`].includes(e.key)) {
           const idx = Number(e.key) - 1;
           const opts = quizSession.currentOptions || [];
@@ -3904,6 +4501,19 @@
         if (typeof window.speechSynthesis.onvoiceschanged !== `undefined`) {
           window.speechSynthesis.onvoiceschanged = populateVoices;
         }
+      }
+
+      const lessonMeaningEl = document.getElementById(`lesson-meaning-input`);
+      if (lessonMeaningEl) {
+        lessonMeaningEl.addEventListener(`keydown`, function (e) {
+          if (e.key === `Enter` && lessonMeaningEl.value.trim()) {
+            const spellEl = document.getElementById(`lesson-spelling-input`);
+            if (spellEl && !spellEl.value.trim()) {
+              e.preventDefault();
+              spellEl.focus();
+            }
+          }
+        });
       }
 
       updateStatsStrip();
