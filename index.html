@@ -456,6 +456,14 @@
       color: var(--err);
     }
 
+    .lesson-lang-hint {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--err);
+      margin-top: 0.25rem;
+    }
+
     #count-chips {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -1761,12 +1769,14 @@
             <div class="lesson-fields-grid">
               <div id="lesson-meaning-field" class="typing-input-wrap hidden">
                 <label class="field-label" for="lesson-meaning-input">한국어 뜻 입력</label>
-                <input type="text" id="lesson-meaning-input" class="input-pill" autocomplete="off" placeholder="예: 혜택, 수박, 개선하다">
+                <input type="text" id="lesson-meaning-input" class="input-pill" lang="ko" style="ime-mode: active;" autocomplete="off" placeholder="예: 혜택, 수박, 개선하다">
+                <span id="lesson-meaning-lang-hint" class="lesson-lang-hint hidden" aria-live="polite"></span>
               </div>
 
               <div class="typing-input-wrap">
                 <label class="field-label" for="lesson-spelling-input">영어 스펠링 입력</label>
-                <input type="text" id="lesson-spelling-input" class="input-pill" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="예: benefit">
+                <input type="text" id="lesson-spelling-input" class="input-pill" lang="en" inputmode="latin" style="ime-mode: disabled;" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="예: benefit">
+                <span id="lesson-spelling-lang-hint" class="lesson-lang-hint hidden" aria-live="polite"></span>
               </div>
             </div>
 
@@ -2894,12 +2904,16 @@
       availableVoices = enVoices.length > 0 ? enVoices : voices;
     }
 
-    const MALE_VOICE_RE = /\b(male|david|mark|guy|christopher|eric|andrew|brian|roger|steffan|davis|alex|fred|tom|aaron|evan|nathan|reed|oliver|daniel|jacob|matthew|ryan)\b/i;
-    const FEMALE_VOICE_RE = /\b(female|zira|aria|jenny|michelle|ana|ava|emma|sara|samantha|victoria|allison|susan|zoe|nicky|karen|serena|moira|tessa)\b|google us english/i;
+    const MALE_VOICE_RE = /\b(male|david|mark|guy|christopher|eric|andrew|brian|roger|steffan|davis|alex|fred|tom|aaron|evan|nathan|reed|oliver|daniel|jacob|matthew|ryan|george)\b|(andrew|brian|christopher|eric|guy|steffan|davis)multilingual/i;
+    const FEMALE_VOICE_RE = /\b(female|zira|aria|jenny|michelle|ana|ava|emma|sara|samantha|victoria|allison|susan|zoe|nicky|karen|serena|moira|tessa|hazel|libby|sonia)\b|(ava|emma|aria|jenny|michelle|ana)multilingual|google us english/i;
+    const KO_MALE_VOICE_RE = /\b(male|injoon|hyunsu|bongjin|gookmin|yunjoon)\b|injoon|hyunsu/i;
+    const KO_FEMALE_VOICE_RE = /\b(female|sunhi|heami|ji-min|seoyeon|yuna|sora)\b|sunhi|heami|google 한국의/i;
     const HIGH_QUALITY_VOICE_RE = /natural|online|google|neural|premium|enhanced|samantha|alex|aria|jenny|guy|christopher|andrew|brian|eric|roger|steffan|ava|emma|michelle|allison|victoria/i;
     const LEGACY_SAPI_VOICE_RE = /\b(david|mark|zira)\b/i;
+    let pendingSpeakTimer = null;
 
     function pickBestEnglishVoice() {
+      populateVoices();
       if (!availableVoices.length) return { voice: null, exactGender: false };
       const isUs = v => /^en[-_]us$/i.test((v.lang || ``).trim()) || /united states|\bUS\b/i.test(v.name || ``);
       const isEn = v => /^en\b/i.test((v.lang || ``).trim());
@@ -2932,12 +2946,24 @@
       return { voice: pool[0], exactGender: false };
     }
 
-    function speakText(text, isHeroBtn) {
+    function speakText(text, isHeroBtn, retryCount) {
       if (!ttsSupported || !text) return;
       try {
+        if (pendingSpeakTimer) {
+          clearTimeout(pendingSpeakTimer);
+          pendingSpeakTimer = null;
+        }
         window.speechSynthesis.cancel();
-        const utter = new SpeechSynthesisUtterance(text);
         const picked = pickBestEnglishVoice();
+        if (!picked.voice && (retryCount || 0) < 3) {
+          pendingSpeakTimer = setTimeout(() => {
+            pendingSpeakTimer = null;
+            speakText(text, isHeroBtn, (retryCount || 0) + 1);
+          }, 200);
+          return;
+        }
+
+        const utter = new SpeechSynthesisUtterance(text);
         if (picked.voice) {
           utter.voice = picked.voice;
           utter.lang = picked.voice.lang || `en-US`;
@@ -2980,14 +3006,37 @@
       }
     }
 
-    function speakKoreanText(text, isHeroBtn) {
+    function speakKoreanText(text, isHeroBtn, retryCount) {
       if (!ttsSupported || !text) return;
       try {
+        if (pendingSpeakTimer) {
+          clearTimeout(pendingSpeakTimer);
+          pendingSpeakTimer = null;
+        }
         window.speechSynthesis.cancel();
-        const utter = new SpeechSynthesisUtterance(text);
         const voices = window.speechSynthesis.getVoices() || [];
+        if (!voices.length && (retryCount || 0) < 3) {
+          pendingSpeakTimer = setTimeout(() => {
+            pendingSpeakTimer = null;
+            speakKoreanText(text, isHeroBtn, (retryCount || 0) + 1);
+          }, 200);
+          return;
+        }
+
+        const utter = new SpeechSynthesisUtterance(text);
         const koPool = voices.filter(v => /^ko\b/i.test((v.lang || ``).trim()) || /korean/i.test(v.name || ``));
-        const pickedKo = koPool.find(v => HIGH_QUALITY_VOICE_RE.test(v.name)) || koPool[0] || null;
+        const wantMale = appState.voiceGender !== `female`;
+        const koTargetRe = wantMale ? KO_MALE_VOICE_RE : KO_FEMALE_VOICE_RE;
+        const koOppositeRe = wantMale ? KO_FEMALE_VOICE_RE : KO_MALE_VOICE_RE;
+        const pickedKo = koPool.find(v => HIGH_QUALITY_VOICE_RE.test(v.name) && koTargetRe.test(v.name))
+          || koPool.find(v => koTargetRe.test(v.name))
+          || koPool.find(v => HIGH_QUALITY_VOICE_RE.test(v.name) && !koOppositeRe.test(v.name))
+          || koPool.find(v => !koOppositeRe.test(v.name))
+          || koPool.find(v => HIGH_QUALITY_VOICE_RE.test(v.name))
+          || koPool[0]
+          || null;
+        const exactKoGender = Boolean(pickedKo && koTargetRe.test(pickedKo.name));
+
         if (pickedKo) {
           utter.voice = pickedKo;
           utter.lang = pickedKo.lang || `ko-KR`;
@@ -2995,7 +3044,7 @@
           utter.lang = `ko-KR`;
         }
         utter.rate = 1.0;
-        utter.pitch = 1.0;
+        utter.pitch = exactKoGender ? 1.0 : (wantMale ? 0.86 : 1.12);
 
         const heroBtn = document.getElementById(`speak-hero-btn`);
         const btnText = document.getElementById(`speak-btn-text`);
@@ -3530,6 +3579,8 @@
           spellingInput.value = ``;
           spellingInput.disabled = false;
         }
+        clearLessonLangHint(`lesson-meaning-lang-hint`);
+        clearLessonLangHint(`lesson-spelling-lang-hint`);
         if (submitBtn) submitBtn.disabled = false;
         if (skipBtn) skipBtn.disabled = false;
         if (micBtn) {
@@ -3842,6 +3893,10 @@
       if (!q || !spellingInput) return;
 
       const lMode = quizSession.currentLessonMode;
+      if (meaningInput) {
+        meaningInput.value = meaningInput.value.replace(LESSON_KR_DISALLOWED_RE, ``);
+      }
+      spellingInput.value = spellingInput.value.replace(LESSON_EN_DISALLOWED_RE, ``);
       const spellingVal = spellingInput.value.trim();
       let isCorrect = false;
       let userAnswerText = ``;
@@ -4490,6 +4545,126 @@
 
     // ==================== App Initialization ====================
 
+    const LESSON_KR_DISALLOWED_RE = /[^가-힣ㄱ-ㅎㅏ-ㅣ\s~,/()·.]/g;
+    const LESSON_EN_DISALLOWED_RE = /[^a-zA-Z\s'\-~\[\]]/g;
+    const lessonLangHintTimers = {};
+
+    function clearLessonLangHint(hintId) {
+      if (lessonLangHintTimers[hintId]) {
+        clearTimeout(lessonLangHintTimers[hintId]);
+        delete lessonLangHintTimers[hintId];
+      }
+      const el = document.getElementById(hintId);
+      if (el) {
+        el.textContent = ``;
+        el.classList.add(`hidden`);
+      }
+    }
+
+    function flashLessonLangHint(hintId, message) {
+      const el = document.getElementById(hintId);
+      if (!el) return;
+      el.textContent = message;
+      el.classList.remove(`hidden`);
+      if (lessonLangHintTimers[hintId]) clearTimeout(lessonLangHintTimers[hintId]);
+      lessonLangHintTimers[hintId] = setTimeout(() => {
+        el.textContent = ``;
+        el.classList.add(`hidden`);
+        delete lessonLangHintTimers[hintId];
+      }, 2200);
+    }
+
+    function stripDisallowedValue(inputEl, regex, hintId, msg) {
+      const prev = inputEl.value;
+      const cleaned = prev.replace(regex, ``);
+      if (cleaned !== prev) {
+        const pos = inputEl.selectionStart;
+        inputEl.value = cleaned;
+        if (typeof pos === `number`) {
+          const diff = prev.length - cleaned.length;
+          const nextPos = Math.max(0, pos - diff);
+          try {
+            inputEl.setSelectionRange(nextPos, nextPos);
+          } catch (err) {
+            // Ignore selection errors
+          }
+        }
+        flashLessonLangHint(hintId, msg);
+      } else if (cleaned) {
+        clearLessonLangHint(hintId);
+      }
+    }
+
+    function setupLessonInputLanguageGuards() {
+      const lessonMeaningEl = document.getElementById(`lesson-meaning-input`);
+      const lessonSpellingEl = document.getElementById(`lesson-spelling-input`);
+      const krMsg = `한국어만 입력할 수 있어요. 한/영 키를 눌러 한국어로 전환해 주세요.`;
+      const enMsg = `영어만 입력할 수 있어요. 한/영 키를 눌러 영어로 전환해 주세요.`;
+
+      if (lessonMeaningEl) {
+        let meaningComposing = false;
+        lessonMeaningEl.addEventListener(`compositionstart`, function () {
+          meaningComposing = true;
+        });
+        lessonMeaningEl.addEventListener(`compositionend`, function () {
+          meaningComposing = false;
+          stripDisallowedValue(lessonMeaningEl, LESSON_KR_DISALLOWED_RE, `lesson-meaning-lang-hint`, krMsg);
+        });
+        lessonMeaningEl.addEventListener(`keydown`, function (e) {
+          if (e.key === `Enter` && lessonMeaningEl.value.trim()) {
+            if (lessonSpellingEl && !lessonSpellingEl.value.trim()) {
+              e.preventDefault();
+              lessonSpellingEl.focus();
+            }
+            return;
+          }
+          if (!meaningComposing && !e.isComposing && !e.ctrlKey && !e.metaKey && !e.altKey && e.key.length === 1 && e.key.search(LESSON_KR_DISALLOWED_RE) !== -1) {
+            e.preventDefault();
+            flashLessonLangHint(`lesson-meaning-lang-hint`, krMsg);
+          }
+        });
+        lessonMeaningEl.addEventListener(`input`, function (e) {
+          if (meaningComposing || (e && e.isComposing)) return;
+          stripDisallowedValue(lessonMeaningEl, LESSON_KR_DISALLOWED_RE, `lesson-meaning-lang-hint`, krMsg);
+        });
+      }
+
+      if (lessonSpellingEl) {
+        let spellingComposing = false;
+        lessonSpellingEl.addEventListener(`compositionstart`, function () {
+          spellingComposing = true;
+        });
+        lessonSpellingEl.addEventListener(`compositionupdate`, function (e) {
+          if (e && e.data && String(e.data).search(LESSON_EN_DISALLOWED_RE) !== -1) {
+            flashLessonLangHint(`lesson-spelling-lang-hint`, enMsg);
+          }
+        });
+        lessonSpellingEl.addEventListener(`compositionend`, function () {
+          spellingComposing = false;
+          stripDisallowedValue(lessonSpellingEl, LESSON_EN_DISALLOWED_RE, `lesson-spelling-lang-hint`, enMsg);
+        });
+        lessonSpellingEl.addEventListener(`keydown`, function (e) {
+          if (e.key === `Process` || e.keyCode === 229) {
+            flashLessonLangHint(`lesson-spelling-lang-hint`, enMsg);
+            return;
+          }
+          if (!spellingComposing && !e.isComposing && !e.ctrlKey && !e.metaKey && !e.altKey && e.key.length === 1 && e.key.search(LESSON_EN_DISALLOWED_RE) !== -1) {
+            e.preventDefault();
+            flashLessonLangHint(`lesson-spelling-lang-hint`, enMsg);
+          }
+        });
+        lessonSpellingEl.addEventListener(`input`, function (e) {
+          if (spellingComposing || (e && e.isComposing)) {
+            if (lessonSpellingEl.value.search(LESSON_EN_DISALLOWED_RE) !== -1) {
+              flashLessonLangHint(`lesson-spelling-lang-hint`, enMsg);
+            }
+            return;
+          }
+          stripDisallowedValue(lessonSpellingEl, LESSON_EN_DISALLOWED_RE, `lesson-spelling-lang-hint`, enMsg);
+        });
+      }
+    }
+
     async function initApp() {
       await loadPersistedState();
 
@@ -4503,18 +4678,7 @@
         }
       }
 
-      const lessonMeaningEl = document.getElementById(`lesson-meaning-input`);
-      if (lessonMeaningEl) {
-        lessonMeaningEl.addEventListener(`keydown`, function (e) {
-          if (e.key === `Enter` && lessonMeaningEl.value.trim()) {
-            const spellEl = document.getElementById(`lesson-spelling-input`);
-            if (spellEl && !spellEl.value.trim()) {
-              e.preventDefault();
-              spellEl.focus();
-            }
-          }
-        });
-      }
+      setupLessonInputLanguageGuards();
 
       updateStatsStrip();
       updateSetupUI();
