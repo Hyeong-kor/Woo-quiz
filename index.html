@@ -3110,10 +3110,10 @@
           if (micStatus) {
             if (matched) {
               micStatus.className = `lesson-mic-status pass`;
-              micStatus.textContent = `발음 인식 통과! ("${primary}")`;
+              micStatus.textContent = `발음 통과! 정확하게 발음했어요. 이제 아래에 스펠링을 입력하세요.`;
             } else {
               micStatus.className = `lesson-mic-status fail`;
-              micStatus.textContent = `인식된 발음: "${primary}" — 다시 말하거나 아래에 스펠링을 입력하세요.`;
+              micStatus.textContent = `발음이 일치하지 않아요. 다시 말해보거나 아래에 스펠링을 입력하세요.`;
             }
           }
         };
