@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="artifact-type" content="tool">
   <meta name="design-style" content="sticker">
-  <title>영어 단어 듣기 퀴즈 — Day 01~07, 33~40 · Lesson 1</title>
+  <title>영어 단어 듣기 퀴즈 — Day 01~08, 33~40 · Lesson 1</title>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
   <style>
@@ -1535,10 +1535,10 @@
             <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
             <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
           </svg>
-          <span>Previous Check (Day 01–07, 33–40) · Lesson 1</span>
+          <span>Previous Check (Day 01–08, 33–40) · Lesson 1</span>
         </div>
         <h1 class="display">영단어 <em>듣기</em> 퀴즈</h1>
-        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day(01~07, 33~40 · 450단어)와 Lesson(Lesson 1 Color Me Healthy · 15단어) 총 465개 단어를 따로 또는 함께 선택해 테스트할 수 있습니다. Lesson은 발음·뜻 랜덤 출제와 스펠링 테스트를 지원합니다.</p>
+        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day(01~08, 33~40 · 480단어)와 Lesson(Lesson 1 Color Me Healthy · 15단어) 총 495개 단어를 따로 또는 함께 선택해 테스트할 수 있습니다. Lesson은 발음·뜻 랜덤 출제와 스펠링 테스트를 지원합니다.</p>
       </div>
 
       <nav class="segmented" aria-label="화면 전환">
@@ -1601,13 +1601,13 @@
         <div class="control-group">
           <span class="field-label">
             <span>출제 범위 (Day / Lesson 선택)</span>
-            <span id="pool-size-label">465단어 선택됨</span>
+            <span id="pool-size-label">495단어 선택됨</span>
           </span>
           <div class="chip-row" id="day-filter-chips">
             <button type="button" class="chip selected" data-day="all" onclick="toggleDayFilter('all')">전체 (Day + Lesson)</button>
             <button type="button" class="chip" data-day="group-day" onclick="toggleDayFilter('group-day')">Day 전체</button>
             <button type="button" class="chip" data-day="group-lesson" onclick="toggleDayFilter('group-lesson')">Lesson 전체</button>
-            <div class="chip-group-heading"><span>Day</span><span>450단어</span></div>
+            <div class="chip-group-heading"><span>Day</span><span>480단어</span></div>
             <button type="button" class="chip selected" data-day="1" onclick="toggleDayFilter(1)">Day 01 성격</button>
             <button type="button" class="chip selected" data-day="2" onclick="toggleDayFilter(2)">Day 02 사람 묘사</button>
             <button type="button" class="chip selected" data-day="3" onclick="toggleDayFilter(3)">Day 03 감정</button>
@@ -1615,6 +1615,7 @@
             <button type="button" class="chip selected" data-day="5" onclick="toggleDayFilter(5)">Day 05 의복</button>
             <button type="button" class="chip selected" data-day="6" onclick="toggleDayFilter(6)">Day 06 음식</button>
             <button type="button" class="chip selected" data-day="7" onclick="toggleDayFilter(7)">Day 07 요리</button>
+            <button type="button" class="chip selected" data-day="8" onclick="toggleDayFilter(8)">Day 08 집</button>
             <button type="button" class="chip selected" data-day="33" onclick="toggleDayFilter(33)">Day 33 우주</button>
             <button type="button" class="chip selected" data-day="34" onclick="toggleDayFilter(34)">Day 34 에너지</button>
             <button type="button" class="chip selected" data-day="35" onclick="toggleDayFilter(35)">Day 35 교육</button>
@@ -1852,8 +1853,8 @@
         <div class="control-group" style="margin-bottom: 0;">
           <span class="field-label">단어장 필터</span>
           <div class="chip-row" id="wb-filter-chips">
-            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (465)</button>
-            <button type="button" class="chip" data-wb="group-day" onclick="setWordbookFilter('group-day')">Day 전체 (450)</button>
+            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (495)</button>
+            <button type="button" class="chip" data-wb="group-day" onclick="setWordbookFilter('group-day')">Day 전체 (480)</button>
             <button type="button" class="chip" data-wb="group-lesson" onclick="setWordbookFilter('group-lesson')">Lesson 전체 (15)</button>
             <button type="button" class="chip" data-wb="1" onclick="setWordbookFilter(1)">Day 01 성격</button>
             <button type="button" class="chip" data-wb="2" onclick="setWordbookFilter(2)">Day 02 사람 묘사</button>
@@ -1862,6 +1863,7 @@
             <button type="button" class="chip" data-wb="5" onclick="setWordbookFilter(5)">Day 05 의복</button>
             <button type="button" class="chip" data-wb="6" onclick="setWordbookFilter(6)">Day 06 음식</button>
             <button type="button" class="chip" data-wb="7" onclick="setWordbookFilter(7)">Day 07 요리</button>
+            <button type="button" class="chip" data-wb="8" onclick="setWordbookFilter(8)">Day 08 집</button>
             <button type="button" class="chip" data-wb="33" onclick="setWordbookFilter(33)">Day 33 우주</button>
             <button type="button" class="chip" data-wb="34" onclick="setWordbookFilter(34)">Day 34 에너지</button>
             <button type="button" class="chip" data-wb="35" onclick="setWordbookFilter(35)">Day 35 교육</button>
@@ -1891,12 +1893,12 @@
       <div id="wb-grid" class="card-grid"></div>
       <div id="wb-empty-state" class="empty-state hidden">
         <p style="font-weight: 700; margin: 0;" id="wb-empty-msg">표시할 단어가 없습니다.</p>
-        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 465단어 보기</button>
+        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 495단어 보기</button>
       </div>
     </section>
 
     <footer class="source-footer">
-      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 06 Food · Day 07 Cooking · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World · 450단어) &amp; Lesson 1 Color Me Healthy (15단어) 총 465개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
+      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 06 Food · Day 07 Cooking · Day 08 House · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World · 480단어) &amp; Lesson 1 Color Me Healthy (15단어) 총 495개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
     </footer>
   </div>
 
@@ -2413,7 +2415,37 @@
       { id: 462, day: 101, topic: `Color Me Healthy`, topicKr: `건강한 식습관`, word: `blood`, speakText: `blood`, pos: `명사`, meaning: `피`, accept: [`피`, `혈액`], hint: `영영 풀이: the red fluid that travels throughout the body to bring oxygen and take away waste — 산소를 운반하고 노폐물을 내보내며 온몸을 도는 붉은 액체.` },
       { id: 463, day: 101, topic: `Color Me Healthy`, topicKr: `건강한 식습관`, word: `remember`, speakText: `remember`, pos: `동사`, meaning: `기억하다`, accept: [`기억하다`, `생각해내다`, `떠올리다`], hint: `영영 풀이: to think of something again — 지나간 일이나 알고 있던 내용을 다시 떠올리는 것.` },
       { id: 464, day: 101, topic: `Color Me Healthy`, topicKr: `건강한 식습관`, word: `pear`, speakText: `pear`, pos: `명사`, meaning: `배`, accept: [`배`, `서양배`], hint: `영영 풀이: a fruit that is green/brown on the outside and white on the inside — 겉은 초록빛·갈색이고 속은 하얀 과일.` },
-      { id: 465, day: 101, topic: `Color Me Healthy`, topicKr: `건강한 식습관`, word: `important`, speakText: `important`, pos: `형용사`, meaning: `중요한`, accept: [`중요한`, `중대한`, `소중한`], hint: `영영 풀이: having a lot of meaning or value — 큰 의미나 가치를 지닌 상태.` }
+      { id: 465, day: 101, topic: `Color Me Healthy`, topicKr: `건강한 식습관`, word: `important`, speakText: `important`, pos: `형용사`, meaning: `중요한`, accept: [`중요한`, `중대한`, `소중한`], hint: `영영 풀이: having a lot of meaning or value — 큰 의미나 가치를 지닌 상태.` },
+      { id: 466, day: 8, topic: `House`, topicKr: `집`, word: `garden`, speakText: `garden`, pos: `명사`, meaning: `정원, 마당, 뜰`, accept: [`정원`, `마당`, `뜰`, `화단`], hint: `꽃이나 채소, 나무 등을 심어 가꾸는 집 앞이나 뒤의 공간입니다.` },
+      { id: 467, day: 8, topic: `House`, topicKr: `집`, word: `apartment`, speakText: `apartment`, pos: `명사`, meaning: `아파트`, accept: [`아파트`, `아파트먼트`], hint: `한 건물 안에 여러 세대가 나누어 살 수 있도록 지어진 공동 주택입니다.` },
+      { id: 468, day: 8, topic: `House`, topicKr: `집`, word: `yard`, speakText: `yard`, pos: `명사`, meaning: `마당, 뜰, 야드`, accept: [`마당`, `뜰`, `안뜰`, `뒤뜰`, `야드`], hint: `집 주변에 울타리 등으로 둘러싸여 트여 있는 마당을 가리킵니다.` },
+      { id: 469, day: 8, topic: `House`, topicKr: `집`, word: `knock`, speakText: `knock`, pos: `동사/명사`, meaning: `두드리다, 노크하다, 노크`, accept: [`두드리다`, `노크하다`, `노크`, `부딪히다`, `문을두드리다`], hint: `방이나 집 안에 들어갈 때 인기척을 알리려고 문을 손으로 두드리는 동작입니다.` },
+      { id: 470, day: 8, topic: `House`, topicKr: `집`, word: `soap`, speakText: `soap`, pos: `명사`, meaning: `비누`, accept: [`비누`], hint: `손이나 몸을 씻고 빨래를 할 때 거품을 내어 때를 지우는 물건입니다.` },
+      { id: 471, day: 8, topic: `House`, topicKr: `집`, word: `towel`, speakText: `towel`, pos: `명사`, meaning: `수건, 타월`, accept: [`수건`, `타월`, `타올`], hint: `손을 씻거나 목욕한 뒤 물기를 닦아낼 때 쓰는 천입니다.` },
+      { id: 472, day: 8, topic: `House`, topicKr: `집`, word: `curtain`, speakText: `curtain`, pos: `명사`, meaning: `커튼, 막`, accept: [`커튼`, `커텐`, `막`], hint: `햇빛을 가리거나 실내를 보이지 않게 하려고 창문에 걸어 두는 천입니다.` },
+      { id: 473, day: 8, topic: `House`, topicKr: `집`, word: `mirror`, speakText: `mirror`, pos: `명사`, meaning: `거울`, accept: [`거울`, `반영하다`], hint: `빛을 반사해 자신의 모습이나 사물을 그대로 비추어 보는 유리판입니다.` },
+      { id: 474, day: 8, topic: `House`, topicKr: `집`, word: `neighbor`, speakText: `neighbor`, pos: `명사`, meaning: `이웃, 이웃 사람`, accept: [`이웃`, `이웃사람`, `옆집사람`], hint: `바로 옆집이나 같은 동네 가까이에서 살아가는 사람입니다.` },
+      { id: 475, day: 8, topic: `House`, topicKr: `집`, word: `gate`, speakText: `gate`, pos: `명사`, meaning: `문, 대문, 출입구`, accept: [`문`, `대문`, `출입구`, `탑승구`, `게이트`], hint: `집 담장이나 마당, 건물 밖에서 안으로 들어가는 큰 문이나 출입구입니다.` },
+      { id: 476, day: 8, topic: `House`, topicKr: `집`, word: `bedroom`, speakText: `bedroom`, pos: `명사`, meaning: `침실, 안방`, accept: [`침실`, `안방`, `잠자는방`], hint: `침대가 놓여 있고 밤에 잠을 자는 방입니다.` },
+      { id: 477, day: 8, topic: `House`, topicKr: `집`, word: `roof`, speakText: `roof`, pos: `명사`, meaning: `지붕, 옥상`, accept: [`지붕`, `옥상`, `천장`], hint: `비나 눈, 햇빛을 막아 주도록 집이나 건물의 맨 위를 덮고 있는 부분입니다.` },
+      { id: 478, day: 8, topic: `House`, topicKr: `집`, word: `garage`, speakText: `garage`, pos: `명사`, meaning: `차고, 정비소`, accept: [`차고`, `주차장`, `정비소`, `카센터`], hint: `집에서 자동차를 세워 보관하거나 차를 고치는 공간입니다.` },
+      { id: 479, day: 8, topic: `House`, topicKr: `집`, word: `laundry`, speakText: `laundry`, pos: `명사`, meaning: `세탁물, 빨래, 세탁소`, accept: [`세탁물`, `빨래`, `빨랫감`, `세탁소`, `세탁`], hint: `더러워져서 빨아야 할 옷가지나 빨래하는 일, 또는 세탁소를 뜻합니다.` },
+      { id: 480, day: 8, topic: `House`, topicKr: `집`, word: `water`, speakText: `water`, pos: `명사/동사`, meaning: `물, 물을 주다`, accept: [`물`, `물을주다`, `물주다`], hint: `마시거나 씻을 때 쓰는 물이라는 명사, 또는 화분과 정원에 물을 준다는 동사로 쓰입니다.` },
+      { id: 481, day: 8, topic: `House`, topicKr: `집`, word: `lawn`, speakText: `lawn`, pos: `명사`, meaning: `잔디, 잔디밭`, accept: [`잔디`, `잔디밭`], hint: `집 마당이나 공원에 짧고 가지런하게 깔려 있는 풀밭입니다.` },
+      { id: 482, day: 8, topic: `House`, topicKr: `집`, word: `floor`, speakText: `floor`, pos: `명사`, meaning: `바닥, 층`, accept: [`바닥`, `마루`, `층`], hint: `방 안에서 사람이 밟고 서는 바닥면이나 건물의 몇 층인지를 나타냅니다.` },
+      { id: 483, day: 8, topic: `House`, topicKr: `집`, word: `feed`, speakText: `feed`, pos: `동사`, meaning: `먹이를 주다, 먹이다`, accept: [`먹이를주다`, `먹이다`, `밥을주다`, `먹이주다`, `~에게 먹이를 주다`], hint: `반려동물이나 아이에게 먹을 음식을 챙겨 주는 동작을 뜻합니다.` },
+      { id: 484, day: 8, topic: `House`, topicKr: `집`, word: `bathroom`, speakText: `bathroom`, pos: `명사`, meaning: `욕실, 화장실`, accept: [`욕실`, `화장실`, `목욕탕`], hint: `세수하고 샤워나 목욕을 하며 용변도 볼 수 있는 집 안의 공간입니다.` },
+      { id: 485, day: 8, topic: `House`, topicKr: `집`, word: `ceiling`, speakText: `ceiling`, pos: `명사`, meaning: `천장`, accept: [`천장`, `천정`], hint: `방이나 건물 실내에서 고개를 들어 위를 보면 보이는 윗면입니다.` },
+      { id: 486, day: 8, topic: `House`, topicKr: `집`, word: `shelf`, speakText: `shelf`, pos: `명사`, meaning: `선반, 책장`, accept: [`선반`, `책장`, `책꽂이`], hint: `책이나 그릇, 물건 등을 올려놓고 정리할 수 있도록 벽이나 가구에 댄 판입니다.` },
+      { id: 487, day: 8, topic: `House`, topicKr: `집`, word: `drawer`, speakText: `drawer`, pos: `명사`, meaning: `서랍`, accept: [`서랍`, `서랍장`], hint: `책상이나 옷장에 끼워 넣고 필요할 때 앞으로 잡아당겨 물건을 꺼내는 칸입니다.` },
+      { id: 488, day: 8, topic: `House`, topicKr: `집`, word: `lamp`, speakText: `lamp`, pos: `명사`, meaning: `램프, 등, 전등`, accept: [`램프`, `등`, `전등`, `조명`, `스탠드`], hint: `어두운 방이나 책상 위를 환하게 밝혀 주는 조명 기구입니다.` },
+      { id: 489, day: 8, topic: `House`, topicKr: `집`, word: `sheet`, speakText: `sheet`, pos: `명사`, meaning: `시트, 침대 시트, 종이 한 장`, accept: [`시트`, `침대시트`, `이불홑청`, `한장`, `종이한장`], hint: `침대 매트리스 위에 씌우는 얇은 천이나 얇은 종이 한 장을 가리킵니다.` },
+      { id: 490, day: 8, topic: `House`, topicKr: `집`, word: `stair`, speakText: `stair`, pos: `명사`, meaning: `계단`, accept: [`계단`, `층계`], hint: `아래층과 위층 사이를 걸어서 오르내릴 수 있도록 만든 단입니다.` },
+      { id: 491, day: 8, topic: `House`, topicKr: `집`, word: `scale`, speakText: `scale`, pos: `명사`, meaning: `저울, 규모, 비늘`, accept: [`저울`, `체중계`, `규모`, `눈금`, `비늘`], hint: `무게를 재는 저울이나 체중계, 또는 어떤 일의 크기·규모를 뜻합니다.` },
+      { id: 492, day: 8, topic: `House`, topicKr: `집`, word: `sink`, speakText: `sink`, pos: `명사/동사`, meaning: `싱크대, 개수대, 가라앉다`, accept: [`싱크대`, `개수대`, `세면대`, `가라앉다`, `침몰하다`], hint: `부엌이나 욕실에서 설거지·세수를 하는 개수대, 또는 물속으로 가라앉는 뜻입니다.` },
+      { id: 493, day: 8, topic: `House`, topicKr: `집`, word: `tap`, speakText: `tap`, pos: `명사/동사`, meaning: `수도꼭지, 가볍게 두드리다`, accept: [`수도꼭지`, `수도`, `가볍게두드리다`, `톡톡두드리다`, `두드리다`, `탭`], hint: `돌리거나 올려 물이 나오게 하는 수도꼭지, 또는 손끝으로 톡톡 두드리는 동작입니다.` },
+      { id: 494, day: 8, topic: `House`, topicKr: `집`, word: `turn on`, speakText: `turn on`, pos: `숙어/표현`, meaning: `~을 켜다, 틀다`, accept: [`~을 켜다`, `~을 틀다`, `켜다`, `틀다`, `불을켜다`, `전원을켜다`], hint: `전등 스위치나 텔레비전, 수도꼭지 등을 작동하게 켜고 트는 표현입니다.` },
+      { id: 495, day: 8, topic: `House`, topicKr: `집`, word: `in place`, speakText: `in place`, pos: `숙어/표현`, meaning: `제자리에, 제자리에 있는`, accept: [`제자리에`, `제자리에있는`, `제자리`, `준비되어있는`, `시행중인`], hint: `물건이나 사람이 흩어지지 않고 원래 있어야 할 올바른 자리에 놓여 있는 상태입니다.` }
     ];
 
     const DAY_INFO = {
@@ -2424,6 +2456,7 @@
       5: { en: `Clothes`, kr: `의복` },
       6: { en: `Food`, kr: `음식` },
       7: { en: `Cooking`, kr: `요리` },
+      8: { en: `House`, kr: `집` },
       33: { en: `Space`, kr: `우주` },
       34: { en: `Energy`, kr: `에너지` },
       35: { en: `Education`, kr: `교육` },
