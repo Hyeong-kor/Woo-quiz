@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="artifact-type" content="tool">
   <meta name="design-style" content="sticker">
-  <title>영어 단어 듣기 퀴즈 — Day 01~08, 33~40 · Lesson 1</title>
+  <title>영어 단어 듣기 퀴즈 — Day 01~09, 33~40 · Lesson 1~2</title>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
   <style>
@@ -1535,10 +1535,10 @@
             <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
             <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
           </svg>
-          <span>Previous Check (Day 01–08, 33–40) · Lesson 1</span>
+          <span>Previous Check (Day 01–09, 33–40) · Lesson 1–2</span>
         </div>
         <h1 class="display">영단어 <em>듣기</em> 퀴즈</h1>
-        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day(01~08, 33~40 · 480단어)와 Lesson(Lesson 1 Color Me Healthy · 15단어) 총 495개 단어를 따로 또는 함께 선택해 테스트할 수 있습니다. Lesson은 발음·뜻 랜덤 출제와 스펠링 테스트를 지원합니다.</p>
+        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day(01~09, 33~40 · 510단어)와 Lesson(Lesson 1~2 · 30단어) 총 540개 단어를 따로 또는 함께 선택해 테스트할 수 있습니다. Lesson은 발음·뜻 랜덤 출제와 스펠링 테스트를 지원합니다.</p>
       </div>
 
       <nav class="segmented" aria-label="화면 전환">
@@ -1601,13 +1601,13 @@
         <div class="control-group">
           <span class="field-label">
             <span>출제 범위 (Day / Lesson 선택)</span>
-            <span id="pool-size-label">495단어 선택됨</span>
+            <span id="pool-size-label">540단어 선택됨</span>
           </span>
           <div class="chip-row" id="day-filter-chips">
             <button type="button" class="chip selected" data-day="all" onclick="toggleDayFilter('all')">전체 (Day + Lesson)</button>
             <button type="button" class="chip" data-day="group-day" onclick="toggleDayFilter('group-day')">Day 전체</button>
             <button type="button" class="chip" data-day="group-lesson" onclick="toggleDayFilter('group-lesson')">Lesson 전체</button>
-            <div class="chip-group-heading"><span>Day</span><span>480단어</span></div>
+            <div class="chip-group-heading"><span>Day</span><span>510단어</span></div>
             <button type="button" class="chip selected" data-day="1" onclick="toggleDayFilter(1)">Day 01 성격</button>
             <button type="button" class="chip selected" data-day="2" onclick="toggleDayFilter(2)">Day 02 사람 묘사</button>
             <button type="button" class="chip selected" data-day="3" onclick="toggleDayFilter(3)">Day 03 감정</button>
@@ -1616,6 +1616,7 @@
             <button type="button" class="chip selected" data-day="6" onclick="toggleDayFilter(6)">Day 06 음식</button>
             <button type="button" class="chip selected" data-day="7" onclick="toggleDayFilter(7)">Day 07 요리</button>
             <button type="button" class="chip selected" data-day="8" onclick="toggleDayFilter(8)">Day 08 집</button>
+            <button type="button" class="chip selected" data-day="9" onclick="toggleDayFilter(9)">Day 09 교통수단</button>
             <button type="button" class="chip selected" data-day="33" onclick="toggleDayFilter(33)">Day 33 우주</button>
             <button type="button" class="chip selected" data-day="34" onclick="toggleDayFilter(34)">Day 34 에너지</button>
             <button type="button" class="chip selected" data-day="35" onclick="toggleDayFilter(35)">Day 35 교육</button>
@@ -1624,8 +1625,9 @@
             <button type="button" class="chip selected" data-day="38" onclick="toggleDayFilter(38)">Day 38 정치·법률</button>
             <button type="button" class="chip selected" data-day="39" onclick="toggleDayFilter(39)">Day 39 역사·종교</button>
             <button type="button" class="chip selected" data-day="40" onclick="toggleDayFilter(40)">Day 40 세계</button>
-            <div class="chip-group-heading"><span>Lesson</span><span>15단어</span></div>
+            <div class="chip-group-heading"><span>Lesson</span><span>30단어</span></div>
             <button type="button" class="chip selected chip-lesson-wide" data-day="101" onclick="toggleDayFilter(101)">Lesson 1 · Color Me Healthy (15)</button>
+            <button type="button" class="chip selected chip-lesson-wide" data-day="102" onclick="toggleDayFilter(102)">Lesson 2 · How to Make Fruit Sweeter (15)</button>
             <button type="button" class="chip" id="chip-mistakes-only" data-day="mistakes" onclick="toggleDayFilter('mistakes')">오답만 복습</button>
           </div>
         </div>
@@ -1853,9 +1855,9 @@
         <div class="control-group" style="margin-bottom: 0;">
           <span class="field-label">단어장 필터</span>
           <div class="chip-row" id="wb-filter-chips">
-            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (495)</button>
-            <button type="button" class="chip" data-wb="group-day" onclick="setWordbookFilter('group-day')">Day 전체 (480)</button>
-            <button type="button" class="chip" data-wb="group-lesson" onclick="setWordbookFilter('group-lesson')">Lesson 전체 (15)</button>
+            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (540)</button>
+            <button type="button" class="chip" data-wb="group-day" onclick="setWordbookFilter('group-day')">Day 전체 (510)</button>
+            <button type="button" class="chip" data-wb="group-lesson" onclick="setWordbookFilter('group-lesson')">Lesson 전체 (30)</button>
             <button type="button" class="chip" data-wb="1" onclick="setWordbookFilter(1)">Day 01 성격</button>
             <button type="button" class="chip" data-wb="2" onclick="setWordbookFilter(2)">Day 02 사람 묘사</button>
             <button type="button" class="chip" data-wb="3" onclick="setWordbookFilter(3)">Day 03 감정</button>
@@ -1864,6 +1866,7 @@
             <button type="button" class="chip" data-wb="6" onclick="setWordbookFilter(6)">Day 06 음식</button>
             <button type="button" class="chip" data-wb="7" onclick="setWordbookFilter(7)">Day 07 요리</button>
             <button type="button" class="chip" data-wb="8" onclick="setWordbookFilter(8)">Day 08 집</button>
+            <button type="button" class="chip" data-wb="9" onclick="setWordbookFilter(9)">Day 09 교통수단</button>
             <button type="button" class="chip" data-wb="33" onclick="setWordbookFilter(33)">Day 33 우주</button>
             <button type="button" class="chip" data-wb="34" onclick="setWordbookFilter(34)">Day 34 에너지</button>
             <button type="button" class="chip" data-wb="35" onclick="setWordbookFilter(35)">Day 35 교육</button>
@@ -1873,6 +1876,7 @@
             <button type="button" class="chip" data-wb="39" onclick="setWordbookFilter(39)">Day 39 역사·종교</button>
             <button type="button" class="chip" data-wb="40" onclick="setWordbookFilter(40)">Day 40 세계</button>
             <button type="button" class="chip" data-wb="101" onclick="setWordbookFilter(101)">Lesson 1 Color Me Healthy</button>
+            <button type="button" class="chip" data-wb="102" onclick="setWordbookFilter(102)">Lesson 2 How to Make Fruit Sweeter</button>
             <button type="button" class="chip" data-wb="mistakes" onclick="setWordbookFilter('mistakes')">오답 노트</button>
           </div>
         </div>
@@ -1893,12 +1897,12 @@
       <div id="wb-grid" class="card-grid"></div>
       <div id="wb-empty-state" class="empty-state hidden">
         <p style="font-weight: 700; margin: 0;" id="wb-empty-msg">표시할 단어가 없습니다.</p>
-        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 495단어 보기</button>
+        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 540단어 보기</button>
       </div>
     </section>
 
     <footer class="source-footer">
-      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 06 Food · Day 07 Cooking · Day 08 House · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World · 480단어) &amp; Lesson 1 Color Me Healthy (15단어) 총 495개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
+      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 06 Food · Day 07 Cooking · Day 08 House · Day 09 Transportation · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World · 510단어) &amp; Lesson 1 Color Me Healthy · Lesson 2 How to Make Fruit Sweeter (30단어) 총 540개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
     </footer>
   </div>
 
@@ -2445,7 +2449,52 @@
       { id: 492, day: 8, topic: `House`, topicKr: `집`, word: `sink`, speakText: `sink`, pos: `명사/동사`, meaning: `싱크대, 개수대, 가라앉다`, accept: [`싱크대`, `개수대`, `세면대`, `가라앉다`, `침몰하다`], hint: `부엌이나 욕실에서 설거지·세수를 하는 개수대, 또는 물속으로 가라앉는 뜻입니다.` },
       { id: 493, day: 8, topic: `House`, topicKr: `집`, word: `tap`, speakText: `tap`, pos: `명사/동사`, meaning: `수도꼭지, 가볍게 두드리다`, accept: [`수도꼭지`, `수도`, `가볍게두드리다`, `톡톡두드리다`, `두드리다`, `탭`], hint: `돌리거나 올려 물이 나오게 하는 수도꼭지, 또는 손끝으로 톡톡 두드리는 동작입니다.` },
       { id: 494, day: 8, topic: `House`, topicKr: `집`, word: `turn on`, speakText: `turn on`, pos: `숙어/표현`, meaning: `~을 켜다, 틀다`, accept: [`~을 켜다`, `~을 틀다`, `켜다`, `틀다`, `불을켜다`, `전원을켜다`], hint: `전등 스위치나 텔레비전, 수도꼭지 등을 작동하게 켜고 트는 표현입니다.` },
-      { id: 495, day: 8, topic: `House`, topicKr: `집`, word: `in place`, speakText: `in place`, pos: `숙어/표현`, meaning: `제자리에, 제자리에 있는`, accept: [`제자리에`, `제자리에있는`, `제자리`, `준비되어있는`, `시행중인`], hint: `물건이나 사람이 흩어지지 않고 원래 있어야 할 올바른 자리에 놓여 있는 상태입니다.` }
+      { id: 495, day: 8, topic: `House`, topicKr: `집`, word: `in place`, speakText: `in place`, pos: `숙어/표현`, meaning: `제자리에, 제자리에 있는`, accept: [`제자리에`, `제자리에있는`, `제자리`, `준비되어있는`, `시행중인`], hint: `물건이나 사람이 흩어지지 않고 원래 있어야 할 올바른 자리에 놓여 있는 상태입니다.` },
+      { id: 496, day: 9, topic: `Transportation`, topicKr: `교통수단`, word: `park`, speakText: `park`, pos: `동사/명사`, meaning: `주차하다, 공원`, accept: [`주차하다`, `공원`, `차를세우다`], hint: `자동차를 일정한 곳에 세워 두거나, 나무와 잔디가 있는 공원을 뜻합니다.` },
+      { id: 497, day: 9, topic: `Transportation`, topicKr: `교통수단`, word: `stop`, speakText: `stop`, pos: `명사/동사`, meaning: `정류장, 멈추다, 정지하다`, accept: [`정류장`, `멈추다`, `정지하다`, `서다`, `중단하다`], hint: `버스나 기차가 승객을 태우려 멈추는 정거장, 또는 움직임을 멈추는 동작입니다.` },
+      { id: 498, day: 9, topic: `Transportation`, topicKr: `교통수단`, word: `drive`, speakText: `drive`, pos: `동사/명사`, meaning: `운전하다, 드라이브`, accept: [`운전하다`, `드라이브`, `몰다`, `차로데려다주다`], hint: `자동차 핸들을 잡고 도로를 따라 몰고 가는 동작이나 차를 타고 나가는 드라이브입니다.` },
+      { id: 499, day: 9, topic: `Transportation`, topicKr: `교통수단`, word: `subway`, speakText: `subway`, pos: `명사`, meaning: `지하철`, accept: [`지하철`, `전철`, `지하도`], hint: `땅 아래 굴을 뚫어 만든 선로를 달리는 도시의 대중교통 철도입니다.` },
+      { id: 500, day: 9, topic: `Transportation`, topicKr: `교통수단`, word: `seat`, speakText: `seat`, pos: `명사/동사`, meaning: `좌석, 자리, 앉히다`, accept: [`좌석`, `자리`, `의자`, `앉히다`, `착석시키다`], hint: `버스, 기차, 비행기 등에서 사람이 앉을 수 있도록 마련된 자리입니다.` },
+      { id: 501, day: 9, topic: `Transportation`, topicKr: `교통수단`, word: `road`, speakText: `road`, pos: `명사`, meaning: `길, 도로`, accept: [`길`, `도로`, `차도`], hint: `사람이나 자동차가 오갈 수 있도록 닦아 놓은 길이나 도로입니다.` },
+      { id: 502, day: 9, topic: `Transportation`, topicKr: `교통수단`, word: `fare`, speakText: `fare`, pos: `명사`, meaning: `요금, 운임`, accept: [`요금`, `운임`, `차비`, `교통비`], hint: `버스, 택시, 지하철, 비행기 등 교통수단을 이용할 때 내는 돈입니다.` },
+      { id: 503, day: 9, topic: `Transportation`, topicKr: `교통수단`, word: `bicycle`, speakText: `bicycle`, pos: `명사`, meaning: `자전거`, accept: [`자전거`], hint: `두 개의 바퀴와 페달을 발로 밟아 앞으로 굴려 타는 탈것입니다.` },
+      { id: 504, day: 9, topic: `Transportation`, topicKr: `교통수단`, word: `limit`, speakText: `limit`, pos: `명사/동사`, meaning: `제한, 한계, 제한하다`, accept: [`제한`, `한계`, `한도`, `제한하다`, `한정하다`], hint: `속도나 무게, 횟수 등이 넘지 못하도록 정해 놓은 최고치나 범위를 뜻합니다.` },
+      { id: 505, day: 9, topic: `Transportation`, topicKr: `교통수단`, word: `route`, speakText: `route`, pos: `명사`, meaning: `길, 경로, 노선`, accept: [`길`, `경로`, `노선`, `항로`, `루트`], hint: `출발지에서 목적지까지 이동하기 위해 따라가는 정해진 길이나 버스·비행기 노선입니다.` },
+      { id: 506, day: 9, topic: `Transportation`, topicKr: `교통수단`, word: `cross`, speakText: `cross`, pos: `동사/명사`, meaning: `건너다, 가로지르다, 십자가`, accept: [`건너다`, `가로지르다`, `횡단하다`, `교차하다`, `십자가`], hint: `도로의 한쪽에서 맞은편으로 건너가거나 강을 가로지르는 동작입니다.` },
+      { id: 507, day: 9, topic: `Transportation`, topicKr: `교통수단`, word: `track`, speakText: `track`, pos: `명사`, meaning: `선로, 철로, 길, 트랙`, accept: [`선로`, `철로`, `길`, `트랙`, `경주로`, `자국`, `흔적`], hint: `기차가 달리는 쇠로 된 선로나 육상 경기장의 달리기 트랙, 바퀴 자국을 뜻합니다.` },
+      { id: 508, day: 9, topic: `Transportation`, topicKr: `교통수단`, word: `rail`, speakText: `rail`, pos: `명사`, meaning: `철로, 레일, 난간`, accept: [`철로`, `레일`, `철도`, `난간`, `가로장`], hint: `기차 바퀴가 굴러가는 길다란 쇠 레일이나 계단·다리 옆의 안전 난간입니다.` },
+      { id: 509, day: 9, topic: `Transportation`, topicKr: `교통수단`, word: `curve`, speakText: `curve`, pos: `명사/동사`, meaning: `곡선, 커브, 구부러지다`, accept: [`곡선`, `커브`, `굽이`, `구부러지다`, `휘다`], hint: `도로가 직선이 아니라 둥글게 휘어져 꺾이는 구간이나 구부러지는 모양입니다.` },
+      { id: 510, day: 9, topic: `Transportation`, topicKr: `교통수단`, word: `sign`, speakText: `sign`, pos: `명사/동사`, meaning: `표지판, 신호, 서명하다`, accept: [`표지판`, `표지`, `신호`, `징후`, `서명하다`, `사인하다`], hint: `도로 옆에서 방향이나 주의사항을 알려 주는 표지판, 또는 문서에 서명하는 뜻입니다.` },
+      { id: 511, day: 9, topic: `Transportation`, topicKr: `교통수단`, word: `station`, speakText: `station`, pos: `명사`, meaning: `역, 정거장`, accept: [`역`, `정거장`, `기차역`, `지하철역`, `방송국`], hint: `기차나 지하철, 버스 등이 서고 사람들이 타고 내리는 역이나 정거장입니다.` },
+      { id: 512, day: 9, topic: `Transportation`, topicKr: `교통수단`, word: `wheel`, speakText: `wheel`, pos: `명사`, meaning: `바퀴, 운전대`, accept: [`바퀴`, `수레바퀴`, `운전대`, `핸들`], hint: `자동차나 자전거가 굴러갈 수 있게 달린 둥근 바퀴나 운전석의 핸들입니다.` },
+      { id: 513, day: 9, topic: `Transportation`, topicKr: `교통수단`, word: `license`, speakText: `license`, pos: `명사`, meaning: `면허, 면허증, 자격증`, accept: [`면허`, `면허증`, `운전면허`, `자격증`, `허가증`], hint: `자동차 운전이나 특정 일을 합법적으로 할 수 있도록 나라에서 내주는 공식 면허증입니다.` },
+      { id: 514, day: 9, topic: `Transportation`, topicKr: `교통수단`, word: `accident`, speakText: `accident`, pos: `명사`, meaning: `사고, 우연`, accept: [`사고`, `교통사고`, `우연`, `사건`], hint: `예상하지 못한 순간에 갑자기 일어나 피해나 부상을 입는 교통사고 등의 사건입니다.` },
+      { id: 515, day: 9, topic: `Transportation`, topicKr: `교통수단`, word: `traffic`, speakText: `traffic`, pos: `명사`, meaning: `교통, 교통량`, accept: [`교통`, `교통량`, `차량통행`, `통행`], hint: `도로 위를 오가는 자동차들과 사람들의 이동 흐름이나 차량의 양을 뜻합니다.` },
+      { id: 516, day: 9, topic: `Transportation`, topicKr: `교통수단`, word: `forward`, speakText: `forward`, pos: `부사/형용사`, meaning: `앞으로, 앞쪽의`, accept: [`앞으로`, `앞쪽에`, `앞쪽의`, `전방으로`, `전진하여`], hint: `뒤가 아니라 바라보고 있는 정면 방향을 향해 나아가는 것을 뜻합니다.` },
+      { id: 517, day: 9, topic: `Transportation`, topicKr: `교통수단`, word: `transfer`, speakText: `transfer`, pos: `동사/명사`, meaning: `갈아타다, 환승하다, 옮기다`, accept: [`갈아타다`, `환승하다`, `환승`, `옮기다`, `이동하다`, `이체하다`], hint: `타고 오던 지하철이나 버스에서 다른 노선의 교통수단으로 바꿔 타는 것을 말합니다.` },
+      { id: 518, day: 9, topic: `Transportation`, topicKr: `교통수단`, word: `passenger`, speakText: `passenger`, pos: `명사`, meaning: `승객, 탑승객`, accept: [`승객`, `탑승객`, `여객`], hint: `직접 운전하지 않고 버스, 기차, 비행기 등에 돈을 내고 타고 이동하는 사람입니다.` },
+      { id: 519, day: 9, topic: `Transportation`, topicKr: `교통수단`, word: `harbor`, speakText: `harbor`, pos: `명사`, meaning: `항구, 항만`, accept: [`항구`, `항만`, `부두`, `포구`], hint: `큰 배들이 파도를 피해 안전하게 정박하고 짐이나 승객을 내리는 바닷가 항구입니다.` },
+      { id: 520, day: 9, topic: `Transportation`, topicKr: `교통수단`, word: `gas`, speakText: `gas`, pos: `명사`, meaning: `휘발유, 기름, 가스, 기체`, accept: [`휘발유`, `기름`, `가솔린`, `가스`, `기체`], hint: `자동차 엔진에 넣는 연료인 휘발유나 눈에 보이지 않는 기체를 가리킵니다.` },
+      { id: 521, day: 9, topic: `Transportation`, topicKr: `교통수단`, word: `platform`, speakText: `platform`, pos: `명사`, meaning: `승강장, 플랫폼, 연단`, accept: [`승강장`, `플랫폼`, `타는곳`, `연단`], hint: `기차역이나 지하철역에서 열차가 오기를 기다렸다가 타는 높은 단을 말합니다.` },
+      { id: 522, day: 9, topic: `Transportation`, topicKr: `교통수단`, word: `transport`, speakText: `transport`, pos: `동사/명사`, meaning: `수송하다, 운송하다, 교통수단`, accept: [`수송하다`, `운송하다`, `실어나르다`, `운반하다`, `교통수단`, `수송`, `운송`], hint: `사람이나 물건을 한 곳에서 다른 곳으로 실어 나르거나 그에 쓰이는 이동 수단입니다.` },
+      { id: 523, day: 9, topic: `Transportation`, topicKr: `교통수단`, word: `crash`, speakText: `crash`, pos: `동사/명사`, meaning: `충돌하다, 추락하다, 충돌`, accept: [`충돌하다`, `추락하다`, `부딪히다`, `충돌`, `사고`, `추락`], hint: `달리던 차나 비행기가 큰 소리를 내며 세게 부딪히거나 떨어지는 사고입니다.` },
+      { id: 524, day: 9, topic: `Transportation`, topicKr: `교통수단`, word: `get on`, speakText: `get on`, pos: `숙어/표현`, meaning: `~에 타다, 승차하다`, accept: [`~에 타다`, `타다`, `승차하다`, `탑승하다`, `올라타다`], hint: `버스, 기차, 비행기, 자전거 등 대중교통이나 탈것에 올라타는 동작입니다.` },
+      { id: 525, day: 9, topic: `Transportation`, topicKr: `교통수단`, word: `on foot`, speakText: `on foot`, pos: `숙어/표현`, meaning: `걸어서, 도보로`, accept: [`걸어서`, `도보로`, `도보`], hint: `차나 자전거 같은 탈것을 이용하지 않고 자기 두 발로 직접 걸어서 이동하는 표현입니다.` },
+      { id: 526, day: 102, topic: `How to Make Fruit Sweeter`, topicKr: `How to Make Fruit Sweeter`, word: `pineapple`, speakText: `pineapple`, pos: `명사`, meaning: `파인애플`, accept: [`파인애플`], hint: `영영 풀이: a fruit that is yellow on the inside and covered by a thick, spiky skin — 속은 노랗고 겉은 두껍고 뾰족한 껍질로 덮인 과일.` },
+      { id: 527, day: 102, topic: `How to Make Fruit Sweeter`, topicKr: `How to Make Fruit Sweeter`, word: `taste`, speakText: `taste`, pos: `동사`, meaning: `맛보다`, accept: [`맛보다`, `맛을보다`, `맛이나다`, `맛`], hint: `영영 풀이: to sense a flavor in your mouth — 입안에서 음식의 맛을 느끼는 것.` },
+      { id: 528, day: 102, topic: `How to Make Fruit Sweeter`, topicKr: `How to Make Fruit Sweeter`, word: `sweet`, speakText: `sweet`, pos: `형용사`, meaning: `(맛이) 단`, accept: [`단`, `맛이단`, `달콤한`, `달다`, `단맛의`], hint: `영영 풀이: tasting like sugar — 설탕처럼 달콤한 맛이 나는 상태.` },
+      { id: 529, day: 102, topic: `How to Make Fruit Sweeter`, topicKr: `How to Make Fruit Sweeter`, word: `salt`, speakText: `salt`, pos: `명사`, meaning: `소금, 식염`, accept: [`소금`, `식염`], hint: `영영 풀이: a white substance used to make food taste better — 음식의 맛을 좋게 하려고 넣는 하얀 물질.` },
+      { id: 530, day: 102, topic: `How to Make Fruit Sweeter`, topicKr: `How to Make Fruit Sweeter`, word: `strange`, speakText: `strange`, pos: `형용사`, meaning: `이상한, 낯선`, accept: [`이상한`, `낯선`, `기이한`, `특이한`], hint: `영영 풀이: being unusual — 평소와 달리 특이하고 이상한 상태.` },
+      { id: 531, day: 102, topic: `How to Make Fruit Sweeter`, topicKr: `How to Make Fruit Sweeter`, word: `pinch`, speakText: `pinch`, pos: `명사`, meaning: `(한) 꼬집, 한 자밤`, accept: [`한꼬집`, `꼬집`, `한자밤`, `자밤`, `소량`, `아주적은양`], hint: `영영 풀이: a very small amount of something — 손가락으로 살짝 집을 만큼 아주 적은 양.` },
+      { id: 532, day: 102, topic: `How to Make Fruit Sweeter`, topicKr: `How to Make Fruit Sweeter`, word: `natural`, speakText: `natural`, pos: `형용사`, meaning: `자연의`, accept: [`자연의`, `천연의`, `자연스러운`, `타고난`], hint: `영영 풀이: existing inside something already — 인위적이지 않고 원래부터 자연스럽게 들어 있는 상태.` },
+      { id: 533, day: 102, topic: `How to Make Fruit Sweeter`, topicKr: `How to Make Fruit Sweeter`, word: `hide`, speakText: `hide`, pos: `동사`, meaning: `숨기다`, accept: [`숨기다`, `감추다`, `숨다`], hint: `영영 풀이: to make something unnoticeable — 눈에 띄거나 느껴지지 않게 가리고 감추는 것.` },
+      { id: 534, day: 102, topic: `How to Make Fruit Sweeter`, topicKr: `How to Make Fruit Sweeter`, word: `bitter`, speakText: `bitter`, pos: `형용사`, meaning: `(맛이) 쓴`, accept: [`쓴`, `맛이쓴`, `쓰다`, `쓴맛의`], hint: `영영 풀이: having a sharp or unpleasant taste — 날카롭거나 씁쓸하고 불쾌한 맛이 나는 상태.` },
+      { id: 535, day: 102, topic: `How to Make Fruit Sweeter`, topicKr: `How to Make Fruit Sweeter`, word: `flavor`, speakText: `flavor`, pos: `명사`, meaning: `맛, 풍미`, accept: [`맛`, `풍미`, `향미`, `향`], hint: `영영 풀이: something that affects one's sense of taste — 미각에 영향을 주는 음식 특유의 맛과 풍미.` },
+      { id: 536, day: 102, topic: `How to Make Fruit Sweeter`, topicKr: `How to Make Fruit Sweeter`, word: `grill`, speakText: `grill`, pos: `명사`, meaning: `그릴, 석쇠`, accept: [`그릴`, `석쇠`, `불판`], hint: `영영 풀이: a device where food is cooked on a metal frame — 금속 틀 위에 음식을 올려놓고 굽는 기구.` },
+      { id: 537, day: 102, topic: `How to Make Fruit Sweeter`, topicKr: `How to Make Fruit Sweeter`, word: `barbecue`, speakText: `barbecue`, pos: `명사`, meaning: `바비큐 (파티)`, accept: [`바비큐`, `바비큐파티`, `바베큐`, `바베큐파티`], hint: `영영 풀이: an outdoor party where food is cooked on a barbecue — 야외에서 고기나 음식을 구워 먹는 바비큐 파티.` },
+      { id: 538, day: 102, topic: `How to Make Fruit Sweeter`, topicKr: `How to Make Fruit Sweeter`, word: `shake`, speakText: `shake`, pos: `동사`, meaning: `흔들다`, accept: [`흔들다`, `흔들리다`, `떨다`], hint: `영영 풀이: to move something back and forth or up and down quickly — 앞뒤나 위아래로 빠르게 움직여 흔드는 것.` },
+      { id: 539, day: 102, topic: `How to Make Fruit Sweeter`, topicKr: `How to Make Fruit Sweeter`, word: `sour`, speakText: `sour`, pos: `형용사`, meaning: `(맛이) 신`, accept: [`신`, `맛이신`, `시다`, `시큼한`, `신맛의`], hint: `영영 풀이: tasting like a lemon — 레몬처럼 새콤하고 신 맛이 나는 상태.` },
+      { id: 540, day: 102, topic: `How to Make Fruit Sweeter`, topicKr: `How to Make Fruit Sweeter`, word: `healthy`, speakText: `healthy`, pos: `형용사`, meaning: `건강한, 건강에 좋은`, accept: [`건강한`, `건강에좋은`, `건전한`], hint: `영영 풀이: having good health — 몸이 건강하거나 건강에 이로운 상태.` }
     ];
 
     const DAY_INFO = {
@@ -2457,6 +2506,7 @@
       6: { en: `Food`, kr: `음식` },
       7: { en: `Cooking`, kr: `요리` },
       8: { en: `House`, kr: `집` },
+      9: { en: `Transportation`, kr: `교통수단` },
       33: { en: `Space`, kr: `우주` },
       34: { en: `Energy`, kr: `에너지` },
       35: { en: `Education`, kr: `교육` },
@@ -2465,7 +2515,8 @@
       38: { en: `Politics & Law`, kr: `정치와 법률` },
       39: { en: `History & Religion`, kr: `역사와 종교` },
       40: { en: `The World`, kr: `세계` },
-      101: { en: `Color Me Healthy`, kr: `Color Me Healthy`, group: `lesson`, label: `Lesson 1` }
+      101: { en: `Color Me Healthy`, kr: `Color Me Healthy`, group: `lesson`, label: `Lesson 1` },
+      102: { en: `How to Make Fruit Sweeter`, kr: `How to Make Fruit Sweeter`, group: `lesson`, label: `Lesson 2` }
     };
     const ALL_DAYS = Object.keys(DAY_INFO).map(Number);
     const DAY_GROUP_IDS = ALL_DAYS.filter(d => (DAY_INFO[d].group || `day`) === `day`);
