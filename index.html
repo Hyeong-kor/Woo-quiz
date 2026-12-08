@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="artifact-type" content="tool">
   <meta name="design-style" content="sticker">
-  <title>영어 단어 듣기 퀴즈 — Day 01~09, 33~40 · Lesson 1~2</title>
+  <title>영어 단어 듣기 퀴즈 — Day 01~10, 33~40 · Lesson 1~3</title>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
   <style>
@@ -1535,10 +1535,10 @@
             <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
             <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
           </svg>
-          <span>Previous Check (Day 01–09, 33–40) · Lesson 1–2</span>
+          <span>Previous Check (Day 01–10, 33–40) · Lesson 1–3</span>
         </div>
         <h1 class="display">영단어 <em>듣기</em> 퀴즈</h1>
-        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day(01~09, 33~40 · 510단어)와 Lesson(Lesson 1~2 · 30단어) 총 540개 단어를 따로 또는 함께 선택해 테스트할 수 있습니다. Lesson은 발음·뜻 랜덤 출제와 스펠링 테스트를 지원합니다.</p>
+        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day(01~10, 33~40 · 540단어)와 Lesson(Lesson 1~3 · 45단어) 총 585개 단어를 따로 또는 함께 선택해 테스트할 수 있습니다. Lesson은 발음·뜻 랜덤 출제와 스펠링 테스트를 지원합니다.</p>
       </div>
 
       <nav class="segmented" aria-label="화면 전환">
@@ -1601,13 +1601,13 @@
         <div class="control-group">
           <span class="field-label">
             <span>출제 범위 (Day / Lesson 선택)</span>
-            <span id="pool-size-label">540단어 선택됨</span>
+            <span id="pool-size-label">585단어 선택됨</span>
           </span>
           <div class="chip-row" id="day-filter-chips">
             <button type="button" class="chip selected" data-day="all" onclick="toggleDayFilter('all')">전체 (Day + Lesson)</button>
             <button type="button" class="chip" data-day="group-day" onclick="toggleDayFilter('group-day')">Day 전체</button>
             <button type="button" class="chip" data-day="group-lesson" onclick="toggleDayFilter('group-lesson')">Lesson 전체</button>
-            <div class="chip-group-heading"><span>Day</span><span>510단어</span></div>
+            <div class="chip-group-heading"><span>Day</span><span>540단어</span></div>
             <button type="button" class="chip selected" data-day="1" onclick="toggleDayFilter(1)">Day 01 성격</button>
             <button type="button" class="chip selected" data-day="2" onclick="toggleDayFilter(2)">Day 02 사람 묘사</button>
             <button type="button" class="chip selected" data-day="3" onclick="toggleDayFilter(3)">Day 03 감정</button>
@@ -1617,6 +1617,7 @@
             <button type="button" class="chip selected" data-day="7" onclick="toggleDayFilter(7)">Day 07 요리</button>
             <button type="button" class="chip selected" data-day="8" onclick="toggleDayFilter(8)">Day 08 집</button>
             <button type="button" class="chip selected" data-day="9" onclick="toggleDayFilter(9)">Day 09 교통수단</button>
+            <button type="button" class="chip selected" data-day="10" onclick="toggleDayFilter(10)">Day 10 사무실</button>
             <button type="button" class="chip selected" data-day="33" onclick="toggleDayFilter(33)">Day 33 우주</button>
             <button type="button" class="chip selected" data-day="34" onclick="toggleDayFilter(34)">Day 34 에너지</button>
             <button type="button" class="chip selected" data-day="35" onclick="toggleDayFilter(35)">Day 35 교육</button>
@@ -1625,9 +1626,10 @@
             <button type="button" class="chip selected" data-day="38" onclick="toggleDayFilter(38)">Day 38 정치·법률</button>
             <button type="button" class="chip selected" data-day="39" onclick="toggleDayFilter(39)">Day 39 역사·종교</button>
             <button type="button" class="chip selected" data-day="40" onclick="toggleDayFilter(40)">Day 40 세계</button>
-            <div class="chip-group-heading"><span>Lesson</span><span>30단어</span></div>
+            <div class="chip-group-heading"><span>Lesson</span><span>45단어</span></div>
             <button type="button" class="chip selected chip-lesson-wide" data-day="101" onclick="toggleDayFilter(101)">Lesson 1 · Color Me Healthy (15)</button>
             <button type="button" class="chip selected chip-lesson-wide" data-day="102" onclick="toggleDayFilter(102)">Lesson 2 · How to Make Fruit Sweeter (15)</button>
+            <button type="button" class="chip selected chip-lesson-wide" data-day="103" onclick="toggleDayFilter(103)">Lesson 3 · Cézanne's Apples (15)</button>
             <button type="button" class="chip" id="chip-mistakes-only" data-day="mistakes" onclick="toggleDayFilter('mistakes')">오답만 복습</button>
           </div>
         </div>
@@ -1855,9 +1857,9 @@
         <div class="control-group" style="margin-bottom: 0;">
           <span class="field-label">단어장 필터</span>
           <div class="chip-row" id="wb-filter-chips">
-            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (540)</button>
-            <button type="button" class="chip" data-wb="group-day" onclick="setWordbookFilter('group-day')">Day 전체 (510)</button>
-            <button type="button" class="chip" data-wb="group-lesson" onclick="setWordbookFilter('group-lesson')">Lesson 전체 (30)</button>
+            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (585)</button>
+            <button type="button" class="chip" data-wb="group-day" onclick="setWordbookFilter('group-day')">Day 전체 (540)</button>
+            <button type="button" class="chip" data-wb="group-lesson" onclick="setWordbookFilter('group-lesson')">Lesson 전체 (45)</button>
             <button type="button" class="chip" data-wb="1" onclick="setWordbookFilter(1)">Day 01 성격</button>
             <button type="button" class="chip" data-wb="2" onclick="setWordbookFilter(2)">Day 02 사람 묘사</button>
             <button type="button" class="chip" data-wb="3" onclick="setWordbookFilter(3)">Day 03 감정</button>
@@ -1867,6 +1869,7 @@
             <button type="button" class="chip" data-wb="7" onclick="setWordbookFilter(7)">Day 07 요리</button>
             <button type="button" class="chip" data-wb="8" onclick="setWordbookFilter(8)">Day 08 집</button>
             <button type="button" class="chip" data-wb="9" onclick="setWordbookFilter(9)">Day 09 교통수단</button>
+            <button type="button" class="chip" data-wb="10" onclick="setWordbookFilter(10)">Day 10 사무실</button>
             <button type="button" class="chip" data-wb="33" onclick="setWordbookFilter(33)">Day 33 우주</button>
             <button type="button" class="chip" data-wb="34" onclick="setWordbookFilter(34)">Day 34 에너지</button>
             <button type="button" class="chip" data-wb="35" onclick="setWordbookFilter(35)">Day 35 교육</button>
@@ -1877,6 +1880,7 @@
             <button type="button" class="chip" data-wb="40" onclick="setWordbookFilter(40)">Day 40 세계</button>
             <button type="button" class="chip" data-wb="101" onclick="setWordbookFilter(101)">Lesson 1 Color Me Healthy</button>
             <button type="button" class="chip" data-wb="102" onclick="setWordbookFilter(102)">Lesson 2 How to Make Fruit Sweeter</button>
+            <button type="button" class="chip" data-wb="103" onclick="setWordbookFilter(103)">Lesson 3 Cézanne's Apples</button>
             <button type="button" class="chip" data-wb="mistakes" onclick="setWordbookFilter('mistakes')">오답 노트</button>
           </div>
         </div>
@@ -1897,12 +1901,12 @@
       <div id="wb-grid" class="card-grid"></div>
       <div id="wb-empty-state" class="empty-state hidden">
         <p style="font-weight: 700; margin: 0;" id="wb-empty-msg">표시할 단어가 없습니다.</p>
-        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 540단어 보기</button>
+        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 585단어 보기</button>
       </div>
     </section>
 
     <footer class="source-footer">
-      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 06 Food · Day 07 Cooking · Day 08 House · Day 09 Transportation · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World · 510단어) &amp; Lesson 1 Color Me Healthy · Lesson 2 How to Make Fruit Sweeter (30단어) 총 540개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
+      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 06 Food · Day 07 Cooking · Day 08 House · Day 09 Transportation · Day 10 In the Office · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World · 540단어) &amp; Lesson 1 Color Me Healthy · Lesson 2 How to Make Fruit Sweeter · Lesson 3 Cézanne's Apples (45단어) 총 585개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
     </footer>
   </div>
 
@@ -2494,7 +2498,52 @@
       { id: 537, day: 102, topic: `How to Make Fruit Sweeter`, topicKr: `How to Make Fruit Sweeter`, word: `barbecue`, speakText: `barbecue`, pos: `명사`, meaning: `바비큐 (파티)`, accept: [`바비큐`, `바비큐파티`, `바베큐`, `바베큐파티`], hint: `영영 풀이: an outdoor party where food is cooked on a barbecue — 야외에서 고기나 음식을 구워 먹는 바비큐 파티.` },
       { id: 538, day: 102, topic: `How to Make Fruit Sweeter`, topicKr: `How to Make Fruit Sweeter`, word: `shake`, speakText: `shake`, pos: `동사`, meaning: `흔들다`, accept: [`흔들다`, `흔들리다`, `떨다`], hint: `영영 풀이: to move something back and forth or up and down quickly — 앞뒤나 위아래로 빠르게 움직여 흔드는 것.` },
       { id: 539, day: 102, topic: `How to Make Fruit Sweeter`, topicKr: `How to Make Fruit Sweeter`, word: `sour`, speakText: `sour`, pos: `형용사`, meaning: `(맛이) 신`, accept: [`신`, `맛이신`, `시다`, `시큼한`, `신맛의`], hint: `영영 풀이: tasting like a lemon — 레몬처럼 새콤하고 신 맛이 나는 상태.` },
-      { id: 540, day: 102, topic: `How to Make Fruit Sweeter`, topicKr: `How to Make Fruit Sweeter`, word: `healthy`, speakText: `healthy`, pos: `형용사`, meaning: `건강한, 건강에 좋은`, accept: [`건강한`, `건강에좋은`, `건전한`], hint: `영영 풀이: having good health — 몸이 건강하거나 건강에 이로운 상태.` }
+      { id: 540, day: 102, topic: `How to Make Fruit Sweeter`, topicKr: `How to Make Fruit Sweeter`, word: `healthy`, speakText: `healthy`, pos: `형용사`, meaning: `건강한, 건강에 좋은`, accept: [`건강한`, `건강에좋은`, `건전한`], hint: `영영 풀이: having good health — 몸이 건강하거나 건강에 이로운 상태.` },
+      { id: 541, day: 10, topic: `In the Office`, topicKr: `사무실`, word: `glue`, speakText: `glue`, pos: `명사/동사`, meaning: `풀, 접착제, 풀로 붙이다`, accept: [`풀`, `접착제`, `본드`, `풀로붙이다`, `붙이다`], hint: `종이나 물건을 서로 달라붙게 만드는 풀이나 접착제, 또는 풀로 붙이는 동작입니다.` },
+      { id: 542, day: 10, topic: `In the Office`, topicKr: `사무실`, word: `scissors`, speakText: `scissors`, pos: `명사`, meaning: `가위`, accept: [`가위`], hint: `종이나 천 등을 싹둑 자를 때 쓰는 두 날이 교차하는 문구 도구입니다.` },
+      { id: 543, day: 10, topic: `In the Office`, topicKr: `사무실`, word: `eraser`, speakText: `eraser`, pos: `명사`, meaning: `지우개`, accept: [`지우개`], hint: `연필로 쓴 글씨나 그림이 틀렸을 때 문질러 지우는 도구입니다.` },
+      { id: 544, day: 10, topic: `In the Office`, topicKr: `사무실`, word: `desk`, speakText: `desk`, pos: `명사`, meaning: `책상`, accept: [`책상`, `사무용책상`], hint: `사무실이나 공부방에서 앉아서 서류를 보고 글을 쓸 때 사용하는 가구입니다.` },
+      { id: 545, day: 10, topic: `In the Office`, topicKr: `사무실`, word: `chair`, speakText: `chair`, pos: `명사`, meaning: `의자`, accept: [`의자`], hint: `등받이가 있고 책상 앞 등에 놓아 사람이 앉는 가구입니다.` },
+      { id: 546, day: 10, topic: `In the Office`, topicKr: `사무실`, word: `room`, speakText: `room`, pos: `명사`, meaning: `방, 실, 공간`, accept: [`방`, `실`, `공간`, `여지`, `회의실`], hint: `사무실·회의실 등 벽으로 나뉜 실내 방이나 무언가가 들어갈 수 있는 공간입니다.` },
+      { id: 547, day: 10, topic: `In the Office`, topicKr: `사무실`, word: `company`, speakText: `company`, pos: `명사`, meaning: `회사, 기업, 함께 있음`, accept: [`회사`, `기업`, `동행`, `손님`, `함께있음`], hint: `물건을 만들거나 서비스를 제공하는 기업체, 또는 누군가와 함께 있는 상태를 뜻합니다.` },
+      { id: 548, day: 10, topic: `In the Office`, topicKr: `사무실`, word: `interview`, speakText: `interview`, pos: `명사/동사`, meaning: `면접, 인터뷰, 면접하다`, accept: [`면접`, `인터뷰`, `면접하다`, `면담`, `인터뷰하다`], hint: `직원을 뽑거나 기사를 쓰기 위해 직접 만나 질문하고 이야기를 나누는 자리입니다.` },
+      { id: 549, day: 10, topic: `In the Office`, topicKr: `사무실`, word: `calendar`, speakText: `calendar`, pos: `명사`, meaning: `달력, 일정표`, accept: [`달력`, `캘린더`, `일정표`], hint: `일 년의 달과 날짜, 요일, 주요 일정을 적어 확인하는 달력입니다.` },
+      { id: 550, day: 10, topic: `In the Office`, topicKr: `사무실`, word: `printer`, speakText: `printer`, pos: `명사`, meaning: `프린터, 인쇄기`, accept: [`프린터`, `인쇄기`, `출력기`], hint: `컴퓨터 화면의 문서나 사진을 종이로 뽑아내는 인쇄 기기입니다.` },
+      { id: 551, day: 10, topic: `In the Office`, topicKr: `사무실`, word: `envelope`, speakText: `envelope`, pos: `명사`, meaning: `봉투, 편지 봉투`, accept: [`봉투`, `편지봉투`, `서류봉투`], hint: `편지나 서류를 겉에서 보이지 않게 안에 넣어 부치거나 전달하는 종이 봉투입니다.` },
+      { id: 552, day: 10, topic: `In the Office`, topicKr: `사무실`, word: `folder`, speakText: `folder`, pos: `명사`, meaning: `폴더, 서류철`, accept: [`폴더`, `서류철`, `파일철`], hint: `여러 장의 서류나 파일을 종류별로 깔끔하게 정리해 끼워 두는 보관철입니다.` },
+      { id: 553, day: 10, topic: `In the Office`, topicKr: `사무실`, word: `call`, speakText: `call`, pos: `동사/명사`, meaning: `전화하다, 부르다, 전화`, accept: [`전화하다`, `부르다`, `전화`, `통화`, `호출하다`], hint: `전화기로 누군가에게 연락을 걸거나 큰 소리로 이름을 부르는 동작입니다.` },
+      { id: 554, day: 10, topic: `In the Office`, topicKr: `사무실`, word: `letter`, speakText: `letter`, pos: `명사`, meaning: `편지, 글자, 문자`, accept: [`편지`, `글자`, `문자`, `서신`], hint: `소식을 적어 보내는 편지, 또는 알파벳 같은 한 글자를 가리킵니다.` },
+      { id: 555, day: 10, topic: `In the Office`, topicKr: `사무실`, word: `seal`, speakText: `seal`, pos: `명사/동사`, meaning: `도장, 봉인, 밀봉하다`, accept: [`도장`, `인장`, `봉인`, `밀봉하다`, `봉하다`, `물개`], hint: `공식 문서에 찍는 도장이나 봉투를 풀리지 않게 꽉 닫아 봉인하는 것을 뜻합니다.` },
+      { id: 556, day: 10, topic: `In the Office`, topicKr: `사무실`, word: `clip`, speakText: `clip`, pos: `명사/동사`, meaning: `클립, 집게, 고정하다`, accept: [`클립`, `집게`, `종이집게`, `고정하다`, `끼우다`, `자르다`], hint: `여러 장의 종이가 흩어지지 않도록 끼워서 묶어 주는 작은 금속·플라스틱 집게입니다.` },
+      { id: 557, day: 10, topic: `In the Office`, topicKr: `사무실`, word: `pin`, speakText: `pin`, pos: `명사/동사`, meaning: `핀, 압정, 핀으로 고정하다`, accept: [`핀`, `압정`, `옷핀`, `고정하다`, `핀으로고정하다`], hint: `메모나 종이를 게시판에 꽂아 고정하는 작은 바늘 모양의 핀입니다.` },
+      { id: 558, day: 10, topic: `In the Office`, topicKr: `사무실`, word: `message`, speakText: `message`, pos: `명사`, meaning: `메시지, 전언, 전갈`, accept: [`메시지`, `메세지`, `전언`, `전갈`, `안내문`], hint: `다른 사람에게 말이나 글, 문자로 전하는 소식이나 전달 사항입니다.` },
+      { id: 559, day: 10, topic: `In the Office`, topicKr: `사무실`, word: `bookcase`, speakText: `bookcase`, pos: `명사`, meaning: `책장, 책꽂이`, accept: [`책장`, `책꽂이`, `서가`], hint: `책이나 두꺼운 서류 파일을 세워 보관하도록 선반이 여러 칸 있는 가구입니다.` },
+      { id: 560, day: 10, topic: `In the Office`, topicKr: `사무실`, word: `manager`, speakText: `manager`, pos: `명사`, meaning: `관리자, 매니저, 경영자, 부장`, accept: [`관리자`, `매니저`, `경영자`, `부장`, `지배인`, `감독`], hint: `회사나 팀, 가게의 업무와 직원들을 책임지고 관리하는 직책의 사람입니다.` },
+      { id: 561, day: 10, topic: `In the Office`, topicKr: `사무실`, word: `calculator`, speakText: `calculator`, pos: `명사`, meaning: `계산기`, accept: [`계산기`, `전자계산기`], hint: `더하기, 빼기, 곱하기, 나누기 등 숫자 계산을 빠르고 정확하게 해주는 전자 도구입니다.` },
+      { id: 562, day: 10, topic: `In the Office`, topicKr: `사무실`, word: `stationery`, speakText: `stationery`, pos: `명사`, meaning: `문구, 문구류, 편지지`, accept: [`문구`, `문구류`, `학용품`, `편지지`], hint: `종이, 봉투, 펜, 지우개처럼 글씨를 쓰고 사무를 볼 때 쓰는 모든 문방구용품입니다.` },
+      { id: 563, day: 10, topic: `In the Office`, topicKr: `사무실`, word: `staple`, speakText: `staple`, pos: `명사/동사`, meaning: `스테이플러 심, 철침, 스테이플러로 찍다`, accept: [`스테이플러심`, `철침`, `호치키스심`, `스테이플러로찍다`, `철하다`, `고정하다`], hint: `여러 장의 서류를 단단히 묶기 위해 찍어 박는 ㄷ자 모양 철침이나 철하는 동작입니다.` },
+      { id: 564, day: 10, topic: `In the Office`, topicKr: `사무실`, word: `punch`, speakText: `punch`, pos: `명사/동사`, meaning: `펀치, 구멍 뚫는 도구, 구멍을 뚫다`, accept: [`펀치`, `구멍뚫는도구`, `구멍을뚫다`, `뚫다`, `주먹으로치다`], hint: `서류철에 끼우려고 종이 가장자리에 동그란 구멍을 뚫는 사무 도구입니다.` },
+      { id: 565, day: 10, topic: `In the Office`, topicKr: `사무실`, word: `highlighter`, speakText: `highlighter`, pos: `명사`, meaning: `형광펜`, accept: [`형광펜`, `하이라이터`], hint: `문서나 책에서 중요한 줄과 단어를 눈에 잘 띄게 밝은 색으로 덧칠하는 펜입니다.` },
+      { id: 566, day: 10, topic: `In the Office`, topicKr: `사무실`, word: `document`, speakText: `document`, pos: `명사`, meaning: `문서, 서류`, accept: [`문서`, `서류`, `기록`, `기록하다`], hint: `공식적인 내용이나 업무 기록을 종이나 파일로 작성해 놓은 서류입니다.` },
+      { id: 567, day: 10, topic: `In the Office`, topicKr: `사무실`, word: `printout`, speakText: `printout`, pos: `명사`, meaning: `출력물, 인쇄물`, accept: [`출력물`, `인쇄물`, `프린트물`], hint: `컴퓨터에서 프린터를 통해 종이로 인쇄되어 나온 결과물입니다.` },
+      { id: 568, day: 10, topic: `In the Office`, topicKr: `사무실`, word: `photocopy`, speakText: `photocopy`, pos: `명사/동사`, meaning: `복사본, 복사하다`, accept: [`복사본`, `복사물`, `복사하다`, `복사`], hint: `복사기를 이용해 문서나 그림을 똑같이 여러 장 찍어 내는 일이나 그 복사본입니다.` },
+      { id: 569, day: 10, topic: `In the Office`, topicKr: `사무실`, word: `deal with`, speakText: `deal with`, pos: `숙어/표현`, meaning: `~을 다루다, 처리하다`, accept: [`~을 다루다`, `~을 처리하다`, `다루다`, `처리하다`, `해결하다`, `대처하다`], hint: `어려운 문제나 업무, 고객 요청 등을 맡아서 알맞게 해결하고 처리할 때 씁니다.` },
+      { id: 570, day: 10, topic: `In the Office`, topicKr: `사무실`, word: `fill out`, speakText: `fill out`, pos: `숙어/표현`, meaning: `~을 작성하다, 기입하다`, accept: [`~을 작성하다`, `~을 기입하다`, `작성하다`, `기입하다`, `채워넣다`, `서류를작성하다`], hint: `신청서나 설문지 등의 빈칸에 이름과 필요한 정보를 적어 채워 넣는 표현입니다.` },
+      { id: 571, day: 103, topic: `Cézanne's Apples`, topicKr: `Cézanne's Apples`, word: `painting`, speakText: `painting`, pos: `명사`, meaning: `그림`, accept: [`그림`, `회화`, `유화`, `그림그리기`], hint: `영영 풀이: a work of art created with paint — 물감으로 그려 만든 미술 작품.` },
+      { id: 572, day: 103, topic: `Cézanne's Apples`, topicKr: `Cézanne's Apples`, word: `spend`, speakText: `spend`, pos: `동사`, meaning: `(돈, 시간 등을) 쓰다`, accept: [`쓰다`, `돈을쓰다`, `시간을쓰다`, `보내다`, `소비하다`, `돈시간등을쓰다`], hint: `영영 풀이: to use time to do something — 어떤 일을 하기 위해 시간이나 돈을 쓰는 것.` },
+      { id: 573, day: 103, topic: `Cézanne's Apples`, topicKr: `Cézanne's Apples`, word: `observe`, speakText: `observe`, pos: `동사`, meaning: `관찰하다`, accept: [`관찰하다`, `지켜보다`, `주목하다`, `준수하다`], hint: `영영 풀이: to watch something carefully — 어떤 대상을 주의 깊게 살피고 관찰하는 것.` },
+      { id: 574, day: 103, topic: `Cézanne's Apples`, topicKr: `Cézanne's Apples`, word: `various`, speakText: `various`, pos: `형용사`, meaning: `다양한`, accept: [`다양한`, `여러가지의`, `가지각색의`], hint: `영영 풀이: referring to (many) different things — 여러 가지 서로 다른 것들을 가리키는 상태.` },
+      { id: 575, day: 103, topic: `Cézanne's Apples`, topicKr: `Cézanne's Apples`, word: `future`, speakText: `future`, pos: `형용사`, meaning: `미래의`, accept: [`미래의`, `미래`, `장래의`, `앞으로의`], hint: `영영 풀이: happening sometime after the present time — 현재 이후 앞으로 다가올 시간에 일어나는 것.` },
+      { id: 576, day: 103, topic: `Cézanne's Apples`, topicKr: `Cézanne's Apples`, word: `writer`, speakText: `writer`, pos: `명사`, meaning: `작가`, accept: [`작가`, `글쓴이`, `저자`], hint: `영영 풀이: a person who creates books — 책이나 글을 써서 만드는 사람.` },
+      { id: 577, day: 103, topic: `Cézanne's Apples`, topicKr: `Cézanne's Apples`, word: `tease`, speakText: `tease`, pos: `동사`, meaning: `놀리다`, accept: [`놀리다`, `장난치다`, `괴롭히다`], hint: `영영 풀이: to laugh at someone in either a friendly or a mean way — 장난스럽게 혹은 짓궂게 누군가를 놀리는 것.` },
+      { id: 578, day: 103, topic: `Cézanne's Apples`, topicKr: `Cézanne's Apples`, word: `classmate`, speakText: `classmate`, pos: `명사`, meaning: `반 친구`, accept: [`반친구`, `급우`, `학급친구`, `동급생`], hint: `영영 풀이: a member in the same class — 같은 반에 속해 함께 공부하는 친구.` },
+      { id: 579, day: 103, topic: `Cézanne's Apples`, topicKr: `Cézanne's Apples`, word: `protect`, speakText: `protect`, pos: `동사`, meaning: `보호하다`, accept: [`보호하다`, `지키다`, `막아주다`], hint: `영영 풀이: to keep someone/something from being hurt — 누군가나 무언가가 다치거나 손상되지 않도록 지키는 것.` },
+      { id: 580, day: 103, topic: `Cézanne's Apples`, topicKr: `Cézanne's Apples`, word: `grateful`, speakText: `grateful`, pos: `형용사`, meaning: `감사한`, accept: [`감사한`, `감사하는`, `고마운`, `고마워하는`], hint: `영영 풀이: feeling thankful — 고맙고 감사한 마음을 느끼는 상태.` },
+      { id: 581, day: 103, topic: `Cézanne's Apples`, topicKr: `Cézanne's Apples`, word: `gift`, speakText: `gift`, pos: `명사`, meaning: `선물`, accept: [`선물`, `재능`], hint: `영영 풀이: a present — 다른 사람에게 기쁜 마음으로 주는 선물.` },
+      { id: 582, day: 103, topic: `Cézanne's Apples`, topicKr: `Cézanne's Apples`, word: `common`, speakText: `common`, pos: `형용사`, meaning: `평범한, 흔한`, accept: [`평범한`, `흔한`, `공통의`, `보통의`, `일반적인`], hint: `영영 풀이: being easily found everywhere — 어디서나 쉽게 볼 수 있을 만큼 흔하고 평범한 상태.` },
+      { id: 583, day: 103, topic: `Cézanne's Apples`, topicKr: `Cézanne's Apples`, word: `special`, speakText: `special`, pos: `형용사`, meaning: `특별한`, accept: [`특별한`, `특수한`, `각별한`], hint: `영영 풀이: different in a good way — 보통과 달리 좋은 의미로 남다르고 특별한 상태.` },
+      { id: 584, day: 103, topic: `Cézanne's Apples`, topicKr: `Cézanne's Apples`, word: `studio`, speakText: `studio`, pos: `명사`, meaning: `작업실`, accept: [`작업실`, `스튜디오`, `화실`, `녹음실`], hint: `영영 풀이: a place where an artist works — 화가나 예술가가 작품을 만드는 작업 공간.` },
+      { id: 585, day: 103, topic: `Cézanne's Apples`, topicKr: `Cézanne's Apples`, word: `tired`, speakText: `tired`, pos: `형용사`, meaning: `실증난, 싫증난`, accept: [`실증난`, `싫증난`, `실증나다`, `싫증나다`, `지겨운`, `지겨워진`, `피곤한`, `지친`], hint: `영영 풀이: being bored of something — 어떤 것에 지루함을 느끼고 싫증이 난 상태.` }
     ];
 
     const DAY_INFO = {
@@ -2507,6 +2556,7 @@
       7: { en: `Cooking`, kr: `요리` },
       8: { en: `House`, kr: `집` },
       9: { en: `Transportation`, kr: `교통수단` },
+      10: { en: `In the Office`, kr: `사무실` },
       33: { en: `Space`, kr: `우주` },
       34: { en: `Energy`, kr: `에너지` },
       35: { en: `Education`, kr: `교육` },
@@ -2516,7 +2566,8 @@
       39: { en: `History & Religion`, kr: `역사와 종교` },
       40: { en: `The World`, kr: `세계` },
       101: { en: `Color Me Healthy`, kr: `Color Me Healthy`, group: `lesson`, label: `Lesson 1` },
-      102: { en: `How to Make Fruit Sweeter`, kr: `How to Make Fruit Sweeter`, group: `lesson`, label: `Lesson 2` }
+      102: { en: `How to Make Fruit Sweeter`, kr: `How to Make Fruit Sweeter`, group: `lesson`, label: `Lesson 2` },
+      103: { en: `Cézanne's Apples`, kr: `Cézanne's Apples`, group: `lesson`, label: `Lesson 3` }
     };
     const ALL_DAYS = Object.keys(DAY_INFO).map(Number);
     const DAY_GROUP_IDS = ALL_DAYS.filter(d => (DAY_INFO[d].group || `day`) === `day`);
