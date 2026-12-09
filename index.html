@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="artifact-type" content="tool">
   <meta name="design-style" content="sticker">
-  <title>영어 단어 듣기 퀴즈 — Day 01~10, 33~40 · Lesson 1~3</title>
+  <title>영어 단어 듣기 퀴즈 — Day 01~11, 33~40 · Lesson 1~3</title>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
   <style>
@@ -1535,10 +1535,10 @@
             <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
             <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
           </svg>
-          <span>Previous Check (Day 01–10, 33–40) · Lesson 1–3</span>
+          <span>Previous Check (Day 01–11, 33–40) · Lesson 1–3</span>
         </div>
         <h1 class="display">영단어 <em>듣기</em> 퀴즈</h1>
-        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day(01~10, 33~40 · 540단어)와 Lesson(Lesson 1~3 · 45단어) 총 585개 단어를 따로 또는 함께 선택해 테스트할 수 있습니다. Lesson은 발음·뜻 랜덤 출제와 스펠링 테스트를 지원합니다.</p>
+        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day(01~11, 33~40 · 570단어)와 Lesson(Lesson 1~3 · 45단어) 총 615개 단어를 따로 또는 함께 선택해 테스트할 수 있습니다. Lesson은 발음·뜻 랜덤 출제와 스펠링 테스트를 지원합니다.</p>
       </div>
 
       <nav class="segmented" aria-label="화면 전환">
@@ -1601,13 +1601,13 @@
         <div class="control-group">
           <span class="field-label">
             <span>출제 범위 (Day / Lesson 선택)</span>
-            <span id="pool-size-label">585단어 선택됨</span>
+            <span id="pool-size-label">615단어 선택됨</span>
           </span>
           <div class="chip-row" id="day-filter-chips">
             <button type="button" class="chip selected" data-day="all" onclick="toggleDayFilter('all')">전체 (Day + Lesson)</button>
             <button type="button" class="chip" data-day="group-day" onclick="toggleDayFilter('group-day')">Day 전체</button>
             <button type="button" class="chip" data-day="group-lesson" onclick="toggleDayFilter('group-lesson')">Lesson 전체</button>
-            <div class="chip-group-heading"><span>Day</span><span>540단어</span></div>
+            <div class="chip-group-heading"><span>Day</span><span>570단어</span></div>
             <button type="button" class="chip selected" data-day="1" onclick="toggleDayFilter(1)">Day 01 성격</button>
             <button type="button" class="chip selected" data-day="2" onclick="toggleDayFilter(2)">Day 02 사람 묘사</button>
             <button type="button" class="chip selected" data-day="3" onclick="toggleDayFilter(3)">Day 03 감정</button>
@@ -1618,6 +1618,7 @@
             <button type="button" class="chip selected" data-day="8" onclick="toggleDayFilter(8)">Day 08 집</button>
             <button type="button" class="chip selected" data-day="9" onclick="toggleDayFilter(9)">Day 09 교통수단</button>
             <button type="button" class="chip selected" data-day="10" onclick="toggleDayFilter(10)">Day 10 사무실</button>
+            <button type="button" class="chip selected" data-day="11" onclick="toggleDayFilter(11)">Day 11 길 위</button>
             <button type="button" class="chip selected" data-day="33" onclick="toggleDayFilter(33)">Day 33 우주</button>
             <button type="button" class="chip selected" data-day="34" onclick="toggleDayFilter(34)">Day 34 에너지</button>
             <button type="button" class="chip selected" data-day="35" onclick="toggleDayFilter(35)">Day 35 교육</button>
@@ -1857,8 +1858,8 @@
         <div class="control-group" style="margin-bottom: 0;">
           <span class="field-label">단어장 필터</span>
           <div class="chip-row" id="wb-filter-chips">
-            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (585)</button>
-            <button type="button" class="chip" data-wb="group-day" onclick="setWordbookFilter('group-day')">Day 전체 (540)</button>
+            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (615)</button>
+            <button type="button" class="chip" data-wb="group-day" onclick="setWordbookFilter('group-day')">Day 전체 (570)</button>
             <button type="button" class="chip" data-wb="group-lesson" onclick="setWordbookFilter('group-lesson')">Lesson 전체 (45)</button>
             <button type="button" class="chip" data-wb="1" onclick="setWordbookFilter(1)">Day 01 성격</button>
             <button type="button" class="chip" data-wb="2" onclick="setWordbookFilter(2)">Day 02 사람 묘사</button>
@@ -1870,6 +1871,7 @@
             <button type="button" class="chip" data-wb="8" onclick="setWordbookFilter(8)">Day 08 집</button>
             <button type="button" class="chip" data-wb="9" onclick="setWordbookFilter(9)">Day 09 교통수단</button>
             <button type="button" class="chip" data-wb="10" onclick="setWordbookFilter(10)">Day 10 사무실</button>
+            <button type="button" class="chip" data-wb="11" onclick="setWordbookFilter(11)">Day 11 길 위</button>
             <button type="button" class="chip" data-wb="33" onclick="setWordbookFilter(33)">Day 33 우주</button>
             <button type="button" class="chip" data-wb="34" onclick="setWordbookFilter(34)">Day 34 에너지</button>
             <button type="button" class="chip" data-wb="35" onclick="setWordbookFilter(35)">Day 35 교육</button>
@@ -1901,12 +1903,12 @@
       <div id="wb-grid" class="card-grid"></div>
       <div id="wb-empty-state" class="empty-state hidden">
         <p style="font-weight: 700; margin: 0;" id="wb-empty-msg">표시할 단어가 없습니다.</p>
-        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 585단어 보기</button>
+        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 615단어 보기</button>
       </div>
     </section>
 
     <footer class="source-footer">
-      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 06 Food · Day 07 Cooking · Day 08 House · Day 09 Transportation · Day 10 In the Office · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World · 540단어) &amp; Lesson 1 Color Me Healthy · Lesson 2 How to Make Fruit Sweeter · Lesson 3 Cézanne's Apples (45단어) 총 585개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
+      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 06 Food · Day 07 Cooking · Day 08 House · Day 09 Transportation · Day 10 In the Office · Day 11 On the Road · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World · 570단어) &amp; Lesson 1 Color Me Healthy · Lesson 2 How to Make Fruit Sweeter · Lesson 3 Cézanne's Apples (45단어) 총 615개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
     </footer>
   </div>
 
@@ -2543,7 +2545,37 @@
       { id: 582, day: 103, topic: `Cézanne's Apples`, topicKr: `Cézanne's Apples`, word: `common`, speakText: `common`, pos: `형용사`, meaning: `평범한, 흔한`, accept: [`평범한`, `흔한`, `공통의`, `보통의`, `일반적인`], hint: `영영 풀이: being easily found everywhere — 어디서나 쉽게 볼 수 있을 만큼 흔하고 평범한 상태.` },
       { id: 583, day: 103, topic: `Cézanne's Apples`, topicKr: `Cézanne's Apples`, word: `special`, speakText: `special`, pos: `형용사`, meaning: `특별한`, accept: [`특별한`, `특수한`, `각별한`], hint: `영영 풀이: different in a good way — 보통과 달리 좋은 의미로 남다르고 특별한 상태.` },
       { id: 584, day: 103, topic: `Cézanne's Apples`, topicKr: `Cézanne's Apples`, word: `studio`, speakText: `studio`, pos: `명사`, meaning: `작업실`, accept: [`작업실`, `스튜디오`, `화실`, `녹음실`], hint: `영영 풀이: a place where an artist works — 화가나 예술가가 작품을 만드는 작업 공간.` },
-      { id: 585, day: 103, topic: `Cézanne's Apples`, topicKr: `Cézanne's Apples`, word: `tired`, speakText: `tired`, pos: `형용사`, meaning: `실증난, 싫증난`, accept: [`실증난`, `싫증난`, `실증나다`, `싫증나다`, `지겨운`, `지겨워진`, `피곤한`, `지친`], hint: `영영 풀이: being bored of something — 어떤 것에 지루함을 느끼고 싫증이 난 상태.` }
+      { id: 585, day: 103, topic: `Cézanne's Apples`, topicKr: `Cézanne's Apples`, word: `tired`, speakText: `tired`, pos: `형용사`, meaning: `실증난, 싫증난`, accept: [`실증난`, `싫증난`, `실증나다`, `싫증나다`, `지겨운`, `지겨워진`, `피곤한`, `지친`], hint: `영영 풀이: being bored of something — 어떤 것에 지루함을 느끼고 싫증이 난 상태.` },
+      { id: 586, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `building`, speakText: `building`, pos: `명사`, meaning: `건물, 빌딩`, accept: [`건물`, `빌딩`, `건축물`], hint: `사람이 살거나 일할 수 있도록 벽과 지붕을 갖추어 세운 큰 구조물입니다.` },
+      { id: 587, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `bakery`, speakText: `bakery`, pos: `명사`, meaning: `빵집, 제과점`, accept: [`빵집`, `제과점`, `베이커리`], hint: `빵과 케이크, 과자 등을 직접 구워서 파는 가게입니다.` },
+      { id: 588, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `fire station`, speakText: `fire station`, pos: `명사`, meaning: `소방서`, accept: [`소방서`], hint: `불이 나거나 위급한 일이 생겼을 때 출동하는 소방차와 소방관이 있는 곳입니다.` },
+      { id: 589, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `hospital`, speakText: `hospital`, pos: `명사`, meaning: `병원`, accept: [`병원`, `종합병원`], hint: `아프거나 다친 사람들을 의사와 간호사가 진찰하고 치료해 주는 곳입니다.` },
+      { id: 590, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `museum`, speakText: `museum`, pos: `명사`, meaning: `박물관, 미술관`, accept: [`박물관`, `미술관`], hint: `역사적 유물이나 귀한 예술 작품을 보존하고 전시하여 사람들이 관람하는 곳입니다.` },
+      { id: 591, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `city hall`, speakText: `city hall`, pos: `명사`, meaning: `시청`, accept: [`시청`, `시청사`], hint: `한 도시의 행정 업무를 총괄하고 시민을 위한 일을 처리하는 중심 기관 건물입니다.` },
+      { id: 592, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `police station`, speakText: `police station`, pos: `명사`, meaning: `경찰서`, accept: [`경찰서`, `파출소`], hint: `동네의 치안을 지키고 범죄를 예방·수사하는 경찰관들이 근무하는 곳입니다.` },
+      { id: 593, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `left`, speakText: `left`, pos: `명사/형용사/부사`, meaning: `왼쪽, 왼쪽의, 왼쪽으로`, accept: [`왼쪽`, `왼쪽의`, `왼쪽으로`, `좌측`], hint: `오른쪽의 반대 방향으로, 길을 안내할 때 좌회전이나 왼쪽 방향을 말할 때 씁니다.` },
+      { id: 594, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `trash`, speakText: `trash`, pos: `명사`, meaning: `쓰레기`, accept: [`쓰레기`, `폐기물`], hint: `쓰고 버려서 더 이상 필요 없게 된 물건이나 찌꺼기입니다.` },
+      { id: 595, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `village`, speakText: `village`, pos: `명사`, meaning: `마을, 촌락`, accept: [`마을`, `촌락`, `부락`, `시골마을`], hint: `도시보다 규모가 작고 여러 집들이 모여 사는 아담한 마을입니다.` },
+      { id: 596, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `direction`, speakText: `direction`, pos: `명사`, meaning: `방향, 지시, 길 안내`, accept: [`방향`, `방면`, `지시`, `길안내`, `안내`], hint: `어느 쪽으로 가야 하는지 나타내는 방향이나 길을 가르쳐 주는 안내입니다.` },
+      { id: 597, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `street`, speakText: `street`, pos: `명사`, meaning: `거리, 길, 도로`, accept: [`거리`, `길`, `도로`, `시가`], hint: `양옆으로 집과 가게, 건물들이 늘어서 있는 도시나 마을의 길입니다.` },
+      { id: 598, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `avenue`, speakText: `avenue`, pos: `명사`, meaning: `대로, 거리, 가로수길`, accept: [`대로`, `큰길`, `거리`, `가로수길`, `수단`], hint: `양쪽에 나무나 큰 건물이 줄지어 서 있는 넓고 반듯한 큰 거리입니다.` },
+      { id: 599, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `block`, speakText: `block`, pos: `명사/동사`, meaning: `구역, 블록, 막다`, accept: [`구역`, `블록`, `한구역`, `막다`, `차단하다`, `덩어리`], hint: `사방이 도로로 둘러싸인 건물 한 구역이나 길을 가로막아 통과하지 못하게 하는 뜻입니다.` },
+      { id: 600, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `straight`, speakText: `straight`, pos: `부사/형용사`, meaning: `곧장, 똑바로, 곧은`, accept: [`곧장`, `똑바로`, `직진으로`, `곧은`, `일직선의`, `직진`], hint: `옆으로 꺾지 않고 앞을 향해 반듯하고 일직선으로 곧장 가는 모습입니다.` },
+      { id: 601, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `corner`, speakText: `corner`, pos: `명사`, meaning: `모퉁이, 구석, 길모퉁이`, accept: [`모퉁이`, `구석`, `길모퉁이`, `코너`], hint: `두 개의 길이나 벽이 만나 꺾이는 각진 모퉁이 부분입니다.` },
+      { id: 602, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `turn`, speakText: `turn`, pos: `동사/명사`, meaning: `돌다, 돌리다, 회전, 차례`, accept: [`돌다`, `돌리다`, `꺾다`, `회전`, `방향을바꾸다`, `차례`], hint: `가던 길에서 왼쪽이나 오른쪽으로 방향을 꺾어 돌거나 순서를 가리킵니다.` },
+      { id: 603, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `drugstore`, speakText: `drugstore`, pos: `명사`, meaning: `약국`, accept: [`약국`, `드러그스토어`], hint: `감기약 등 각종 의약품과 간단한 생활용품을 파는 상점·약국입니다.` },
+      { id: 604, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `pedestrian`, speakText: `pedestrian`, pos: `명사`, meaning: `보행자`, accept: [`보행자`, `걸어가는사람`], hint: `차를 타지 않고 두 발로 길이나 인도를 걸어가는 사람입니다.` },
+      { id: 605, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `department store`, speakText: `department store`, pos: `명사`, meaning: `백화점`, accept: [`백화점`], hint: `옷, 식품, 가구, 가전 등 온갖 물건을 층별 매장으로 나누어 파는 대형 상점입니다.` },
+      { id: 606, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `sidewalk`, speakText: `sidewalk`, pos: `명사`, meaning: `인도, 보도`, accept: [`인도`, `보도`, `보행로`], hint: `차가 다니는 차도 옆에 보행자가 안전하게 걸어 다니도록 높여 만든 길입니다.` },
+      { id: 607, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `crosswalk`, speakText: `crosswalk`, pos: `명사`, meaning: `횡단보도`, accept: [`횡단보도`, `건널목`], hint: `보행자가 차도를 안전하게 건널 수 있도록 흰 줄무늬를 칠해 둔 길입니다.` },
+      { id: 608, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `intersection`, speakText: `intersection`, pos: `명사`, meaning: `교차로, 사거리`, accept: [`교차로`, `사거리`, `네거리`, `교차점`], hint: `둘 이상의 도로가 서로 만나 X자나 +자 모양으로 엇갈려 교차하는 곳입니다.` },
+      { id: 609, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `patrol`, speakText: `patrol`, pos: `명사/동사`, meaning: `순찰, 순찰하다`, accept: [`순찰`, `순찰대`, `순찰하다`, `순찰돌다`], hint: `경찰이나 경비원이 안전한지 살피려고 정해진 구역을 규칙적으로 돌아다니는 일입니다.` },
+      { id: 610, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `signal`, speakText: `signal`, pos: `명사/동사`, meaning: `신호, 신호등, 신호를 보내다`, accept: [`신호`, `신호등`, `신호를보내다`, `신호하다`], hint: `교차로의 빨간·초록 불빛이나 소리·몸짓으로 멈춤과 출발을 알리는 신호입니다.` },
+      { id: 611, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `highway`, speakText: `highway`, pos: `명사`, meaning: `고속도로, 간선 도로`, accept: [`고속도로`, `간선도로`, `큰도로`], hint: `도시와 도시를 빠르게 잇기 위해 차들이 고속으로 달릴 수 있게 만든 넓은 도로입니다.` },
+      { id: 612, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `sewer`, speakText: `sewer`, pos: `명사`, meaning: `하수도, 하수구`, accept: [`하수도`, `하수구`, `배수관`], hint: `빗물과 집에서 쓴 더러운 물을 땅속을 통해 멀리 흘려보내는 배수 시설입니다.` },
+      { id: 613, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `give ~ a ride`, speakText: `give someone a ride`, pos: `숙어/표현`, meaning: `~을 차에 태워 주다`, accept: [`~을 차에 태워 주다`, `~을 태워 주다`, `차에태워주다`, `태워주다`, `차로데려다주다`], hint: `걸어가거나 이동하는 사람을 자신의 자동차에 태워서 목적지까지 데려다주는 표현입니다.` },
+      { id: 614, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `be known for`, speakText: `be known for`, pos: `숙어/표현`, meaning: `~으로 유명하다, ~으로 알려져 있다`, accept: [`~으로 유명하다`, `~로 유명하다`, `~으로 알려져 있다`, `~로 알려져 있다`, `유명하다`, `알려져있다`], hint: `어떤 도시나 장소, 사람이 특별한 이유나 명물 때문에 많은 사람에게 널리 알려진 뜻입니다.` },
+      { id: 615, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `in the middle of`, speakText: `in the middle of`, pos: `숙어/표현`, meaning: `~의 한가운데에, ~하는 도중에`, accept: [`~의 한가운데에`, `~의 한가운데`, `한가운데에`, `한가운데`, `~하는 도중에`, `도중에`, `중간에`], hint: `길이나 공간의 정중앙 위치나 어떤 일을 진행하고 있는 한창 도중을 나타냅니다.` }
     ];
 
     const DAY_INFO = {
@@ -2557,6 +2589,7 @@
       8: { en: `House`, kr: `집` },
       9: { en: `Transportation`, kr: `교통수단` },
       10: { en: `In the Office`, kr: `사무실` },
+      11: { en: `On the Road`, kr: `길 위` },
       33: { en: `Space`, kr: `우주` },
       34: { en: `Energy`, kr: `에너지` },
       35: { en: `Education`, kr: `교육` },
