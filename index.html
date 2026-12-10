@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="artifact-type" content="tool">
   <meta name="design-style" content="sticker">
-  <title>영어 단어 듣기 퀴즈 — Day 01~11, 33~40 · Lesson 1~3</title>
+  <title>영어 단어 듣기 퀴즈 — Day 01~12, 33~40 · Lesson 1~3</title>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
   <style>
@@ -1535,10 +1535,10 @@
             <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
             <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
           </svg>
-          <span>Previous Check (Day 01–11, 33–40) · Lesson 1–3</span>
+          <span>Previous Check (Day 01–12, 33–40) · Lesson 1–3</span>
         </div>
         <h1 class="display">영단어 <em>듣기</em> 퀴즈</h1>
-        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day(01~11, 33~40 · 570단어)와 Lesson(Lesson 1~3 · 45단어) 총 615개 단어를 따로 또는 함께 선택해 테스트할 수 있습니다. Lesson은 발음·뜻 랜덤 출제와 스펠링 테스트를 지원합니다.</p>
+        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day(01~12, 33~40 · 600단어)와 Lesson(Lesson 1~3 · 45단어) 총 645개 단어를 따로 또는 함께 선택해 테스트할 수 있습니다. Lesson은 발음·뜻 랜덤 출제와 스펠링 테스트를 지원합니다.</p>
       </div>
 
       <nav class="segmented" aria-label="화면 전환">
@@ -1601,13 +1601,13 @@
         <div class="control-group">
           <span class="field-label">
             <span>출제 범위 (Day / Lesson 선택)</span>
-            <span id="pool-size-label">615단어 선택됨</span>
+            <span id="pool-size-label">645단어 선택됨</span>
           </span>
           <div class="chip-row" id="day-filter-chips">
             <button type="button" class="chip selected" data-day="all" onclick="toggleDayFilter('all')">전체 (Day + Lesson)</button>
             <button type="button" class="chip" data-day="group-day" onclick="toggleDayFilter('group-day')">Day 전체</button>
             <button type="button" class="chip" data-day="group-lesson" onclick="toggleDayFilter('group-lesson')">Lesson 전체</button>
-            <div class="chip-group-heading"><span>Day</span><span>570단어</span></div>
+            <div class="chip-group-heading"><span>Day</span><span>600단어</span></div>
             <button type="button" class="chip selected" data-day="1" onclick="toggleDayFilter(1)">Day 01 성격</button>
             <button type="button" class="chip selected" data-day="2" onclick="toggleDayFilter(2)">Day 02 사람 묘사</button>
             <button type="button" class="chip selected" data-day="3" onclick="toggleDayFilter(3)">Day 03 감정</button>
@@ -1619,6 +1619,7 @@
             <button type="button" class="chip selected" data-day="9" onclick="toggleDayFilter(9)">Day 09 교통수단</button>
             <button type="button" class="chip selected" data-day="10" onclick="toggleDayFilter(10)">Day 10 사무실</button>
             <button type="button" class="chip selected" data-day="11" onclick="toggleDayFilter(11)">Day 11 길 위</button>
+            <button type="button" class="chip selected" data-day="12" onclick="toggleDayFilter(12)">Day 12 집안일·도구</button>
             <button type="button" class="chip selected" data-day="33" onclick="toggleDayFilter(33)">Day 33 우주</button>
             <button type="button" class="chip selected" data-day="34" onclick="toggleDayFilter(34)">Day 34 에너지</button>
             <button type="button" class="chip selected" data-day="35" onclick="toggleDayFilter(35)">Day 35 교육</button>
@@ -1858,8 +1859,8 @@
         <div class="control-group" style="margin-bottom: 0;">
           <span class="field-label">단어장 필터</span>
           <div class="chip-row" id="wb-filter-chips">
-            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (615)</button>
-            <button type="button" class="chip" data-wb="group-day" onclick="setWordbookFilter('group-day')">Day 전체 (570)</button>
+            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (645)</button>
+            <button type="button" class="chip" data-wb="group-day" onclick="setWordbookFilter('group-day')">Day 전체 (600)</button>
             <button type="button" class="chip" data-wb="group-lesson" onclick="setWordbookFilter('group-lesson')">Lesson 전체 (45)</button>
             <button type="button" class="chip" data-wb="1" onclick="setWordbookFilter(1)">Day 01 성격</button>
             <button type="button" class="chip" data-wb="2" onclick="setWordbookFilter(2)">Day 02 사람 묘사</button>
@@ -1872,6 +1873,7 @@
             <button type="button" class="chip" data-wb="9" onclick="setWordbookFilter(9)">Day 09 교통수단</button>
             <button type="button" class="chip" data-wb="10" onclick="setWordbookFilter(10)">Day 10 사무실</button>
             <button type="button" class="chip" data-wb="11" onclick="setWordbookFilter(11)">Day 11 길 위</button>
+            <button type="button" class="chip" data-wb="12" onclick="setWordbookFilter(12)">Day 12 집안일·도구</button>
             <button type="button" class="chip" data-wb="33" onclick="setWordbookFilter(33)">Day 33 우주</button>
             <button type="button" class="chip" data-wb="34" onclick="setWordbookFilter(34)">Day 34 에너지</button>
             <button type="button" class="chip" data-wb="35" onclick="setWordbookFilter(35)">Day 35 교육</button>
@@ -1903,12 +1905,12 @@
       <div id="wb-grid" class="card-grid"></div>
       <div id="wb-empty-state" class="empty-state hidden">
         <p style="font-weight: 700; margin: 0;" id="wb-empty-msg">표시할 단어가 없습니다.</p>
-        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 615단어 보기</button>
+        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 645단어 보기</button>
       </div>
     </section>
 
     <footer class="source-footer">
-      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 06 Food · Day 07 Cooking · Day 08 House · Day 09 Transportation · Day 10 In the Office · Day 11 On the Road · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World · 570단어) &amp; Lesson 1 Color Me Healthy · Lesson 2 How to Make Fruit Sweeter · Lesson 3 Cézanne's Apples (45단어) 총 615개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
+      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 06 Food · Day 07 Cooking · Day 08 House · Day 09 Transportation · Day 10 In the Office · Day 11 On the Road · Day 12 Housework &amp; Tools · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World · 600단어) &amp; Lesson 1 Color Me Healthy · Lesson 2 How to Make Fruit Sweeter · Lesson 3 Cézanne's Apples (45단어) 총 645개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
     </footer>
   </div>
 
@@ -2575,7 +2577,37 @@
       { id: 612, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `sewer`, speakText: `sewer`, pos: `명사`, meaning: `하수도, 하수구`, accept: [`하수도`, `하수구`, `배수관`], hint: `빗물과 집에서 쓴 더러운 물을 땅속을 통해 멀리 흘려보내는 배수 시설입니다.` },
       { id: 613, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `give ~ a ride`, speakText: `give someone a ride`, pos: `숙어/표현`, meaning: `~을 차에 태워 주다`, accept: [`~을 차에 태워 주다`, `~을 태워 주다`, `차에태워주다`, `태워주다`, `차로데려다주다`], hint: `걸어가거나 이동하는 사람을 자신의 자동차에 태워서 목적지까지 데려다주는 표현입니다.` },
       { id: 614, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `be known for`, speakText: `be known for`, pos: `숙어/표현`, meaning: `~으로 유명하다, ~으로 알려져 있다`, accept: [`~으로 유명하다`, `~로 유명하다`, `~으로 알려져 있다`, `~로 알려져 있다`, `유명하다`, `알려져있다`], hint: `어떤 도시나 장소, 사람이 특별한 이유나 명물 때문에 많은 사람에게 널리 알려진 뜻입니다.` },
-      { id: 615, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `in the middle of`, speakText: `in the middle of`, pos: `숙어/표현`, meaning: `~의 한가운데에, ~하는 도중에`, accept: [`~의 한가운데에`, `~의 한가운데`, `한가운데에`, `한가운데`, `~하는 도중에`, `도중에`, `중간에`], hint: `길이나 공간의 정중앙 위치나 어떤 일을 진행하고 있는 한창 도중을 나타냅니다.` }
+      { id: 615, day: 11, topic: `On the Road`, topicKr: `길 위`, word: `in the middle of`, speakText: `in the middle of`, pos: `숙어/표현`, meaning: `~의 한가운데에, ~하는 도중에`, accept: [`~의 한가운데에`, `~의 한가운데`, `한가운데에`, `한가운데`, `~하는 도중에`, `도중에`, `중간에`], hint: `길이나 공간의 정중앙 위치나 어떤 일을 진행하고 있는 한창 도중을 나타냅니다.` },
+      { id: 616, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `iron`, speakText: `iron`, pos: `명사/동사`, meaning: `다리미, 철, 다림질하다`, accept: [`다리미`, `철`, `쇠`, `다림질하다`, `다리다`], hint: `구겨진 옷을 열로 반듯하게 펴는 다리미나 단단한 금속인 철을 뜻합니다.` },
+      { id: 617, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `lift`, speakText: `lift`, pos: `동사/명사`, meaning: `들어 올리다, 엘리베이터, 태워 주기`, accept: [`들어올리다`, `올리다`, `엘리베이터`, `승강기`, `태워주기`], hint: `무거운 물건을 위쪽으로 들어 올리거나, 건물 안을 오르내리는 엘리베이터를 가리킵니다.` },
+      { id: 618, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `wash`, speakText: `wash`, pos: `동사/명사`, meaning: `씻다, 세탁하다, 설거지하다`, accept: [`씻다`, `세탁하다`, `빨래하다`, `설거지하다`, `세차하다`], hint: `물과 비누·세제를 이용해 손, 옷, 그릇, 차 등을 깨끗하게 씻어 내는 동작입니다.` },
+      { id: 619, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `mop`, speakText: `mop`, pos: `명사/동사`, meaning: `대걸레, 대걸레로 닦다`, accept: [`대걸레`, `자루걸레`, `걸레`, `대걸레로닦다`, `닦다`], hint: `긴 자루 끝에 굵은 실이나 천이 달려 있어 서서 방바닥의 물기와 때를 닦는 청소 도구입니다.` },
+      { id: 620, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `daily`, speakText: `daily`, pos: `형용사/부사`, meaning: `매일의, 나날의, 매일`, accept: [`매일의`, `나날의`, `일상의`, `매일`, `날마다`], hint: `하루도 빠짐없이 날마다 되풀이되는 일상생활을 가리킵니다.` },
+      { id: 621, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `hang`, speakText: `hang`, pos: `동사`, meaning: `걸다, 매달다, 매달리다`, accept: [`걸다`, `매달다`, `매달리다`, `널다`], hint: `옷을 옷걸이나 못에 걸어 두거나 빨래를 줄에 매달아 널 때 쓰는 동사입니다.` },
+      { id: 622, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `hammer`, speakText: `hammer`, pos: `명사/동사`, meaning: `망치, 망치로 두드리다`, accept: [`망치`, `해머`, `망치로두드리다`, `두드리다`, `박다`], hint: `나무나 벽에 못을 박거나 물건을 내리칠 때 쓰는 쇠 머리가 달린 공구입니다.` },
+      { id: 623, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `switch`, speakText: `switch`, pos: `명사/동사`, meaning: `스위치, 개폐기, 바꾸다, 전환하다`, accept: [`스위치`, `개폐기`, `바꾸다`, `전환하다`, `교체하다`], hint: `전등을 켜고 끄는 스위치나 A에서 B로 상태를 바꾸는 동작을 뜻합니다.` },
+      { id: 624, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `dust`, speakText: `dust`, pos: `명사/동사`, meaning: `먼지, 먼지를 털다`, accept: [`먼지`, `티끌`, `먼지를털다`, `털다`], hint: `가구 위나 공기 중에 쌓이는 아주 작은 티끌, 또는 그 먼지를 닦아내는 동작입니다.` },
+      { id: 625, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `ladder`, speakText: `ladder`, pos: `명사`, meaning: `사다리`, accept: [`사다리`], hint: `높은 곳에 올라가 전구를 갈거나 지붕을 고칠 때 밟고 올라가는 기구입니다.` },
+      { id: 626, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `carry`, speakText: `carry`, pos: `동사`, meaning: `나르다, 운반하다, 들고 다니다`, accept: [`나르다`, `운반하다`, `옮기다`, `들고다니다`, `지니다`], hint: `짐이나 상자를 손에 들거나 짊어지고 다른 곳으로 옮기는 동작입니다.` },
+      { id: 627, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `tool`, speakText: `tool`, pos: `명사`, meaning: `도구, 연장, 공구`, accept: [`도구`, `연장`, `공구`, `기구`], hint: `무언가를 고치거나 만들 때 손에 쥐고 작업하기 편하게 해주는 연장입니다.` },
+      { id: 628, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `drill`, speakText: `drill`, pos: `명사/동사`, meaning: `드릴, 송곳, 구멍을 뚫다, 훈련`, accept: [`드릴`, `송곳`, `구멍을뚫다`, `뚫다`, `훈련`, `연습`], hint: `벽이나 나무를 빙글빙글 돌리며 뚫는 전동 공구, 또는 반복 훈련을 뜻합니다.` },
+      { id: 629, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `saw`, speakText: `saw`, pos: `명사/동사`, meaning: `톱, 톱질하다`, accept: [`톱`, `톱질하다`, `톱으로켜다`], hint: `뾰족한 이가 줄지어 있어 나무나 재료를 썰어 자를 때 쓰는 도구입니다.` },
+      { id: 630, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `bucket`, speakText: `bucket`, pos: `명사`, meaning: `양동이, 물통`, accept: [`양동이`, `물통`, `버킷`, `두레박`], hint: `청소할 때 물이나 모래 등을 담아 들고 다니는 손잡이 달린 둥근 통입니다.` },
+      { id: 631, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `housework`, speakText: `housework`, pos: `명사`, meaning: `집안일, 가사`, accept: [`집안일`, `가사`, `가사일`, `가사노동`], hint: `청소, 빨래, 요리, 설거지처럼 집을 깔끔히 유지하기 위해 매일 하는 일입니다.` },
+      { id: 632, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `dig`, speakText: `dig`, pos: `동사`, meaning: `파다, 땅을 파다`, accept: [`파다`, `땅을파다`, `파내다`, `캐내다`], hint: `삽이나 호미로 땅을 깊게 파내어 구덩이를 만드는 동작입니다.` },
+      { id: 633, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `sweep`, speakText: `sweep`, pos: `동사`, meaning: `쓸다, 청소하다, 휩쓸다`, accept: [`쓸다`, `비로쓸다`, `청소하다`, `휩쓸다`], hint: `빗자루를 움직여 바닥에 떨어진 먼지와 쓰레기를 한곳으로 쓸어 모으는 동작입니다.` },
+      { id: 634, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `fold`, speakText: `fold`, pos: `동사`, meaning: `접다, 개다`, accept: [`접다`, `개다`, `빨래를개다`, `포개다`], hint: `마른 빨래나 종이, 이불 등을 반듯하게 접어서 포개는 동작입니다.` },
+      { id: 635, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `rake`, speakText: `rake`, pos: `명사/동사`, meaning: `갈퀴, 갈퀴로 긁어모으다`, accept: [`갈퀴`, `갈퀴로긁어모으다`, `긁어모으다`, `모으다`], hint: `마당에 떨어진 낙엽이나 풀을 여러 갈래 갈퀴발로 긁어모으는 도구입니다.` },
+      { id: 636, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `trim`, speakText: `trim`, pos: `동사/명사`, meaning: `다듬다, 잘라내다, 손질`, accept: [`다듬다`, `잘라내다`, `깎다`, `손질하다`, `손질`], hint: `정원의 나뭇가지나 머리카락 끝을 보기 좋게 조금씩 잘라 다듬는 것입니다.` },
+      { id: 637, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `polish`, speakText: `polish`, pos: `동사/명사`, meaning: `닦다, 윤을 내다, 광택제`, accept: [`닦다`, `윤을내다`, `광을내다`, `광택을내다`, `광택제`, `다듬다`], hint: `구두나 가구, 은그릇 등을 천으로 문질러 반짝반짝 광이 나게 닦는 동작입니다.` },
+      { id: 638, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `screw`, speakText: `screw`, pos: `명사/동사`, meaning: `나사, 나사못, 나사로 조이다`, accept: [`나사`, `나사못`, `나사로조이다`, `조이다`, `돌려끼우다`], hint: `나선형 홈이 파여 있어 드라이버로 돌려서 부품을 단단히 고정하는 작은 못입니다.` },
+      { id: 639, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `broom`, speakText: `broom`, pos: `명사`, meaning: `빗자루, 비`, accept: [`빗자루`, `비`], hint: `긴 자루 끝에 솔이나 짚이 달려 있어 방이나 마당의 먼지를 쓰는 도구입니다.` },
+      { id: 640, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `shovel`, speakText: `shovel`, pos: `명사/동사`, meaning: `삽, 삽질하다, 퍼내다`, accept: [`삽`, `삽질하다`, `삽으로퍼내다`, `퍼내다`], hint: `흙이나 눈, 모래 등을 퍼 올리고 땅을 파낼 때 쓰는 넓은 날의 도구입니다.` },
+      { id: 641, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `wrench`, speakText: `wrench`, pos: `명사/동사`, meaning: `렌치, 스패너, 비틀다`, accept: [`렌치`, `스패너`, `비틀다`, `삔다`, `삐다`], hint: `너트나 볼트, 수도 파이프를 꽉 물려 돌려서 조이거나 풀 때 쓰는 공구입니다.` },
+      { id: 642, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `flashlight`, speakText: `flashlight`, pos: `명사`, meaning: `손전등, 회중전등`, accept: [`손전등`, `회중전등`, `플래시`], hint: `건전지를 넣어 손에 쥐고 다니며 어두운 곳을 비추는 휴대용 전등입니다.` },
+      { id: 643, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `outlet`, speakText: `outlet`, pos: `명사`, meaning: `콘센트, 배출구, 아울렛`, accept: [`콘센트`, `전기콘센트`, `배출구`, `출구`, `아울렛`, `직판점`], hint: `가전제품의 플러그를 꽂아 전기를 끌어다 쓰는 벽면의 전기 콘센트입니다.` },
+      { id: 644, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `set up`, speakText: `set up`, pos: `숙어/표현`, meaning: `~을 설치하다, 세우다, 설립하다`, accept: [`~을 설치하다`, `~을 세우다`, `~을 설립하다`, `설치하다`, `세우다`, `설립하다`, `마련하다`], hint: `텐트나 장비, 컴퓨터, 회사 등을 쓸 수 있도록 제자리에 조립해 설치하고 세우는 뜻입니다.` },
+      { id: 645, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `clean up`, speakText: `clean up`, pos: `숙어/표현`, meaning: `~을 깨끗이 치우다, 청소하다`, accept: [`~을 깨끗이 치우다`, `~을 치우다`, `~을 청소하다`, `깨끗이치우다`, `치우다`, `청소하다`, `정리하다`], hint: `어질러진 방이나 부엌, 마당 등을 말끔하게 정돈하고 청소할 때 쓰는 표현입니다.` }
     ];
 
     const DAY_INFO = {
@@ -2590,6 +2622,7 @@
       9: { en: `Transportation`, kr: `교통수단` },
       10: { en: `In the Office`, kr: `사무실` },
       11: { en: `On the Road`, kr: `길 위` },
+      12: { en: `Housework & Tools`, kr: `집안일과 도구` },
       33: { en: `Space`, kr: `우주` },
       34: { en: `Energy`, kr: `에너지` },
       35: { en: `Education`, kr: `교육` },
