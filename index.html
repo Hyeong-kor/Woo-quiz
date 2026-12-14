@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="artifact-type" content="tool">
   <meta name="design-style" content="sticker">
-  <title>영어 단어 듣기 퀴즈 — Day 01~12, 33~40 · Lesson 1~3</title>
+  <title>영어 단어 듣기 퀴즈 — Day 01~13, 33~40 · Lesson 1~4</title>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
   <style>
@@ -1535,10 +1535,10 @@
             <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
             <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
           </svg>
-          <span>Previous Check (Day 01–12, 33–40) · Lesson 1–3</span>
+          <span>Previous Check (Day 01–13, 33–40) · Lesson 1–4</span>
         </div>
         <h1 class="display">영단어 <em>듣기</em> 퀴즈</h1>
-        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day(01~12, 33~40 · 600단어)와 Lesson(Lesson 1~3 · 45단어) 총 645개 단어를 따로 또는 함께 선택해 테스트할 수 있습니다. Lesson은 발음·뜻 랜덤 출제와 스펠링 테스트를 지원합니다.</p>
+        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day(01~13, 33~40 · 630단어)와 Lesson(Lesson 1~4 · 60단어) 총 690개 단어를 따로 또는 함께 선택해 테스트할 수 있습니다. Lesson은 발음·뜻 랜덤 출제와 스펠링 테스트를 지원합니다.</p>
       </div>
 
       <nav class="segmented" aria-label="화면 전환">
@@ -1601,13 +1601,13 @@
         <div class="control-group">
           <span class="field-label">
             <span>출제 범위 (Day / Lesson 선택)</span>
-            <span id="pool-size-label">645단어 선택됨</span>
+            <span id="pool-size-label">690단어 선택됨</span>
           </span>
           <div class="chip-row" id="day-filter-chips">
             <button type="button" class="chip selected" data-day="all" onclick="toggleDayFilter('all')">전체 (Day + Lesson)</button>
             <button type="button" class="chip" data-day="group-day" onclick="toggleDayFilter('group-day')">Day 전체</button>
             <button type="button" class="chip" data-day="group-lesson" onclick="toggleDayFilter('group-lesson')">Lesson 전체</button>
-            <div class="chip-group-heading"><span>Day</span><span>600단어</span></div>
+            <div class="chip-group-heading"><span>Day</span><span>630단어</span></div>
             <button type="button" class="chip selected" data-day="1" onclick="toggleDayFilter(1)">Day 01 성격</button>
             <button type="button" class="chip selected" data-day="2" onclick="toggleDayFilter(2)">Day 02 사람 묘사</button>
             <button type="button" class="chip selected" data-day="3" onclick="toggleDayFilter(3)">Day 03 감정</button>
@@ -1620,6 +1620,7 @@
             <button type="button" class="chip selected" data-day="10" onclick="toggleDayFilter(10)">Day 10 사무실</button>
             <button type="button" class="chip selected" data-day="11" onclick="toggleDayFilter(11)">Day 11 길 위</button>
             <button type="button" class="chip selected" data-day="12" onclick="toggleDayFilter(12)">Day 12 집안일·도구</button>
+            <button type="button" class="chip selected" data-day="13" onclick="toggleDayFilter(13)">Day 13 슈퍼마켓</button>
             <button type="button" class="chip selected" data-day="33" onclick="toggleDayFilter(33)">Day 33 우주</button>
             <button type="button" class="chip selected" data-day="34" onclick="toggleDayFilter(34)">Day 34 에너지</button>
             <button type="button" class="chip selected" data-day="35" onclick="toggleDayFilter(35)">Day 35 교육</button>
@@ -1628,10 +1629,11 @@
             <button type="button" class="chip selected" data-day="38" onclick="toggleDayFilter(38)">Day 38 정치·법률</button>
             <button type="button" class="chip selected" data-day="39" onclick="toggleDayFilter(39)">Day 39 역사·종교</button>
             <button type="button" class="chip selected" data-day="40" onclick="toggleDayFilter(40)">Day 40 세계</button>
-            <div class="chip-group-heading"><span>Lesson</span><span>45단어</span></div>
+            <div class="chip-group-heading"><span>Lesson</span><span>60단어</span></div>
             <button type="button" class="chip selected chip-lesson-wide" data-day="101" onclick="toggleDayFilter(101)">Lesson 1 · Color Me Healthy (15)</button>
             <button type="button" class="chip selected chip-lesson-wide" data-day="102" onclick="toggleDayFilter(102)">Lesson 2 · How to Make Fruit Sweeter (15)</button>
             <button type="button" class="chip selected chip-lesson-wide" data-day="103" onclick="toggleDayFilter(103)">Lesson 3 · Cézanne's Apples (15)</button>
+            <button type="button" class="chip selected chip-lesson-wide" data-day="104" onclick="toggleDayFilter(104)">Lesson 4 · A Strawberry and a Spy (15)</button>
             <button type="button" class="chip" id="chip-mistakes-only" data-day="mistakes" onclick="toggleDayFilter('mistakes')">오답만 복습</button>
           </div>
         </div>
@@ -1859,9 +1861,9 @@
         <div class="control-group" style="margin-bottom: 0;">
           <span class="field-label">단어장 필터</span>
           <div class="chip-row" id="wb-filter-chips">
-            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (645)</button>
-            <button type="button" class="chip" data-wb="group-day" onclick="setWordbookFilter('group-day')">Day 전체 (600)</button>
-            <button type="button" class="chip" data-wb="group-lesson" onclick="setWordbookFilter('group-lesson')">Lesson 전체 (45)</button>
+            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (690)</button>
+            <button type="button" class="chip" data-wb="group-day" onclick="setWordbookFilter('group-day')">Day 전체 (630)</button>
+            <button type="button" class="chip" data-wb="group-lesson" onclick="setWordbookFilter('group-lesson')">Lesson 전체 (60)</button>
             <button type="button" class="chip" data-wb="1" onclick="setWordbookFilter(1)">Day 01 성격</button>
             <button type="button" class="chip" data-wb="2" onclick="setWordbookFilter(2)">Day 02 사람 묘사</button>
             <button type="button" class="chip" data-wb="3" onclick="setWordbookFilter(3)">Day 03 감정</button>
@@ -1874,6 +1876,7 @@
             <button type="button" class="chip" data-wb="10" onclick="setWordbookFilter(10)">Day 10 사무실</button>
             <button type="button" class="chip" data-wb="11" onclick="setWordbookFilter(11)">Day 11 길 위</button>
             <button type="button" class="chip" data-wb="12" onclick="setWordbookFilter(12)">Day 12 집안일·도구</button>
+            <button type="button" class="chip" data-wb="13" onclick="setWordbookFilter(13)">Day 13 슈퍼마켓</button>
             <button type="button" class="chip" data-wb="33" onclick="setWordbookFilter(33)">Day 33 우주</button>
             <button type="button" class="chip" data-wb="34" onclick="setWordbookFilter(34)">Day 34 에너지</button>
             <button type="button" class="chip" data-wb="35" onclick="setWordbookFilter(35)">Day 35 교육</button>
@@ -1885,6 +1888,7 @@
             <button type="button" class="chip" data-wb="101" onclick="setWordbookFilter(101)">Lesson 1 Color Me Healthy</button>
             <button type="button" class="chip" data-wb="102" onclick="setWordbookFilter(102)">Lesson 2 How to Make Fruit Sweeter</button>
             <button type="button" class="chip" data-wb="103" onclick="setWordbookFilter(103)">Lesson 3 Cézanne's Apples</button>
+            <button type="button" class="chip" data-wb="104" onclick="setWordbookFilter(104)">Lesson 4 A Strawberry and a Spy</button>
             <button type="button" class="chip" data-wb="mistakes" onclick="setWordbookFilter('mistakes')">오답 노트</button>
           </div>
         </div>
@@ -1905,12 +1909,12 @@
       <div id="wb-grid" class="card-grid"></div>
       <div id="wb-empty-state" class="empty-state hidden">
         <p style="font-weight: 700; margin: 0;" id="wb-empty-msg">표시할 단어가 없습니다.</p>
-        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 645단어 보기</button>
+        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 690단어 보기</button>
       </div>
     </section>
 
     <footer class="source-footer">
-      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 06 Food · Day 07 Cooking · Day 08 House · Day 09 Transportation · Day 10 In the Office · Day 11 On the Road · Day 12 Housework &amp; Tools · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World · 600단어) &amp; Lesson 1 Color Me Healthy · Lesson 2 How to Make Fruit Sweeter · Lesson 3 Cézanne's Apples (45단어) 총 645개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
+      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 06 Food · Day 07 Cooking · Day 08 House · Day 09 Transportation · Day 10 In the Office · Day 11 On the Road · Day 12 Housework &amp; Tools · Day 13 At the Supermarket · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World · 630단어) &amp; Lesson 1 Color Me Healthy · Lesson 2 How to Make Fruit Sweeter · Lesson 3 Cézanne's Apples · Lesson 4 A Strawberry and a Spy (60단어) 총 690개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
     </footer>
   </div>
 
@@ -2607,7 +2611,52 @@
       { id: 642, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `flashlight`, speakText: `flashlight`, pos: `명사`, meaning: `손전등, 회중전등`, accept: [`손전등`, `회중전등`, `플래시`], hint: `건전지를 넣어 손에 쥐고 다니며 어두운 곳을 비추는 휴대용 전등입니다.` },
       { id: 643, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `outlet`, speakText: `outlet`, pos: `명사`, meaning: `콘센트, 배출구, 아울렛`, accept: [`콘센트`, `전기콘센트`, `배출구`, `출구`, `아울렛`, `직판점`], hint: `가전제품의 플러그를 꽂아 전기를 끌어다 쓰는 벽면의 전기 콘센트입니다.` },
       { id: 644, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `set up`, speakText: `set up`, pos: `숙어/표현`, meaning: `~을 설치하다, 세우다, 설립하다`, accept: [`~을 설치하다`, `~을 세우다`, `~을 설립하다`, `설치하다`, `세우다`, `설립하다`, `마련하다`], hint: `텐트나 장비, 컴퓨터, 회사 등을 쓸 수 있도록 제자리에 조립해 설치하고 세우는 뜻입니다.` },
-      { id: 645, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `clean up`, speakText: `clean up`, pos: `숙어/표현`, meaning: `~을 깨끗이 치우다, 청소하다`, accept: [`~을 깨끗이 치우다`, `~을 치우다`, `~을 청소하다`, `깨끗이치우다`, `치우다`, `청소하다`, `정리하다`], hint: `어질러진 방이나 부엌, 마당 등을 말끔하게 정돈하고 청소할 때 쓰는 표현입니다.` }
+      { id: 645, day: 12, topic: `Housework & Tools`, topicKr: `집안일과 도구`, word: `clean up`, speakText: `clean up`, pos: `숙어/표현`, meaning: `~을 깨끗이 치우다, 청소하다`, accept: [`~을 깨끗이 치우다`, `~을 치우다`, `~을 청소하다`, `깨끗이치우다`, `치우다`, `청소하다`, `정리하다`], hint: `어질러진 방이나 부엌, 마당 등을 말끔하게 정돈하고 청소할 때 쓰는 표현입니다.` },
+      { id: 646, day: 13, topic: `At the Supermarket`, topicKr: `슈퍼마켓`, word: `bottle`, speakText: `bottle`, pos: `명사/동사`, meaning: `병, 물병`, accept: [`병`, `물병`, `유리병`, `병에담다`], hint: `물이나 주스, 우유 등의 액체를 담아 두는 유리나 플라스틱 병입니다.` },
+      { id: 647, day: 13, topic: `At the Supermarket`, topicKr: `슈퍼마켓`, word: `package`, speakText: `package`, pos: `명사/동사`, meaning: `소포, 꾸러미, 포장`, accept: [`소포`, `꾸러미`, `포장`, `상자`, `포장하다`], hint: `물건을 보내거나 팔기 위해 상자나 봉지에 싸서 묶은 포장 꾸러미입니다.` },
+      { id: 648, day: 13, topic: `At the Supermarket`, topicKr: `슈퍼마켓`, word: `can`, speakText: `can`, pos: `명사`, meaning: `캔, 깡통`, accept: [`캔`, `깡통`, `통조림`, `음료수캔`], hint: `참치나 옥수수, 음료수 등을 밀봉해 담은 금속 재질의 원통형 통입니다.` },
+      { id: 649, day: 13, topic: `At the Supermarket`, topicKr: `슈퍼마켓`, word: `item`, speakText: `item`, pos: `명사`, meaning: `물품, 품목`, accept: [`물품`, `품목`, `물건`, `항목`, `상품`], hint: `슈퍼마켓 진열대에 놓여 있는 하나하나의 상품이나 목록의 항목입니다.` },
+      { id: 650, day: 13, topic: `At the Supermarket`, topicKr: `슈퍼마켓`, word: `pack`, speakText: `pack`, pos: `명사/동사`, meaning: `꾸러미, 짐을 싸다`, accept: [`꾸러미`, `묶음`, `팩`, `짐을싸다`, `포장하다`, `채우다`], hint: `같은 종류의 물건을 여러 개 모아 묶어 놓은 한 팩이나 가방에 짐을 싸는 동작입니다.` },
+      { id: 651, day: 13, topic: `At the Supermarket`, topicKr: `슈퍼마켓`, word: `ice`, speakText: `ice`, pos: `명사`, meaning: `얼음`, accept: [`얼음`, `빙판`, `얼리다`], hint: `물이 매우 낮은 온도에서 차갑게 얼어 단단한 고체가 된 것입니다.` },
+      { id: 652, day: 13, topic: `At the Supermarket`, topicKr: `슈퍼마켓`, word: `bar`, speakText: `bar`, pos: `명사`, meaning: `막대기, (비누·초콜릿 등의) 바`, accept: [`막대기`, `막대`, `바`, `초콜릿바`, `비누한개`, `덩어리`], hint: `초콜릿이나 비누, 쇠막대처럼 길쭉하고 네모나게 굳힌 덩어리입니다.` },
+      { id: 653, day: 13, topic: `At the Supermarket`, topicKr: `슈퍼마켓`, word: `piece`, speakText: `piece`, pos: `명사`, meaning: `조각, 한 개`, accept: [`조각`, `한조각`, `한개`, `부분`, `작품`], hint: `케이크나 치즈, 종이 등을 나누었을 때의 작은 한 조각이나 한 개를 셀 때 씁니다.` },
+      { id: 654, day: 13, topic: `At the Supermarket`, topicKr: `슈퍼마켓`, word: `counter`, speakText: `counter`, pos: `명사`, meaning: `계산대, 판매대`, accept: [`계산대`, `판매대`, `카운터`, `조리대`], hint: `상점이나 음식점에서 직원이 손님을 맞이해 물건을 계산하거나 건네주는 긴 탁자입니다.` },
+      { id: 655, day: 13, topic: `At the Supermarket`, topicKr: `슈퍼마켓`, word: `spray`, speakText: `spray`, pos: `명사/동사`, meaning: `분무기, 스프레이, 뿌리다`, accept: [`분무기`, `스프레이`, `뿌리다`, `분사하다`, `분무`], hint: `물이나 방향제, 살충제 같은 액체를 안개처럼 가늘게 뿜어 뿌리는 용기나 동작입니다.` },
+      { id: 656, day: 13, topic: `At the Supermarket`, topicKr: `슈퍼마켓`, word: `bin`, speakText: `bin`, pos: `명사`, meaning: `저장통, 쓰레기통`, accept: [`저장통`, `쓰레기통`, `보관함`, `통`, `상자`], hint: `곡물이나 채소, 재활용품이나 쓰레기 등을 담아 두는 커다란 통입니다.` },
+      { id: 657, day: 13, topic: `At the Supermarket`, topicKr: `슈퍼마켓`, word: `smoked`, speakText: `smoked`, pos: `형용사`, meaning: `훈제한, 훈제의`, accept: [`훈제한`, `훈제의`, `연기에쐰`, `스모크`], hint: `연어나 소시지, 햄 등을 나무 연기에 그을려 독특한 향이 나고 오래 보관할 수 있게 만든 상태입니다.` },
+      { id: 658, day: 13, topic: `At the Supermarket`, topicKr: `슈퍼마켓`, word: `fresh`, speakText: `fresh`, pos: `형용사`, meaning: `신선한, 갓 만든`, accept: [`신선한`, `싱싱한`, `갓만든`, `새로운`, `상쾌한`], hint: `방금 따거나 잡아서 상하지 않고 생생하게 살아 있는 싱싱한 상태입니다.` },
+      { id: 659, day: 13, topic: `At the Supermarket`, topicKr: `슈퍼마켓`, word: `grain`, speakText: `grain`, pos: `명사`, meaning: `곡물, 낟알`, accept: [`곡물`, `곡식`, `낟알`, `알갱이`], hint: `쌀, 밀, 보리, 옥수수처럼 식량으로 기르는 곡식이나 아주 작은 알갱이입니다.` },
+      { id: 660, day: 13, topic: `At the Supermarket`, topicKr: `슈퍼마켓`, word: `vegetable`, speakText: `vegetable`, pos: `명사`, meaning: `채소, 야채`, accept: [`채소`, `야채`, `식물`], hint: `배추, 당근, 양파, 시금치 등 밥이나 반찬으로 먹는 신선한 식물의 잎·줄기·뿌리입니다.` },
+      { id: 661, day: 13, topic: `At the Supermarket`, topicKr: `슈퍼마켓`, word: `cart`, speakText: `cart`, pos: `명사`, meaning: `손수레, 쇼핑 카트`, accept: [`손수레`, `쇼핑카트`, `카트`, `수레`], hint: `마트에서 고른 여러 가지 장바구니 물건을 담고 밀고 다니는 바퀴 달린 수레입니다.` },
+      { id: 662, day: 13, topic: `At the Supermarket`, topicKr: `슈퍼마켓`, word: `seafood`, speakText: `seafood`, pos: `명사`, meaning: `해산물`, accept: [`해산물`, `어패류`, `수산물`], hint: `생선, 새우, 조개, 오징어처럼 바다에서 잡혀 식재료로 먹는 먹거리입니다.` },
+      { id: 663, day: 13, topic: `At the Supermarket`, topicKr: `슈퍼마켓`, word: `cashier`, speakText: `cashier`, pos: `명사`, meaning: `계산원`, accept: [`계산원`, `출납원`, `캐셔`], hint: `슈퍼마켓이나 가게 계산대에서 손님이 고른 물건 값을 계산하고 돈을 받는 직원입니다.` },
+      { id: 664, day: 13, topic: `At the Supermarket`, topicKr: `슈퍼마켓`, word: `freezer`, speakText: `freezer`, pos: `명사`, meaning: `냉동실, 냉동기`, accept: [`냉동실`, `냉동기`, `냉동고`], hint: `아이스크림이나 고기, 냉동식품을 꽁꽁 얼려 오래 보관하는 아주 차가운 칸이나 기계입니다.` },
+      { id: 665, day: 13, topic: `At the Supermarket`, topicKr: `슈퍼마켓`, word: `frozen food`, speakText: `frozen food`, pos: `명사`, meaning: `냉동식품`, accept: [`냉동식품`, `얼린음식`], hint: `만두나 피자, 아이스크림처럼 상하지 않도록 영하로 얼려서 파는 식품입니다.` },
+      { id: 666, day: 13, topic: `At the Supermarket`, topicKr: `슈퍼마켓`, word: `grocery`, speakText: `grocery`, pos: `명사`, meaning: `식료품, 식료품점`, accept: [`식료품`, `식료품점`, `식료품잡화점`, `슈퍼마켓`], hint: `먹을거리와 생활에 필요한 기본 재료들을 파는 가게나 거기서 파는 식료품입니다.` },
+      { id: 667, day: 13, topic: `At the Supermarket`, topicKr: `슈퍼마켓`, word: `container`, speakText: `container`, pos: `명사`, meaning: `용기, 그릇`, accept: [`용기`, `그릇`, `보관용기`, `컨테이너`, `수납상자`], hint: `반찬이나 물건을 안에 안전하게 담아 보관하거나 옮길 수 있는 통이나 그릇입니다.` },
+      { id: 668, day: 13, topic: `At the Supermarket`, topicKr: `슈퍼마켓`, word: `aisle`, speakText: `aisle`, pos: `명사`, meaning: `통로, 복도`, accept: [`통로`, `복도`, `진열대사이통로`, `좌석통로`], hint: `슈퍼마켓 진열대 사이사이나 비행기·극장의 좌석 사이로 사람이 걸어 다니는 길입니다.` },
+      { id: 669, day: 13, topic: `At the Supermarket`, topicKr: `슈퍼마켓`, word: `dairy`, speakText: `dairy`, pos: `명사/형용사`, meaning: `유제품의, 낙농업`, accept: [`유제품`, `유제품의`, `낙농업`, `낙농장`, `우유제품`], hint: `우유, 치즈, 버터, 요구르트처럼 소젖으로 만든 식품이나 이를 생산하는 코너를 가리킵니다.` },
+      { id: 670, day: 13, topic: `At the Supermarket`, topicKr: `슈퍼마켓`, word: `bundle`, speakText: `bundle`, pos: `명사/동사`, meaning: `다발, 묶음`, accept: [`다발`, `묶음`, `보따리`, `한묶음`, `묶다`], hint: `파나 채소, 신문 등을 줄이나 고무줄로 한데 묶어 놓은 한 다발입니다.` },
+      { id: 671, day: 13, topic: `At the Supermarket`, topicKr: `슈퍼마켓`, word: `pile`, speakText: `pile`, pos: `명사/동사`, meaning: `더미, 쌓아 올리다`, accept: [`더미`, `무더기`, `쌓다`, `쌓아올리다`], hint: `과일이나 상자, 책 등이 위로 차곡차곡 혹은 수북하게 쌓여 있는 무더기입니다.` },
+      { id: 672, day: 13, topic: `At the Supermarket`, topicKr: `슈퍼마켓`, word: `cash register`, speakText: `cash register`, pos: `명사`, meaning: `금전 등록기, 현금 출납기`, accept: [`금전등록기`, `현금출납기`, `계산기`, `계산대`, `포스기`], hint: `상점 계산대에 놓여 있어 금액을 찍고 현금을 넣어 두며 영수증을 뽑는 기계입니다.` },
+      { id: 673, day: 13, topic: `At the Supermarket`, topicKr: `슈퍼마켓`, word: `on sale`, speakText: `on sale`, pos: `숙어/표현`, meaning: `할인 판매 중인, 세일 중인`, accept: [`할인판매중인`, `세일중인`, `할인중인`, `판매중인`, `특가판매중인`], hint: `원래 가격보다 값을 깎아 싸게 팔거나 매장에 판매용으로 나와 있음을 뜻합니다.` },
+      { id: 674, day: 13, topic: `At the Supermarket`, topicKr: `슈퍼마켓`, word: `for free`, speakText: `for free`, pos: `숙어/표현`, meaning: `무료로, 공짜로`, accept: [`무료로`, `공짜로`, `무상으로`, `무료`, `공짜`], hint: `돈을 한 푼도 내지 않고 대가 없이 거저 받을 수 있음을 나타내는 표현입니다.` },
+      { id: 675, day: 13, topic: `At the Supermarket`, topicKr: `슈퍼마켓`, word: `line up`, speakText: `line up`, pos: `숙어/표현`, meaning: `줄을 서다`, accept: [`줄을서다`, `줄서다`, `줄을세우다`, `정렬하다`], hint: `계산대 앞이나 버스 정류장에서 차례를 기다리며 한 줄로 나란히 서는 행동입니다.` },
+      { id: 676, day: 104, topic: `A Strawberry and a Spy`, topicKr: `A Strawberry and a Spy`, word: `spy`, speakText: `spy`, pos: `명사`, meaning: `정보원, 첩자`, accept: [`정보원`, `첩자`, `스파이`, `간첩`, `밀정`], hint: `영영 풀이: a person who tries to get information secretly about another country for another country — 다른 나라에 대해 몰래 정보를 알아내려는 사람.` },
+      { id: 677, day: 104, topic: `A Strawberry and a Spy`, topicKr: `A Strawberry and a Spy`, word: `delicious`, speakText: `delicious`, pos: `형용사`, meaning: `맛있는`, accept: [`맛있는`, `맛좋은`, `아주맛있는`], hint: `영영 풀이: having a pleasant taste — 입에 맞고 기분 좋게 맛있는 상태.` },
+      { id: 678, day: 104, topic: `A Strawberry and a Spy`, topicKr: `A Strawberry and a Spy`, word: `gather`, speakText: `gather`, pos: `동사`, meaning: `모으다`, accept: [`모으다`, `수집하다`, `모이다`, `거두다`], hint: `영영 풀이: to collect things — 흩어진 물건이나 정보 등을 한데 모으고 수집하는 것.` },
+      { id: 679, day: 104, topic: `A Strawberry and a Spy`, topicKr: `A Strawberry and a Spy`, word: `information`, speakText: `information`, pos: `명사`, meaning: `정보`, accept: [`정보`, `자료`, `소식`, `안내`], hint: `영영 풀이: knowledge/facts about something — 어떤 대상에 관해 알려진 지식이나 사실.` },
+      { id: 680, day: 104, topic: `A Strawberry and a Spy`, topicKr: `A Strawberry and a Spy`, word: `beach`, speakText: `beach`, pos: `명사`, meaning: `해변(가)`, accept: [`해변`, `해변가`, `바닷가`, `모래사장`], hint: `영영 풀이: an area covered with sand next to the sea/ocean — 바다 바로 옆에 모래로 덮여 펼쳐진 바닷가.` },
+      { id: 681, day: 104, topic: `A Strawberry and a Spy`, topicKr: `A Strawberry and a Spy`, word: `surprised`, speakText: `surprised`, pos: `형용사`, meaning: `놀란, 깜짝 놀란`, accept: [`놀란`, `깜짝놀란`, `놀라워하는`, `의외로여기는`], hint: `영영 풀이: having the feeling of when something unexpected happens — 예상하지 못한 일이 일어났을 때 느끼는 놀란 감정.` },
+      { id: 682, day: 104, topic: `A Strawberry and a Spy`, topicKr: `A Strawberry and a Spy`, word: `size`, speakText: `size`, pos: `명사`, meaning: `크기`, accept: [`크기`, `치수`, `사이즈`, `규모`], hint: `영영 풀이: the amount of physical space something takes up — 어떤 물체가 차지하는 물리적 공간의 크기.` },
+      { id: 683, day: 104, topic: `A Strawberry and a Spy`, topicKr: `A Strawberry and a Spy`, word: `walnut`, speakText: `walnut`, pos: `명사`, meaning: `호두`, accept: [`호두`, `호두나무`, `월넛`], hint: `영영 풀이: a nut that looks like the human brain — 사람의 뇌처럼 주름진 모양을 한 견과류.` },
+      { id: 684, day: 104, topic: `A Strawberry and a Spy`, topicKr: `A Strawberry and a Spy`, word: `tiny`, speakText: `tiny`, pos: `형용사`, meaning: `매우 작은`, accept: [`매우작은`, `아주작은`, `조그만`, `작은`, `자그마한`], hint: `영영 풀이: being very small — 눈에 띌 정도로 몹시 작고 조그마한 상태.` },
+      { id: 685, day: 104, topic: `A Strawberry and a Spy`, topicKr: `A Strawberry and a Spy`, word: `huge`, speakText: `huge`, pos: `형용사`, meaning: `매우 큰`, accept: [`매우큰`, `아주큰`, `거대한`, `엄청난`, `큰`], hint: `영영 풀이: being very big — 크기나 규모가 어마어마하게 크고 거대한 상태.` },
+      { id: 686, day: 104, topic: `A Strawberry and a Spy`, topicKr: `A Strawberry and a Spy`, word: `plant`, speakText: `plant`, pos: `명사`, meaning: `식물`, accept: [`식물`, `초목`, `화초`, `심다`], hint: `영영 풀이: a living thing that grows in dirt — 흙에 뿌리를 내리고 자라는 살아 있는 식물.` },
+      { id: 687, day: 104, topic: `A Strawberry and a Spy`, topicKr: `A Strawberry and a Spy`, word: `fail`, speakText: `fail`, pos: `동사`, meaning: `실패하다`, accept: [`실패하다`, `못하다`, `낙제하다`, `실패`], hint: `영영 풀이: to not succeed — 뜻대로 해내거나 성공하지 못하는 것.` },
+      { id: 688, day: 104, topic: `A Strawberry and a Spy`, topicKr: `A Strawberry and a Spy`, word: `reproduce`, speakText: `reproduce`, pos: `동사`, meaning: `번식하다`, accept: [`번식하다`, `재생산하다`, `복제하다`, `번식`], hint: `영영 풀이: to make new plants — 새로운 식물이나 개체를 만들어 내어 번식하는 것.` },
+      { id: 689, day: 104, topic: `A Strawberry and a Spy`, topicKr: `A Strawberry and a Spy`, word: `discover`, speakText: `discover`, pos: `동사`, meaning: `발견하다`, accept: [`발견하다`, `알아내다`, `찾아내다`], hint: `영영 풀이: to find out about something for the first time — 몰랐던 사실이나 존재를 처음으로 알아내고 찾아내는 것.` },
+      { id: 690, day: 104, topic: `A Strawberry and a Spy`, topicKr: `A Strawberry and a Spy`, word: `result`, speakText: `result`, pos: `명사`, meaning: `결과`, accept: [`결과`, `결실`, `성과`, `성적`], hint: `영영 풀이: what happens at the end of something — 어떤 일이나 과정이 끝난 뒤에 나타나는 결과.` }
     ];
 
     const DAY_INFO = {
@@ -2623,6 +2672,7 @@
       10: { en: `In the Office`, kr: `사무실` },
       11: { en: `On the Road`, kr: `길 위` },
       12: { en: `Housework & Tools`, kr: `집안일과 도구` },
+      13: { en: `At the Supermarket`, kr: `슈퍼마켓` },
       33: { en: `Space`, kr: `우주` },
       34: { en: `Energy`, kr: `에너지` },
       35: { en: `Education`, kr: `교육` },
@@ -2633,7 +2683,8 @@
       40: { en: `The World`, kr: `세계` },
       101: { en: `Color Me Healthy`, kr: `Color Me Healthy`, group: `lesson`, label: `Lesson 1` },
       102: { en: `How to Make Fruit Sweeter`, kr: `How to Make Fruit Sweeter`, group: `lesson`, label: `Lesson 2` },
-      103: { en: `Cézanne's Apples`, kr: `Cézanne's Apples`, group: `lesson`, label: `Lesson 3` }
+      103: { en: `Cézanne's Apples`, kr: `Cézanne's Apples`, group: `lesson`, label: `Lesson 3` },
+      104: { en: `A Strawberry and a Spy`, kr: `A Strawberry and a Spy`, group: `lesson`, label: `Lesson 4` }
     };
     const ALL_DAYS = Object.keys(DAY_INFO).map(Number);
     const DAY_GROUP_IDS = ALL_DAYS.filter(d => (DAY_INFO[d].group || `day`) === `day`);
