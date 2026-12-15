@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="artifact-type" content="tool">
   <meta name="design-style" content="sticker">
-  <title>영어 단어 듣기 퀴즈 — Day 01~13, 33~40 · Lesson 1~4</title>
+  <title>영어 단어 듣기 퀴즈 — Day 01~14, 33~40 · Lesson 1~4</title>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
   <style>
@@ -1535,10 +1535,10 @@
             <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
             <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
           </svg>
-          <span>Previous Check (Day 01–13, 33–40) · Lesson 1–4</span>
+          <span>Previous Check (Day 01–14, 33–40) · Lesson 1–4</span>
         </div>
         <h1 class="display">영단어 <em>듣기</em> 퀴즈</h1>
-        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day(01~13, 33~40 · 630단어)와 Lesson(Lesson 1~4 · 60단어) 총 690개 단어를 따로 또는 함께 선택해 테스트할 수 있습니다. Lesson은 발음·뜻 랜덤 출제와 스펠링 테스트를 지원합니다.</p>
+        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day(01~14, 33~40 · 660단어)와 Lesson(Lesson 1~4 · 60단어) 총 720개 단어를 따로 또는 함께 선택해 테스트할 수 있습니다. Lesson은 발음·뜻 랜덤 출제와 스펠링 테스트를 지원합니다.</p>
       </div>
 
       <nav class="segmented" aria-label="화면 전환">
@@ -1601,13 +1601,13 @@
         <div class="control-group">
           <span class="field-label">
             <span>출제 범위 (Day / Lesson 선택)</span>
-            <span id="pool-size-label">690단어 선택됨</span>
+            <span id="pool-size-label">720단어 선택됨</span>
           </span>
           <div class="chip-row" id="day-filter-chips">
             <button type="button" class="chip selected" data-day="all" onclick="toggleDayFilter('all')">전체 (Day + Lesson)</button>
             <button type="button" class="chip" data-day="group-day" onclick="toggleDayFilter('group-day')">Day 전체</button>
             <button type="button" class="chip" data-day="group-lesson" onclick="toggleDayFilter('group-lesson')">Lesson 전체</button>
-            <div class="chip-group-heading"><span>Day</span><span>630단어</span></div>
+            <div class="chip-group-heading"><span>Day</span><span>660단어</span></div>
             <button type="button" class="chip selected" data-day="1" onclick="toggleDayFilter(1)">Day 01 성격</button>
             <button type="button" class="chip selected" data-day="2" onclick="toggleDayFilter(2)">Day 02 사람 묘사</button>
             <button type="button" class="chip selected" data-day="3" onclick="toggleDayFilter(3)">Day 03 감정</button>
@@ -1621,6 +1621,7 @@
             <button type="button" class="chip selected" data-day="11" onclick="toggleDayFilter(11)">Day 11 길 위</button>
             <button type="button" class="chip selected" data-day="12" onclick="toggleDayFilter(12)">Day 12 집안일·도구</button>
             <button type="button" class="chip selected" data-day="13" onclick="toggleDayFilter(13)">Day 13 슈퍼마켓</button>
+            <button type="button" class="chip selected" data-day="14" onclick="toggleDayFilter(14)">Day 14 사물 묘사</button>
             <button type="button" class="chip selected" data-day="33" onclick="toggleDayFilter(33)">Day 33 우주</button>
             <button type="button" class="chip selected" data-day="34" onclick="toggleDayFilter(34)">Day 34 에너지</button>
             <button type="button" class="chip selected" data-day="35" onclick="toggleDayFilter(35)">Day 35 교육</button>
@@ -1861,8 +1862,8 @@
         <div class="control-group" style="margin-bottom: 0;">
           <span class="field-label">단어장 필터</span>
           <div class="chip-row" id="wb-filter-chips">
-            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (690)</button>
-            <button type="button" class="chip" data-wb="group-day" onclick="setWordbookFilter('group-day')">Day 전체 (630)</button>
+            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (720)</button>
+            <button type="button" class="chip" data-wb="group-day" onclick="setWordbookFilter('group-day')">Day 전체 (660)</button>
             <button type="button" class="chip" data-wb="group-lesson" onclick="setWordbookFilter('group-lesson')">Lesson 전체 (60)</button>
             <button type="button" class="chip" data-wb="1" onclick="setWordbookFilter(1)">Day 01 성격</button>
             <button type="button" class="chip" data-wb="2" onclick="setWordbookFilter(2)">Day 02 사람 묘사</button>
@@ -1877,6 +1878,7 @@
             <button type="button" class="chip" data-wb="11" onclick="setWordbookFilter(11)">Day 11 길 위</button>
             <button type="button" class="chip" data-wb="12" onclick="setWordbookFilter(12)">Day 12 집안일·도구</button>
             <button type="button" class="chip" data-wb="13" onclick="setWordbookFilter(13)">Day 13 슈퍼마켓</button>
+            <button type="button" class="chip" data-wb="14" onclick="setWordbookFilter(14)">Day 14 사물 묘사</button>
             <button type="button" class="chip" data-wb="33" onclick="setWordbookFilter(33)">Day 33 우주</button>
             <button type="button" class="chip" data-wb="34" onclick="setWordbookFilter(34)">Day 34 에너지</button>
             <button type="button" class="chip" data-wb="35" onclick="setWordbookFilter(35)">Day 35 교육</button>
@@ -1909,12 +1911,12 @@
       <div id="wb-grid" class="card-grid"></div>
       <div id="wb-empty-state" class="empty-state hidden">
         <p style="font-weight: 700; margin: 0;" id="wb-empty-msg">표시할 단어가 없습니다.</p>
-        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 690단어 보기</button>
+        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 720단어 보기</button>
       </div>
     </section>
 
     <footer class="source-footer">
-      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 06 Food · Day 07 Cooking · Day 08 House · Day 09 Transportation · Day 10 In the Office · Day 11 On the Road · Day 12 Housework &amp; Tools · Day 13 At the Supermarket · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World · 630단어) &amp; Lesson 1 Color Me Healthy · Lesson 2 How to Make Fruit Sweeter · Lesson 3 Cézanne's Apples · Lesson 4 A Strawberry and a Spy (60단어) 총 690개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
+      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 06 Food · Day 07 Cooking · Day 08 House · Day 09 Transportation · Day 10 In the Office · Day 11 On the Road · Day 12 Housework &amp; Tools · Day 13 At the Supermarket · Day 14 Describing Things · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World · 660단어) &amp; Lesson 1 Color Me Healthy · Lesson 2 How to Make Fruit Sweeter · Lesson 3 Cézanne's Apples · Lesson 4 A Strawberry and a Spy (60단어) 총 720개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
     </footer>
   </div>
 
@@ -2656,7 +2658,37 @@
       { id: 687, day: 104, topic: `A Strawberry and a Spy`, topicKr: `A Strawberry and a Spy`, word: `fail`, speakText: `fail`, pos: `동사`, meaning: `실패하다`, accept: [`실패하다`, `못하다`, `낙제하다`, `실패`], hint: `영영 풀이: to not succeed — 뜻대로 해내거나 성공하지 못하는 것.` },
       { id: 688, day: 104, topic: `A Strawberry and a Spy`, topicKr: `A Strawberry and a Spy`, word: `reproduce`, speakText: `reproduce`, pos: `동사`, meaning: `번식하다`, accept: [`번식하다`, `재생산하다`, `복제하다`, `번식`], hint: `영영 풀이: to make new plants — 새로운 식물이나 개체를 만들어 내어 번식하는 것.` },
       { id: 689, day: 104, topic: `A Strawberry and a Spy`, topicKr: `A Strawberry and a Spy`, word: `discover`, speakText: `discover`, pos: `동사`, meaning: `발견하다`, accept: [`발견하다`, `알아내다`, `찾아내다`], hint: `영영 풀이: to find out about something for the first time — 몰랐던 사실이나 존재를 처음으로 알아내고 찾아내는 것.` },
-      { id: 690, day: 104, topic: `A Strawberry and a Spy`, topicKr: `A Strawberry and a Spy`, word: `result`, speakText: `result`, pos: `명사`, meaning: `결과`, accept: [`결과`, `결실`, `성과`, `성적`], hint: `영영 풀이: what happens at the end of something — 어떤 일이나 과정이 끝난 뒤에 나타나는 결과.` }
+      { id: 690, day: 104, topic: `A Strawberry and a Spy`, topicKr: `A Strawberry and a Spy`, word: `result`, speakText: `result`, pos: `명사`, meaning: `결과`, accept: [`결과`, `결실`, `성과`, `성적`], hint: `영영 풀이: what happens at the end of something — 어떤 일이나 과정이 끝난 뒤에 나타나는 결과.` },
+      { id: 691, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `clean`, speakText: `clean`, pos: `형용사/동사`, meaning: `깨끗한, 청소하다`, accept: [`깨끗한`, `맑은`, `청소하다`, `깨끗이하다`, `닦다`], hint: `더러움이나 얼룩이 없이 말끔한 상태이거나, 그렇게 깨끗하게 닦고 치우는 뜻입니다.` },
+      { id: 692, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `high`, speakText: `high`, pos: `형용사/부사`, meaning: `높은, 높이`, accept: [`높은`, `높이`, `고도의`, `높게`], hint: `땅이나 기준점으로부터 위쪽으로 많이 떨어져 있거나 수치·수준이 큰 상태입니다.` },
+      { id: 693, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `low`, speakText: `low`, pos: `형용사/부사`, meaning: `낮은, 낮게`, accept: [`낮은`, `낮게`, `저조한`, `키가작은`], hint: `높이가 얼마 되지 않거나 바닥·수면에 가까운 아래쪽 위치를 나타냅니다.` },
+      { id: 694, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `open`, speakText: `open`, pos: `형용사/동사`, meaning: `열린, 열다`, accept: [`열린`, `열려있는`, `트인`, `열다`, `개방하다`, `영업중인`], hint: `문이나 상자, 뚜껑 등이 닫혀 있지 않고 열려 있거나 여는 동작입니다.` },
+      { id: 695, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `heavy`, speakText: `heavy`, pos: `형용사`, meaning: `무거운, 심한`, accept: [`무거운`, `묵직한`, `심한`, `많은`, `폭우의`], hint: `들거나 옮기기 힘들 정도로 무게가 많이 나가는 상태입니다.` },
+      { id: 696, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `full`, speakText: `full`, pos: `형용사`, meaning: `가득 찬, 배부른`, accept: [`가득찬`, `가득한`, `꽉찬`, `배부른`, `완전한`], hint: `그릇이나 공간 안에 빈틈없이 꽉 들어차 있거나 음식을 많이 먹어 배가 부른 상태입니다.` },
+      { id: 697, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `flat`, speakText: `flat`, pos: `형용사`, meaning: `평평한, 납작한`, accept: [`평평한`, `판판한`, `납작한`, `바람이빠진`, `단조로운`], hint: `울퉁불퉁하거나 튀어나온 데 없이 바닥이나 표면이 고르게 판판한 모습입니다.` },
+      { id: 698, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `dark`, speakText: `dark`, pos: `형용사/명사`, meaning: `어두운, 짙은`, accept: [`어두운`, `깜깜한`, `짙은`, `어둠`], hint: `빛이 거의 없어서 캄캄하거나 색깔이 진하고 짙은 느낌을 뜻합니다.` },
+      { id: 699, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `deep`, speakText: `deep`, pos: `형용사/부사`, meaning: `깊은, 깊숙이`, accept: [`깊은`, `깊숙한`, `깊이`, `깊숙이`, `진한`], hint: `위에서 바닥까지, 또는 바깥에서 안쪽까지의 거리가 매우 깊은 상태입니다.` },
+      { id: 700, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `round`, speakText: `round`, pos: `형용사`, meaning: `둥근, 동그란`, accept: [`둥근`, `동그란`, `원형의`, `둥글둥글한`], hint: `공이나 동전, 보름달처럼 각진 모서리 없이 동그랗게 생긴 모양입니다.` },
+      { id: 701, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `light`, speakText: `light`, pos: `형용사/명사`, meaning: `가벼운, 밝은, 빛`, accept: [`가벼운`, `밝은`, `연한`, `빛`, `전등`, `불`], hint: `무게가 얼마 나가지 않아 가볍거나, 어둠을 밝히는 환한 빛을 가리킵니다.` },
+      { id: 702, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `famous`, speakText: `famous`, pos: `형용사`, meaning: `유명한`, accept: [`유명한`, `이름난`, `저명한`, `잘알려진`], hint: `수많은 사람들이 이름과 특징을 잘 알고 있을 만큼 널리 알려진 상태입니다.` },
+      { id: 703, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `colorful`, speakText: `colorful`, pos: `형용사`, meaning: `다채로운, 화려한`, accept: [`다채로운`, `화려한`, `알록달록한`, `색채가풍부한`], hint: `여러 가지 밝고 선명한 색깔이 어우러져 보기 좋고 화사한 모습입니다.` },
+      { id: 704, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `empty`, speakText: `empty`, pos: `형용사/동사`, meaning: `비어 있는, 비우다`, accept: [`비어있는`, `빈`, `텅빈`, `비우다`], hint: `상자나 컵, 방 안에 아무것도 들어 있지 않아 텅 비어 있는 상태입니다.` },
+      { id: 705, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `metal`, speakText: `metal`, pos: `명사/형용사`, meaning: `금속, 금속의`, accept: [`금속`, `금속의`, `쇠`, `철제`], hint: `철, 금, 은, 구리처럼 단단하고 광택이 나며 열과 전기가 잘 통하는 물질입니다.` },
+      { id: 706, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `plastic`, speakText: `plastic`, pos: `명사/형용사`, meaning: `플라스틱, 플라스틱의`, accept: [`플라스틱`, `플라스틱의`, `플라스틱으로만든`, `비닐`], hint: `가볍고 다양한 모양으로 쉽게 만들 수 있어 장난감이나 용기에 많이 쓰는 합성 재료입니다.` },
+      { id: 707, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `wide`, speakText: `wide`, pos: `형용사`, meaning: `넓은, 폭이 넓은`, accept: [`넓은`, `폭이넓은`, `광범위한`, `활짝`], hint: `한쪽 끝에서 반대쪽 끝까지의 너비나 폭이 꽤 넓은 모습입니다.` },
+      { id: 708, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `tight`, speakText: `tight`, pos: `형용사/부사`, meaning: `꽉 끼는, 단단히 맨`, accept: [`꽉끼는`, `꽉조이는`, `단단히맨`, `팽팽한`, `빡빡한`], hint: `옷이나 신발이 몸에 여유 없이 꼭 맞거나, 매듭과 뚜껑이 꽉 조여져 있는 상태입니다.` },
+      { id: 709, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `loose`, speakText: `loose`, pos: `형용사`, meaning: `느슨한, 헐렁한`, accept: [`느슨한`, `헐렁한`, `풀린`, `여유있는`, `느슨해진`], hint: `끈이나 나사가 단단히 조여 있지 않고 헐겁거나, 옷이 품이 넉넉하고 헐렁한 상태입니다.` },
+      { id: 710, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `sharp`, speakText: `sharp`, pos: `형용사`, meaning: `날카로운, 뾰족한`, accept: [`날카로운`, `뾰족한`, `예리한`, `잘드는`], hint: `칼날이나 연필 끝처럼 얇고 뾰족해서 무언가를 쉽게 자르거나 찌를 수 있는 모양입니다.` },
+      { id: 711, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `shallow`, speakText: `shallow`, pos: `형용사`, meaning: `얕은`, accept: [`얕은`, `깊지않은`, `피상적인`], hint: `물가나 그릇의 위에서 바닥까지 거리가 얼마 되지 않아 깊지 않은 상태입니다.` },
+      { id: 712, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `oval`, speakText: `oval`, pos: `형용사/명사`, meaning: `타원형의, 타원`, accept: [`타원형의`, `타원`, `달걀모양의`, `타원형`], hint: `완전한 동그라미가 아니라 달걀이나 럭비공처럼 길쭉하게 둥근 모양입니다.` },
+      { id: 713, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `square`, speakText: `square`, pos: `명사/형용사`, meaning: `정사각형, 정사각형의, 광장`, accept: [`정사각형`, `정사각형의`, `네모난`, `네모`, `광장`], hint: `네 변의 길이가 모두 같고 네 각이 직각인 네모 모양이나 도시의 넓은 광장입니다.` },
+      { id: 714, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `triangle`, speakText: `triangle`, pos: `명사`, meaning: `삼각형`, accept: [`삼각형`, `세모`, `트라이앵글`], hint: `곧은 선 세 개와 각 세 개로 이루어진 세모 모양의 도형이나 악기입니다.` },
+      { id: 715, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `crack`, speakText: `crack`, pos: `명사/동사`, meaning: `금, 틈, 금이 가다`, accept: [`금`, `틈`, `갈라진틈`, `금이가다`, `깨지다`, `갈라지다`], hint: `단단한 유리나 벽, 달걀 껍데기 등에 가늘게 갈라진 금이나 깨지는 동작입니다.` },
+      { id: 716, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `glitter`, speakText: `glitter`, pos: `동사/명사`, meaning: `반짝이다, 반짝임`, accept: [`반짝이다`, `반짝거리다`, `빛나다`, `반짝임`, `반짝이`], hint: `보석이나 별, 물결 등이 작은 빛을 받아 자잘하고 영롱하게 반짝반짝 빛나는 모습입니다.` },
+      { id: 717, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `firm`, speakText: `firm`, pos: `형용사`, meaning: `단단한, 확고한`, accept: [`단단한`, `딱딱한`, `견고한`, `확고한`, `굳은`], hint: `눌렀을 때 쉽게 들어가거나 흔들리지 않고 탱탱하고 단단하며 흔들림 없는 상태입니다.` },
+      { id: 718, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `wooden`, speakText: `wooden`, pos: `형용사`, meaning: `나무로 된, 목조의`, accept: [`나무로된`, `나무의`, `목조의`, `나무로만든`], hint: `플라스틱이나 쇠가 아니라 나무 재료로 깎아 만든 가구나 물건을 뜻합니다.` },
+      { id: 719, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `be covered with`, speakText: `be covered with`, pos: `숙어/표현`, meaning: `~으로 덮여 있다`, accept: [`~으로 덮여 있다`, `~로 덮여 있다`, `으로덮여있다`, `로덮여있다`, `덮여있다`], hint: `산이 눈으로 덮이거나 책상이 먼지로 덮여 있는 것처럼 겉 표면이 무언가로 덮여 있음을 나타냅니다.` },
+      { id: 720, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `prefer A to B`, speakText: `prefer A to B`, pos: `숙어/표현`, meaning: `B보다 A를 더 좋아하다`, accept: [`B보다 A를 더 좋아하다`, `B보다A를더좋아하다`, `A를더좋아하다`, `B보다A를선호하다`, `더좋아하다`, `선호하다`], hint: `두 가지 중에서 비교 대상 B보다 A를 더 마음에 들어 하고 선호할 때 쓰는 중요 표현입니다.` }
     ];
 
     const DAY_INFO = {
@@ -2673,6 +2705,7 @@
       11: { en: `On the Road`, kr: `길 위` },
       12: { en: `Housework & Tools`, kr: `집안일과 도구` },
       13: { en: `At the Supermarket`, kr: `슈퍼마켓` },
+      14: { en: `Describing Things`, kr: `사물 묘사` },
       33: { en: `Space`, kr: `우주` },
       34: { en: `Energy`, kr: `에너지` },
       35: { en: `Education`, kr: `교육` },
