@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="artifact-type" content="tool">
   <meta name="design-style" content="sticker">
-  <title>영어 단어 듣기 퀴즈 — Day 01~15, 33~40 · Lesson 1~4</title>
+  <title>영어 단어 듣기 퀴즈 — Day 01~15, 33~40 · Lesson 1~5</title>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
   <style>
@@ -1535,10 +1535,10 @@
             <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
             <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
           </svg>
-          <span>Previous Check (Day 01–15, 33–40) · Lesson 1–4</span>
+          <span>Previous Check (Day 01–15, 33–40) · Lesson 1–5</span>
         </div>
         <h1 class="display">영단어 <em>듣기</em> 퀴즈</h1>
-        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day(01~15, 33~40 · 690단어)와 Lesson(Lesson 1~4 · 60단어) 총 750개 단어를 따로 또는 함께 선택해 테스트할 수 있습니다. Lesson은 발음·뜻 랜덤 출제와 스펠링 테스트를 지원합니다.</p>
+        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day(01~15, 33~40 · 690단어)와 Lesson(Lesson 1~5 · 75단어) 총 765개 단어를 따로 또는 함께 선택해 테스트할 수 있습니다. Lesson은 발음·뜻 랜덤 출제와 스펠링 테스트를 지원합니다.</p>
       </div>
 
       <nav class="segmented" aria-label="화면 전환">
@@ -1601,7 +1601,7 @@
         <div class="control-group">
           <span class="field-label">
             <span>출제 범위 (Day / Lesson 선택)</span>
-            <span id="pool-size-label">750단어 선택됨</span>
+            <span id="pool-size-label">765단어 선택됨</span>
           </span>
           <div class="chip-row" id="day-filter-chips">
             <button type="button" class="chip selected" data-day="all" onclick="toggleDayFilter('all')">전체 (Day + Lesson)</button>
@@ -1631,11 +1631,12 @@
             <button type="button" class="chip selected" data-day="38" onclick="toggleDayFilter(38)">Day 38 정치·법률</button>
             <button type="button" class="chip selected" data-day="39" onclick="toggleDayFilter(39)">Day 39 역사·종교</button>
             <button type="button" class="chip selected" data-day="40" onclick="toggleDayFilter(40)">Day 40 세계</button>
-            <div class="chip-group-heading"><span>Lesson</span><span>60단어</span></div>
+            <div class="chip-group-heading"><span>Lesson</span><span>75단어</span></div>
             <button type="button" class="chip selected chip-lesson-wide" data-day="101" onclick="toggleDayFilter(101)">Lesson 1 · Color Me Healthy (15)</button>
             <button type="button" class="chip selected chip-lesson-wide" data-day="102" onclick="toggleDayFilter(102)">Lesson 2 · How to Make Fruit Sweeter (15)</button>
             <button type="button" class="chip selected chip-lesson-wide" data-day="103" onclick="toggleDayFilter(103)">Lesson 3 · Cézanne's Apples (15)</button>
             <button type="button" class="chip selected chip-lesson-wide" data-day="104" onclick="toggleDayFilter(104)">Lesson 4 · A Strawberry and a Spy (15)</button>
+            <button type="button" class="chip selected chip-lesson-wide" data-day="105" onclick="toggleDayFilter(105)">Lesson 5 · Supermarket vs. Store Prices (15)</button>
             <button type="button" class="chip" id="chip-mistakes-only" data-day="mistakes" onclick="toggleDayFilter('mistakes')">오답만 복습</button>
           </div>
         </div>
@@ -1863,9 +1864,9 @@
         <div class="control-group" style="margin-bottom: 0;">
           <span class="field-label">단어장 필터</span>
           <div class="chip-row" id="wb-filter-chips">
-            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (750)</button>
+            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (765)</button>
             <button type="button" class="chip" data-wb="group-day" onclick="setWordbookFilter('group-day')">Day 전체 (690)</button>
-            <button type="button" class="chip" data-wb="group-lesson" onclick="setWordbookFilter('group-lesson')">Lesson 전체 (60)</button>
+            <button type="button" class="chip" data-wb="group-lesson" onclick="setWordbookFilter('group-lesson')">Lesson 전체 (75)</button>
             <button type="button" class="chip" data-wb="1" onclick="setWordbookFilter(1)">Day 01 성격</button>
             <button type="button" class="chip" data-wb="2" onclick="setWordbookFilter(2)">Day 02 사람 묘사</button>
             <button type="button" class="chip" data-wb="3" onclick="setWordbookFilter(3)">Day 03 감정</button>
@@ -1893,6 +1894,7 @@
             <button type="button" class="chip" data-wb="102" onclick="setWordbookFilter(102)">Lesson 2 How to Make Fruit Sweeter</button>
             <button type="button" class="chip" data-wb="103" onclick="setWordbookFilter(103)">Lesson 3 Cézanne's Apples</button>
             <button type="button" class="chip" data-wb="104" onclick="setWordbookFilter(104)">Lesson 4 A Strawberry and a Spy</button>
+            <button type="button" class="chip" data-wb="105" onclick="setWordbookFilter(105)">Lesson 5 Supermarket vs. Store Prices</button>
             <button type="button" class="chip" data-wb="mistakes" onclick="setWordbookFilter('mistakes')">오답 노트</button>
           </div>
         </div>
@@ -1913,12 +1915,12 @@
       <div id="wb-grid" class="card-grid"></div>
       <div id="wb-empty-state" class="empty-state hidden">
         <p style="font-weight: 700; margin: 0;" id="wb-empty-msg">표시할 단어가 없습니다.</p>
-        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 750단어 보기</button>
+        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 765단어 보기</button>
       </div>
     </section>
 
     <footer class="source-footer">
-      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 06 Food · Day 07 Cooking · Day 08 House · Day 09 Transportation · Day 10 In the Office · Day 11 On the Road · Day 12 Housework &amp; Tools · Day 13 At the Supermarket · Day 14 Describing Things · Day 15 Senses · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World · 690단어) &amp; Lesson 1 Color Me Healthy · Lesson 2 How to Make Fruit Sweeter · Lesson 3 Cézanne's Apples · Lesson 4 A Strawberry and a Spy (60단어) 총 750개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
+      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 06 Food · Day 07 Cooking · Day 08 House · Day 09 Transportation · Day 10 In the Office · Day 11 On the Road · Day 12 Housework &amp; Tools · Day 13 At the Supermarket · Day 14 Describing Things · Day 15 Senses · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World · 690단어) &amp; Lesson 1 Color Me Healthy · Lesson 2 How to Make Fruit Sweeter · Lesson 3 Cézanne's Apples · Lesson 4 A Strawberry and a Spy · Lesson 5 Supermarket vs. Store Prices (75단어) 총 765개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
     </footer>
   </div>
 
@@ -2720,7 +2722,22 @@
       { id: 747, day: 15, topic: `Senses`, topicKr: `감각`, word: `observe`, speakText: `observe`, pos: `동사`, meaning: `관찰하다, 지켜보다, 준수하다`, accept: [`관찰하다`, `지켜보다`, `주목하다`, `준수하다`, `지키다`], hint: `과학 실험을 하듯 변화나 모습을 눈여겨 자세히 살피거나 규칙을 잘 지키는 동작입니다.` },
       { id: 748, day: 15, topic: `Senses`, topicKr: `감각`, word: `discover`, speakText: `discover`, pos: `동사`, meaning: `발견하다, 알아내다`, accept: [`발견하다`, `알아내다`, `찾아내다`], hint: `숨어 있거나 아무도 몰랐던 새로운 사실·장소·물건을 처음으로 찾아내는 것입니다.` },
       { id: 749, day: 15, topic: `Senses`, topicKr: `감각`, word: `make sense`, speakText: `make sense`, pos: `숙어/표현`, meaning: `이치에 맞다, 말이 되다`, accept: [`이치에맞다`, `말이되다`, `타당하다`, `이해가되다`, `의미가통하다`], hint: `어떤 말이나 행동이 앞뒤 논리가 맞아 수긍할 수 있고 이해가 될 때 쓰는 표현입니다.` },
-      { id: 750, day: 15, topic: `Senses`, topicKr: `감각`, word: `focus on`, speakText: `focus on`, pos: `숙어/표현`, meaning: `~에 집중하다, 초점을 맞추다`, accept: [`~에 집중하다`, `~에 초점을 맞추다`, `에집중하다`, `집중하다`, `초점을맞추다`, `전념하다`], hint: `다른 것에 한눈팔지 않고 오직 한 가지 대상에 정신과 시선을 모으는 표현입니다.` }
+      { id: 750, day: 15, topic: `Senses`, topicKr: `감각`, word: `focus on`, speakText: `focus on`, pos: `숙어/표현`, meaning: `~에 집중하다, 초점을 맞추다`, accept: [`~에 집중하다`, `~에 초점을 맞추다`, `에집중하다`, `집중하다`, `초점을맞추다`, `전념하다`], hint: `다른 것에 한눈팔지 않고 오직 한 가지 대상에 정신과 시선을 모으는 표현입니다.` },
+      { id: 751, day: 105, topic: `Supermarket vs. Store Prices`, topicKr: `Supermarket vs. Store Prices`, word: `notice`, speakText: `notice`, pos: `동사`, meaning: `알아채다`, accept: [`알아채다`, `알아차리다`, `눈치채다`, `주목하다`], hint: `영영 풀이: to become aware of something — 어떤 사실이나 변화를 보고 느껴서 알아채는 것.` },
+      { id: 752, day: 105, topic: `Supermarket vs. Store Prices`, topicKr: `Supermarket vs. Store Prices`, word: `item`, speakText: `item`, pos: `명사`, meaning: `물품`, accept: [`물품`, `품목`, `물건`, `상품`], hint: `영영 풀이: a thing for sale — 가게나 상점에서 팔기 위해 내놓은 물건.` },
+      { id: 753, day: 105, topic: `Supermarket vs. Store Prices`, topicKr: `Supermarket vs. Store Prices`, word: `local`, speakText: `local`, pos: `형용사`, meaning: `지역의`, accept: [`지역의`, `지방의`, `현지의`, `그지역의`, `가까운`], hint: `영영 풀이: being nearby — 먼 곳이 아니라 자기 동네나 근처 지역에 있는 상태.` },
+      { id: 754, day: 105, topic: `Supermarket vs. Store Prices`, topicKr: `Supermarket vs. Store Prices`, word: `cheap`, speakText: `cheap`, pos: `형용사`, meaning: `(값이) 싼`, accept: [`싼`, `값이싼`, `가격이싼`, `저렴한`, `싸구려의`], hint: `영영 풀이: not costing much money — 돈이 많이 들지 않아 가격이 저렴하고 싼 상태.` },
+      { id: 755, day: 105, topic: `Supermarket vs. Store Prices`, topicKr: `Supermarket vs. Store Prices`, word: `factory`, speakText: `factory`, pos: `명사`, meaning: `공장, 제조소`, accept: [`공장`, `제조소`, `제작소`, `팩토리`], hint: `영영 풀이: a place where things are made — 기계를 이용해 물건을 대량으로 만들어 내는 곳.` },
+      { id: 756, day: 105, topic: `Supermarket vs. Store Prices`, topicKr: `Supermarket vs. Store Prices`, word: `sell`, speakText: `sell`, pos: `동사`, meaning: `판매하다`, accept: [`판매하다`, `팔다`, `매매하다`], hint: `영영 풀이: to make something available for sale — 돈을 받고 다른 사람에게 물건을 파는 것.` },
+      { id: 757, day: 105, topic: `Supermarket vs. Store Prices`, topicKr: `Supermarket vs. Store Prices`, word: `wholesaler`, speakText: `wholesaler`, pos: `명사`, meaning: `도매업자`, accept: [`도매업자`, `도매상`, `도매업체`], hint: `영영 풀이: a company that sells things only to businesses — 일반 소비자가 아니라 상점 등 사업체에만 물건을 넘기는 도매 회사.` },
+      { id: 758, day: 105, topic: `Supermarket vs. Store Prices`, topicKr: `Supermarket vs. Store Prices`, word: `step`, speakText: `step`, pos: `명사`, meaning: `단계`, accept: [`단계`, `절차`, `걸음`, `계단`], hint: `영영 풀이: a stage — 어떤 과정이나 순서에서 밟아 나가는 한 단계.` },
+      { id: 759, day: 105, topic: `Supermarket vs. Store Prices`, topicKr: `Supermarket vs. Store Prices`, word: `straight`, speakText: `straight`, pos: `부사`, meaning: `곧바로`, accept: [`곧바로`, `바로`, `직접`, `곧장`, `똑바로`], hint: `영영 풀이: in a direct way — 중간에 돌아가거나 거치지 않고 바로 이어지는 방식.` },
+      { id: 760, day: 105, topic: `Supermarket vs. Store Prices`, topicKr: `Supermarket vs. Store Prices`, word: `mean`, speakText: `mean`, pos: `동사`, meaning: `의미하다`, accept: [`의미하다`, `뜻하다`, `의도하다`], hint: `영영 풀이: to have a meaning — 어떤 말이나 기호가 특정한 뜻을 지니고 있는 것.` },
+      { id: 761, day: 105, topic: `Supermarket vs. Store Prices`, topicKr: `Supermarket vs. Store Prices`, word: `few`, speakText: `few`, pos: `형용사`, meaning: `많지 않은`, accept: [`많지않은`, `적은`, `거의없는`, `소수의`, `몇안되는`], hint: `영영 풀이: being not many — 수나 개수가 그리 많지 않고 적은 상태.` },
+      { id: 762, day: 105, topic: `Supermarket vs. Store Prices`, topicKr: `Supermarket vs. Store Prices`, word: `travel`, speakText: `travel`, pos: `동사`, meaning: `이동하다`, accept: [`이동하다`, `움직이다`, `다니다`, `여행하다`], hint: `영영 풀이: to move something back and forth or up and down quickly — 한 곳에서 다른 곳으로 움직이거나 이동하는 것.` },
+      { id: 763, day: 105, topic: `Supermarket vs. Store Prices`, topicKr: `Supermarket vs. Store Prices`, word: `far`, speakText: `far`, pos: `부사`, meaning: `멀리`, accept: [`멀리`, `멀리서`, `먼`, `떨어져`], hint: `영영 풀이: at a distant place — 거리상으로 멀리 떨어져 있는 곳에.` },
+      { id: 764, day: 105, topic: `Supermarket vs. Store Prices`, topicKr: `Supermarket vs. Store Prices`, word: `bundle`, speakText: `bundle`, pos: `동사`, meaning: `묶다`, accept: [`묶다`, `한데묶다`, `꾸러미로만들다`, `다발`], hint: `영영 풀이: to tie a group of things together — 여러 개의 물건을 한꺼번에 끈 등으로 묶는 것.` },
+      { id: 765, day: 105, topic: `Supermarket vs. Store Prices`, topicKr: `Supermarket vs. Store Prices`, word: `place`, speakText: `place`, pos: `명사`, meaning: `장소, 곳`, accept: [`장소`, `곳`, `위치`, `자리`], hint: `영영 풀이: a specific area — 어떤 일이 일어나거나 물건이 놓여 있는 특정한 구역이나 장소.` }
     ];
 
     const DAY_INFO = {
@@ -2750,7 +2767,8 @@
       101: { en: `Color Me Healthy`, kr: `Color Me Healthy`, group: `lesson`, label: `Lesson 1` },
       102: { en: `How to Make Fruit Sweeter`, kr: `How to Make Fruit Sweeter`, group: `lesson`, label: `Lesson 2` },
       103: { en: `Cézanne's Apples`, kr: `Cézanne's Apples`, group: `lesson`, label: `Lesson 3` },
-      104: { en: `A Strawberry and a Spy`, kr: `A Strawberry and a Spy`, group: `lesson`, label: `Lesson 4` }
+      104: { en: `A Strawberry and a Spy`, kr: `A Strawberry and a Spy`, group: `lesson`, label: `Lesson 4` },
+      105: { en: `Supermarket vs. Store Prices`, kr: `Supermarket vs. Store Prices`, group: `lesson`, label: `Lesson 5` }
     };
     const ALL_DAYS = Object.keys(DAY_INFO).map(Number);
     const DAY_GROUP_IDS = ALL_DAYS.filter(d => (DAY_INFO[d].group || `day`) === `day`);
