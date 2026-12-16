@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="artifact-type" content="tool">
   <meta name="design-style" content="sticker">
-  <title>영어 단어 듣기 퀴즈 — Day 01~14, 33~40 · Lesson 1~4</title>
+  <title>영어 단어 듣기 퀴즈 — Day 01~15, 33~40 · Lesson 1~4</title>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
   <style>
@@ -1535,10 +1535,10 @@
             <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
             <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
           </svg>
-          <span>Previous Check (Day 01–14, 33–40) · Lesson 1–4</span>
+          <span>Previous Check (Day 01–15, 33–40) · Lesson 1–4</span>
         </div>
         <h1 class="display">영단어 <em>듣기</em> 퀴즈</h1>
-        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day(01~14, 33~40 · 660단어)와 Lesson(Lesson 1~4 · 60단어) 총 720개 단어를 따로 또는 함께 선택해 테스트할 수 있습니다. Lesson은 발음·뜻 랜덤 출제와 스펠링 테스트를 지원합니다.</p>
+        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day(01~15, 33~40 · 690단어)와 Lesson(Lesson 1~4 · 60단어) 총 750개 단어를 따로 또는 함께 선택해 테스트할 수 있습니다. Lesson은 발음·뜻 랜덤 출제와 스펠링 테스트를 지원합니다.</p>
       </div>
 
       <nav class="segmented" aria-label="화면 전환">
@@ -1601,13 +1601,13 @@
         <div class="control-group">
           <span class="field-label">
             <span>출제 범위 (Day / Lesson 선택)</span>
-            <span id="pool-size-label">720단어 선택됨</span>
+            <span id="pool-size-label">750단어 선택됨</span>
           </span>
           <div class="chip-row" id="day-filter-chips">
             <button type="button" class="chip selected" data-day="all" onclick="toggleDayFilter('all')">전체 (Day + Lesson)</button>
             <button type="button" class="chip" data-day="group-day" onclick="toggleDayFilter('group-day')">Day 전체</button>
             <button type="button" class="chip" data-day="group-lesson" onclick="toggleDayFilter('group-lesson')">Lesson 전체</button>
-            <div class="chip-group-heading"><span>Day</span><span>660단어</span></div>
+            <div class="chip-group-heading"><span>Day</span><span>690단어</span></div>
             <button type="button" class="chip selected" data-day="1" onclick="toggleDayFilter(1)">Day 01 성격</button>
             <button type="button" class="chip selected" data-day="2" onclick="toggleDayFilter(2)">Day 02 사람 묘사</button>
             <button type="button" class="chip selected" data-day="3" onclick="toggleDayFilter(3)">Day 03 감정</button>
@@ -1622,6 +1622,7 @@
             <button type="button" class="chip selected" data-day="12" onclick="toggleDayFilter(12)">Day 12 집안일·도구</button>
             <button type="button" class="chip selected" data-day="13" onclick="toggleDayFilter(13)">Day 13 슈퍼마켓</button>
             <button type="button" class="chip selected" data-day="14" onclick="toggleDayFilter(14)">Day 14 사물 묘사</button>
+            <button type="button" class="chip selected" data-day="15" onclick="toggleDayFilter(15)">Day 15 감각</button>
             <button type="button" class="chip selected" data-day="33" onclick="toggleDayFilter(33)">Day 33 우주</button>
             <button type="button" class="chip selected" data-day="34" onclick="toggleDayFilter(34)">Day 34 에너지</button>
             <button type="button" class="chip selected" data-day="35" onclick="toggleDayFilter(35)">Day 35 교육</button>
@@ -1862,8 +1863,8 @@
         <div class="control-group" style="margin-bottom: 0;">
           <span class="field-label">단어장 필터</span>
           <div class="chip-row" id="wb-filter-chips">
-            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (720)</button>
-            <button type="button" class="chip" data-wb="group-day" onclick="setWordbookFilter('group-day')">Day 전체 (660)</button>
+            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (750)</button>
+            <button type="button" class="chip" data-wb="group-day" onclick="setWordbookFilter('group-day')">Day 전체 (690)</button>
             <button type="button" class="chip" data-wb="group-lesson" onclick="setWordbookFilter('group-lesson')">Lesson 전체 (60)</button>
             <button type="button" class="chip" data-wb="1" onclick="setWordbookFilter(1)">Day 01 성격</button>
             <button type="button" class="chip" data-wb="2" onclick="setWordbookFilter(2)">Day 02 사람 묘사</button>
@@ -1879,6 +1880,7 @@
             <button type="button" class="chip" data-wb="12" onclick="setWordbookFilter(12)">Day 12 집안일·도구</button>
             <button type="button" class="chip" data-wb="13" onclick="setWordbookFilter(13)">Day 13 슈퍼마켓</button>
             <button type="button" class="chip" data-wb="14" onclick="setWordbookFilter(14)">Day 14 사물 묘사</button>
+            <button type="button" class="chip" data-wb="15" onclick="setWordbookFilter(15)">Day 15 감각</button>
             <button type="button" class="chip" data-wb="33" onclick="setWordbookFilter(33)">Day 33 우주</button>
             <button type="button" class="chip" data-wb="34" onclick="setWordbookFilter(34)">Day 34 에너지</button>
             <button type="button" class="chip" data-wb="35" onclick="setWordbookFilter(35)">Day 35 교육</button>
@@ -1911,12 +1913,12 @@
       <div id="wb-grid" class="card-grid"></div>
       <div id="wb-empty-state" class="empty-state hidden">
         <p style="font-weight: 700; margin: 0;" id="wb-empty-msg">표시할 단어가 없습니다.</p>
-        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 720단어 보기</button>
+        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 750단어 보기</button>
       </div>
     </section>
 
     <footer class="source-footer">
-      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 06 Food · Day 07 Cooking · Day 08 House · Day 09 Transportation · Day 10 In the Office · Day 11 On the Road · Day 12 Housework &amp; Tools · Day 13 At the Supermarket · Day 14 Describing Things · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World · 660단어) &amp; Lesson 1 Color Me Healthy · Lesson 2 How to Make Fruit Sweeter · Lesson 3 Cézanne's Apples · Lesson 4 A Strawberry and a Spy (60단어) 총 720개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
+      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 06 Food · Day 07 Cooking · Day 08 House · Day 09 Transportation · Day 10 In the Office · Day 11 On the Road · Day 12 Housework &amp; Tools · Day 13 At the Supermarket · Day 14 Describing Things · Day 15 Senses · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World · 690단어) &amp; Lesson 1 Color Me Healthy · Lesson 2 How to Make Fruit Sweeter · Lesson 3 Cézanne's Apples · Lesson 4 A Strawberry and a Spy (60단어) 총 750개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
     </footer>
   </div>
 
@@ -2688,7 +2690,37 @@
       { id: 717, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `firm`, speakText: `firm`, pos: `형용사`, meaning: `단단한, 확고한`, accept: [`단단한`, `딱딱한`, `견고한`, `확고한`, `굳은`], hint: `눌렀을 때 쉽게 들어가거나 흔들리지 않고 탱탱하고 단단하며 흔들림 없는 상태입니다.` },
       { id: 718, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `wooden`, speakText: `wooden`, pos: `형용사`, meaning: `나무로 된, 목조의`, accept: [`나무로된`, `나무의`, `목조의`, `나무로만든`], hint: `플라스틱이나 쇠가 아니라 나무 재료로 깎아 만든 가구나 물건을 뜻합니다.` },
       { id: 719, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `be covered with`, speakText: `be covered with`, pos: `숙어/표현`, meaning: `~으로 덮여 있다`, accept: [`~으로 덮여 있다`, `~로 덮여 있다`, `으로덮여있다`, `로덮여있다`, `덮여있다`], hint: `산이 눈으로 덮이거나 책상이 먼지로 덮여 있는 것처럼 겉 표면이 무언가로 덮여 있음을 나타냅니다.` },
-      { id: 720, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `prefer A to B`, speakText: `prefer A to B`, pos: `숙어/표현`, meaning: `B보다 A를 더 좋아하다`, accept: [`B보다 A를 더 좋아하다`, `B보다A를더좋아하다`, `A를더좋아하다`, `B보다A를선호하다`, `더좋아하다`, `선호하다`], hint: `두 가지 중에서 비교 대상 B보다 A를 더 마음에 들어 하고 선호할 때 쓰는 중요 표현입니다.` }
+      { id: 720, day: 14, topic: `Describing Things`, topicKr: `사물 묘사`, word: `prefer A to B`, speakText: `prefer A to B`, pos: `숙어/표현`, meaning: `B보다 A를 더 좋아하다`, accept: [`B보다 A를 더 좋아하다`, `B보다A를더좋아하다`, `A를더좋아하다`, `B보다A를선호하다`, `더좋아하다`, `선호하다`], hint: `두 가지 중에서 비교 대상 B보다 A를 더 마음에 들어 하고 선호할 때 쓰는 중요 표현입니다.` },
+      { id: 721, day: 15, topic: `Senses`, topicKr: `감각`, word: `watch`, speakText: `watch`, pos: `동사/명사`, meaning: `지켜보다, 보다, 손목시계`, accept: [`지켜보다`, `보다`, `구경하다`, `손목시계`, `시계`], hint: `움직이는 TV 화면이나 경기 등을 주의를 기울여 계속 지켜보거나, 손목에 차는 시계입니다.` },
+      { id: 722, day: 15, topic: `Senses`, topicKr: `감각`, word: `look`, speakText: `look`, pos: `동사/명사`, meaning: `보다, ~처럼 보이다`, accept: [`보다`, `바라보다`, `처다보다`, `~처럼 보이다`, `처럼보이다`, `보이다`, `모습`], hint: `어떤 대상에 시선을 돌려 바라보거나, 겉으로 ~처럼 보인다고 표현할 때 씁니다.` },
+      { id: 723, day: 15, topic: `Senses`, topicKr: `감각`, word: `listen`, speakText: `listen`, pos: `동사`, meaning: `귀 기울여 듣다, 경청하다`, accept: [`귀기울여듣다`, `듣다`, `경청하다`, `들어주다`], hint: `소리를 무심코 듣는 것이 아니라 집중해서 귀를 기울여 듣는 동작입니다.` },
+      { id: 724, day: 15, topic: `Senses`, topicKr: `감각`, word: `smell`, speakText: `smell`, pos: `동사/명사`, meaning: `냄새를 맡다, 냄새가 나다, 냄새`, accept: [`냄새를맡다`, `냄새가나다`, `냄새맡다`, `냄새`, `향기`], hint: `코로 꽃향기나 음식 냄새를 맡거나, 어떤 냄새가 풍겨 나온다는 뜻입니다.` },
+      { id: 725, day: 15, topic: `Senses`, topicKr: `감각`, word: `loud`, speakText: `loud`, pos: `형용사/부사`, meaning: `시끄러운, 소리가 큰`, accept: [`시끄러운`, `소리가큰`, `큰소리의`, `큰소리로`, `요란한`], hint: `귀에 아주 크게 울릴 만큼 목소리나 음악, 주변 소리가 크고 시끄러운 상태입니다.` },
+      { id: 726, day: 15, topic: `Senses`, topicKr: `감각`, word: `bad`, speakText: `bad`, pos: `형용사`, meaning: `나쁜, 상한, 심한`, accept: [`나쁜`, `좋지않은`, `상한`, `썩은`, `심한`, `서투른`], hint: `성질·기분이 좋지 않거나 음식 냄새·맛이 변해 상한 상태를 가리킵니다.` },
+      { id: 727, day: 15, topic: `Senses`, topicKr: `감각`, word: `feel`, speakText: `feel`, pos: `동사/명사`, meaning: `느끼다, 만져 보다, 기분`, accept: [`느끼다`, `만져보다`, `느낌이들다`, `기분`, `느낌`, `촉감`], hint: `손으로 만져 촉감을 느끼거나 마음속으로 어떤 감정·기분을 느끼는 동사입니다.` },
+      { id: 728, day: 15, topic: `Senses`, topicKr: `감각`, word: `hard`, speakText: `hard`, pos: `형용사/부사`, meaning: `단단한, 어려운, 열심히`, accept: [`단단한`, `딱딱한`, `어려운`, `힘든`, `열심히`, `세게`], hint: `만졌을 때 푹 들어가지 않고 딱딱하거나, 문제가 어렵고 일을 열심히 하는 뜻입니다.` },
+      { id: 729, day: 15, topic: `Senses`, topicKr: `감각`, word: `scream`, speakText: `scream`, pos: `동사/명사`, meaning: `비명을 지르다, 소리치다, 비명`, accept: [`비명을지르다`, `소리치다`, `외치다`, `비명`, `날카로운소리`], hint: `놀라거나 무섭거나 아파서 목청껏 날카롭게 소리를 지르는 동작이나 그 소리입니다.` },
+      { id: 730, day: 15, topic: `Senses`, topicKr: `감각`, word: `noise`, speakText: `noise`, pos: `명사`, meaning: `소음, 시끄러운 소리`, accept: [`소음`, `시끄러운소리`, `소리`, `잡음`], hint: `공사장이나 차 소리처럼 듣기 싫고 귀를 거슬리게 하는 시끄러운 소리입니다.` },
+      { id: 731, day: 15, topic: `Senses`, topicKr: `감각`, word: `bitter`, speakText: `bitter`, pos: `형용사`, meaning: `쓴, 씁쓸한, 매서운`, accept: [`쓴`, `쓰디쓴`, `씁쓸한`, `매서운`, `쓰라린`], hint: `단맛과 반대로 한약이나 다크초콜릿, 자몽 껍질처럼 혀끝이 아리게 쓴맛입니다.` },
+      { id: 732, day: 15, topic: `Senses`, topicKr: `감각`, word: `sweet`, speakText: `sweet`, pos: `형용사/명사`, meaning: `달콤한, 단맛이 나는`, accept: [`달콤한`, `단`, `단맛이나는`, `다정한`, `향기로운`, `사탕`], hint: `설탕이나 꿀, 잘 익은 과일처럼 입에 넣었을 때 기분 좋게 단맛이 도는 상태입니다.` },
+      { id: 733, day: 15, topic: `Senses`, topicKr: `감각`, word: `sour`, speakText: `sour`, pos: `형용사`, meaning: `신, 시큼한, 상한`, accept: [`신`, `시큼한`, `새콤한`, `상한`, `쉬어버린`], hint: `레몬이나 식초처럼 침이 고일 만큼 톡 쏘고 시큼한 맛이 나는 상태입니다.` },
+      { id: 734, day: 15, topic: `Senses`, topicKr: `감각`, word: `juicy`, speakText: `juicy`, pos: `형용사`, meaning: `즙이 많은, 과즙이 풍부한`, accept: [`즙이많은`, `과즙이풍부한`, `육즙이많은`, `물기가많은`], hint: `오렌지나 복숭아, 잘 구운 고기처럼 베어 물면 즙이 촉촉하게 배어 나오는 상태입니다.` },
+      { id: 735, day: 15, topic: `Senses`, topicKr: `감각`, word: `touch`, speakText: `touch`, pos: `동사/명사`, meaning: `만지다, 건드리다, 촉감`, accept: [`만지다`, `건드리다`, `닿다`, `촉감`, `감촉`, `접촉`], hint: `손가락이나 손바닥으로 물건의 표면을 직접 대어 만져 보는 동작이나 촉각입니다.` },
+      { id: 736, day: 15, topic: `Senses`, topicKr: `감각`, word: `rough`, speakText: `rough`, pos: `형용사`, meaning: `거친, 울퉁불퉁한, 대략의`, accept: [`거친`, `까칠까칠한`, `울퉁불퉁한`, `거칠고험한`, `대략의`], hint: `만졌을 때 사포나 나무껍질처럼 고르지 않고 까끌까끌하게 거친 느낌입니다.` },
+      { id: 737, day: 15, topic: `Senses`, topicKr: `감각`, word: `soft`, speakText: `soft`, pos: `형용사`, meaning: `부드러운, 푹신한, 조용한`, accept: [`부드러운`, `푹신한`, `말랑말랑한`, `연한`, `조용한`, `온화한`], hint: `솜이나 베개처럼 누르면 폭신하게 들어가고 감촉이 보드랍거나 소리가 잔잔한 상태입니다.` },
+      { id: 738, day: 15, topic: `Senses`, topicKr: `감각`, word: `sense`, speakText: `sense`, pos: `명사/동사`, meaning: `감각, 느낌, 감지하다`, accept: [`감각`, `오감`, `느낌`, `분별력`, `의미`, `감지하다`, `느끼다`], hint: `보고 듣고 냄새 맡고 맛보고 만지는 다섯 가지 감각이나 직감적으로 알아채는 느낌입니다.` },
+      { id: 739, day: 15, topic: `Senses`, topicKr: `감각`, word: `objective`, speakText: `objective`, pos: `형용사/명사`, meaning: `객관적인, 목표`, accept: [`객관적인`, `공정한`, `목표`, `목적`], hint: `개인적인 감정이나 편견에 치우치지 않고 사실 그대로 공정하게 바라보는 태도입니다.` },
+      { id: 740, day: 15, topic: `Senses`, topicKr: `감각`, word: `sight`, speakText: `sight`, pos: `명사`, meaning: `시력, 시야, 광경`, accept: [`시력`, `시각`, `시야`, `광경`, `풍경`, `보기`], hint: `눈으로 사물을 볼 수 있는 시력이나 눈앞에 펼쳐진 인상적인 풍경·광경입니다.` },
+      { id: 741, day: 15, topic: `Senses`, topicKr: `감각`, word: `stare`, speakText: `stare`, pos: `동사/명사`, meaning: `응시하다, 빤히 쳐다보다`, accept: [`응시하다`, `빤히쳐다보다`, `노려보다`, `지긋이바라보다`, `응시`], hint: `놀라거나 호기심이 생겨 눈을 떼지 않고 한곳을 오랫동안 뚫어져라 쳐다보는 것입니다.` },
+      { id: 742, day: 15, topic: `Senses`, topicKr: `감각`, word: `whisper`, speakText: `whisper`, pos: `동사/명사`, meaning: `속삭이다, 속삭임`, accept: [`속삭이다`, `귓속말하다`, `소근거리다`, `속삭임`, `귓속말`], hint: `다른 사람에게 들리지 않도록 입을 가까이 대고 아주 작은 목소리로 소곤거리는 말입니다.` },
+      { id: 743, day: 15, topic: `Senses`, topicKr: `감각`, word: `audio`, speakText: `audio`, pos: `형용사/명사`, meaning: `음향의, 오디오, 녹음`, accept: [`음향의`, `소리의`, `청각의`, `오디오`, `음향기기`, `녹음`], hint: `글이나 영상과 달리 귀로 듣는 소리·음성·음향과 관련된 신호나 장치입니다.` },
+      { id: 744, day: 15, topic: `Senses`, topicKr: `감각`, word: `flavor`, speakText: `flavor`, pos: `명사/동사`, meaning: `향미, 맛, 풍미를 더하다`, accept: [`향미`, `맛`, `풍미`, `맛과향`, `양념을치다`, `풍미를더하다`], hint: `아이스크림의 딸기 맛이나 요리 특유의 맛과 향기가 어우러진 고유한 풍미입니다.` },
+      { id: 745, day: 15, topic: `Senses`, topicKr: `감각`, word: `smooth`, speakText: `smooth`, pos: `형용사`, meaning: `매끄러운, 부드러운, 순조로운`, accept: [`매끄러운`, `매끈한`, `부드러운`, `고른`, `순조로운`, `잔잔한`], hint: `유리나 비단처럼 거친 부분이나 걸리는 곳 없이 만지면 매끈하고 고른 상태입니다.` },
+      { id: 746, day: 15, topic: `Senses`, topicKr: `감각`, word: `notice`, speakText: `notice`, pos: `동사/명사`, meaning: `알아차리다, 주목하다, 공고`, accept: [`알아차리다`, `알아채다`, `눈치채다`, `주목하다`, `공고`, `게시`, `통지`], hint: `보고 듣거나 느껴서 어떤 변화나 사실의 존재를 비로소 알아채는 것입니다.` },
+      { id: 747, day: 15, topic: `Senses`, topicKr: `감각`, word: `observe`, speakText: `observe`, pos: `동사`, meaning: `관찰하다, 지켜보다, 준수하다`, accept: [`관찰하다`, `지켜보다`, `주목하다`, `준수하다`, `지키다`], hint: `과학 실험을 하듯 변화나 모습을 눈여겨 자세히 살피거나 규칙을 잘 지키는 동작입니다.` },
+      { id: 748, day: 15, topic: `Senses`, topicKr: `감각`, word: `discover`, speakText: `discover`, pos: `동사`, meaning: `발견하다, 알아내다`, accept: [`발견하다`, `알아내다`, `찾아내다`], hint: `숨어 있거나 아무도 몰랐던 새로운 사실·장소·물건을 처음으로 찾아내는 것입니다.` },
+      { id: 749, day: 15, topic: `Senses`, topicKr: `감각`, word: `make sense`, speakText: `make sense`, pos: `숙어/표현`, meaning: `이치에 맞다, 말이 되다`, accept: [`이치에맞다`, `말이되다`, `타당하다`, `이해가되다`, `의미가통하다`], hint: `어떤 말이나 행동이 앞뒤 논리가 맞아 수긍할 수 있고 이해가 될 때 쓰는 표현입니다.` },
+      { id: 750, day: 15, topic: `Senses`, topicKr: `감각`, word: `focus on`, speakText: `focus on`, pos: `숙어/표현`, meaning: `~에 집중하다, 초점을 맞추다`, accept: [`~에 집중하다`, `~에 초점을 맞추다`, `에집중하다`, `집중하다`, `초점을맞추다`, `전념하다`], hint: `다른 것에 한눈팔지 않고 오직 한 가지 대상에 정신과 시선을 모으는 표현입니다.` }
     ];
 
     const DAY_INFO = {
@@ -2706,6 +2738,7 @@
       12: { en: `Housework & Tools`, kr: `집안일과 도구` },
       13: { en: `At the Supermarket`, kr: `슈퍼마켓` },
       14: { en: `Describing Things`, kr: `사물 묘사` },
+      15: { en: `Senses`, kr: `감각` },
       33: { en: `Space`, kr: `우주` },
       34: { en: `Energy`, kr: `에너지` },
       35: { en: `Education`, kr: `교육` },
