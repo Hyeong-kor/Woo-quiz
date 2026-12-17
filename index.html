@@ -3693,10 +3693,7 @@
       appState.answerMode = mode;
       updateSetupUI();
       persistState();
-      // Re-render current question cleanly if quiz is active and not yet answered
-      if (!quizSession.finished && quizSession.questions.length > 0 && !quizSession.answeredCurrent) {
-        renderCurrentQuestion(false);
-      }
+      startNewQuiz();
     }
 
     function setVoiceGender(gender) {
