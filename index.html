@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="artifact-type" content="tool">
   <meta name="design-style" content="sticker">
-  <title>영어 단어 듣기 퀴즈 — Day 01~15, 33~40 · Lesson 1~5</title>
+  <title>영어 단어 듣기 퀴즈 — Day 01~16, 33~40 · Lesson 1~5</title>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
   <style>
@@ -1535,10 +1535,10 @@
             <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
             <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
           </svg>
-          <span>Previous Check (Day 01–15, 33–40) · Lesson 1–5</span>
+          <span>Previous Check (Day 01–16, 33–40) · Lesson 1–5</span>
         </div>
         <h1 class="display">영단어 <em>듣기</em> 퀴즈</h1>
-        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day(01~15, 33~40 · 690단어)와 Lesson(Lesson 1~5 · 75단어) 총 765개 단어를 따로 또는 함께 선택해 테스트할 수 있습니다. Lesson은 발음·뜻 랜덤 출제와 스펠링 테스트를 지원합니다.</p>
+        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day(01~16, 33~40 · 720단어)와 Lesson(Lesson 1~5 · 75단어) 총 795개 단어를 따로 또는 함께 선택해 테스트할 수 있습니다. Lesson은 발음·뜻 랜덤 출제와 스펠링 테스트를 지원합니다.</p>
       </div>
 
       <nav class="segmented" aria-label="화면 전환">
@@ -1601,13 +1601,13 @@
         <div class="control-group">
           <span class="field-label">
             <span>출제 범위 (Day / Lesson 선택)</span>
-            <span id="pool-size-label">765단어 선택됨</span>
+            <span id="pool-size-label">795단어 선택됨</span>
           </span>
           <div class="chip-row" id="day-filter-chips">
             <button type="button" class="chip selected" data-day="all" onclick="toggleDayFilter('all')">전체 (Day + Lesson)</button>
             <button type="button" class="chip" data-day="group-day" onclick="toggleDayFilter('group-day')">Day 전체</button>
             <button type="button" class="chip" data-day="group-lesson" onclick="toggleDayFilter('group-lesson')">Lesson 전체</button>
-            <div class="chip-group-heading"><span>Day</span><span>690단어</span></div>
+            <div class="chip-group-heading"><span>Day</span><span>720단어</span></div>
             <button type="button" class="chip selected" data-day="1" onclick="toggleDayFilter(1)">Day 01 성격</button>
             <button type="button" class="chip selected" data-day="2" onclick="toggleDayFilter(2)">Day 02 사람 묘사</button>
             <button type="button" class="chip selected" data-day="3" onclick="toggleDayFilter(3)">Day 03 감정</button>
@@ -1623,6 +1623,7 @@
             <button type="button" class="chip selected" data-day="13" onclick="toggleDayFilter(13)">Day 13 슈퍼마켓</button>
             <button type="button" class="chip selected" data-day="14" onclick="toggleDayFilter(14)">Day 14 사물 묘사</button>
             <button type="button" class="chip selected" data-day="15" onclick="toggleDayFilter(15)">Day 15 감각</button>
+            <button type="button" class="chip selected" data-day="16" onclick="toggleDayFilter(16)">Day 16 건강·질병</button>
             <button type="button" class="chip selected" data-day="33" onclick="toggleDayFilter(33)">Day 33 우주</button>
             <button type="button" class="chip selected" data-day="34" onclick="toggleDayFilter(34)">Day 34 에너지</button>
             <button type="button" class="chip selected" data-day="35" onclick="toggleDayFilter(35)">Day 35 교육</button>
@@ -1864,8 +1865,8 @@
         <div class="control-group" style="margin-bottom: 0;">
           <span class="field-label">단어장 필터</span>
           <div class="chip-row" id="wb-filter-chips">
-            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (765)</button>
-            <button type="button" class="chip" data-wb="group-day" onclick="setWordbookFilter('group-day')">Day 전체 (690)</button>
+            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (795)</button>
+            <button type="button" class="chip" data-wb="group-day" onclick="setWordbookFilter('group-day')">Day 전체 (720)</button>
             <button type="button" class="chip" data-wb="group-lesson" onclick="setWordbookFilter('group-lesson')">Lesson 전체 (75)</button>
             <button type="button" class="chip" data-wb="1" onclick="setWordbookFilter(1)">Day 01 성격</button>
             <button type="button" class="chip" data-wb="2" onclick="setWordbookFilter(2)">Day 02 사람 묘사</button>
@@ -1882,6 +1883,7 @@
             <button type="button" class="chip" data-wb="13" onclick="setWordbookFilter(13)">Day 13 슈퍼마켓</button>
             <button type="button" class="chip" data-wb="14" onclick="setWordbookFilter(14)">Day 14 사물 묘사</button>
             <button type="button" class="chip" data-wb="15" onclick="setWordbookFilter(15)">Day 15 감각</button>
+            <button type="button" class="chip" data-wb="16" onclick="setWordbookFilter(16)">Day 16 건강·질병</button>
             <button type="button" class="chip" data-wb="33" onclick="setWordbookFilter(33)">Day 33 우주</button>
             <button type="button" class="chip" data-wb="34" onclick="setWordbookFilter(34)">Day 34 에너지</button>
             <button type="button" class="chip" data-wb="35" onclick="setWordbookFilter(35)">Day 35 교육</button>
@@ -1915,12 +1917,12 @@
       <div id="wb-grid" class="card-grid"></div>
       <div id="wb-empty-state" class="empty-state hidden">
         <p style="font-weight: 700; margin: 0;" id="wb-empty-msg">표시할 단어가 없습니다.</p>
-        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 765단어 보기</button>
+        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 795단어 보기</button>
       </div>
     </section>
 
     <footer class="source-footer">
-      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 06 Food · Day 07 Cooking · Day 08 House · Day 09 Transportation · Day 10 In the Office · Day 11 On the Road · Day 12 Housework &amp; Tools · Day 13 At the Supermarket · Day 14 Describing Things · Day 15 Senses · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World · 690단어) &amp; Lesson 1 Color Me Healthy · Lesson 2 How to Make Fruit Sweeter · Lesson 3 Cézanne's Apples · Lesson 4 A Strawberry and a Spy · Lesson 5 Supermarket vs. Store Prices (75단어) 총 765개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
+      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 06 Food · Day 07 Cooking · Day 08 House · Day 09 Transportation · Day 10 In the Office · Day 11 On the Road · Day 12 Housework &amp; Tools · Day 13 At the Supermarket · Day 14 Describing Things · Day 15 Senses · Day 16 Health &amp; Illness · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World · 720단어) &amp; Lesson 1 Color Me Healthy · Lesson 2 How to Make Fruit Sweeter · Lesson 3 Cézanne's Apples · Lesson 4 A Strawberry and a Spy · Lesson 5 Supermarket vs. Store Prices (75단어) 총 795개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
     </footer>
   </div>
 
@@ -2737,7 +2739,38 @@
       { id: 762, day: 105, topic: `Supermarket vs. Store Prices`, topicKr: `Supermarket vs. Store Prices`, word: `travel`, speakText: `travel`, pos: `동사`, meaning: `이동하다`, accept: [`이동하다`, `움직이다`, `다니다`, `여행하다`], hint: `영영 풀이: to move something back and forth or up and down quickly — 한 곳에서 다른 곳으로 움직이거나 이동하는 것.` },
       { id: 763, day: 105, topic: `Supermarket vs. Store Prices`, topicKr: `Supermarket vs. Store Prices`, word: `far`, speakText: `far`, pos: `부사`, meaning: `멀리`, accept: [`멀리`, `멀리서`, `먼`, `떨어져`], hint: `영영 풀이: at a distant place — 거리상으로 멀리 떨어져 있는 곳에.` },
       { id: 764, day: 105, topic: `Supermarket vs. Store Prices`, topicKr: `Supermarket vs. Store Prices`, word: `bundle`, speakText: `bundle`, pos: `동사`, meaning: `묶다`, accept: [`묶다`, `한데묶다`, `꾸러미로만들다`, `다발`], hint: `영영 풀이: to tie a group of things together — 여러 개의 물건을 한꺼번에 끈 등으로 묶는 것.` },
-      { id: 765, day: 105, topic: `Supermarket vs. Store Prices`, topicKr: `Supermarket vs. Store Prices`, word: `place`, speakText: `place`, pos: `명사`, meaning: `장소, 곳`, accept: [`장소`, `곳`, `위치`, `자리`], hint: `영영 풀이: a specific area — 어떤 일이 일어나거나 물건이 놓여 있는 특정한 구역이나 장소.` }
+      { id: 765, day: 105, topic: `Supermarket vs. Store Prices`, topicKr: `Supermarket vs. Store Prices`, word: `place`, speakText: `place`, pos: `명사`, meaning: `장소, 곳`, accept: [`장소`, `곳`, `위치`, `자리`], hint: `영영 풀이: a specific area — 어떤 일이 일어나거나 물건이 놓여 있는 특정한 구역이나 장소.` },
+      // ================= Day 16: Health & Illness (30 words) =================
+      { id: 766, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `cough`, speakText: `cough`, pos: `동사/명사`, meaning: `기침하다, 기침`, accept: [`기침하다`, `기침을하다`, `기침`, `콜록거리다`], hint: `감기에 걸리거나 목이 간지러울 때 입으로 공기를 세게 내뱉으며 콜록거리는 동작이나 소리입니다.` },
+      { id: 767, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `fever`, speakText: `fever`, pos: `명사`, meaning: `열, 고열`, accept: [`열`, `고열`, `발열`, `열병`], hint: `몸이 아플 때 체온이 평소보다 높게 올라 이마가 뜨거워지는 증상입니다.` },
+      { id: 768, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `sore`, speakText: `sore`, pos: `형용사`, meaning: `아픈, 쑤시는, 쓰린`, accept: [`아픈`, `쑤시는`, `쓰린`, `따가운`, `염증이생긴`], hint: `sore throat(목이 아픔)처럼 몸의 한 부분이 염증이나 피로로 욱신거리고 쓰린 상태입니다.` },
+      { id: 769, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `cut`, speakText: `cut`, pos: `명사/동사`, meaning: `베인 상처, 베다, 자르다`, accept: [`베인상처`, `상처`, `베다`, `자르다`, `깎다`], hint: `칼이나 종이 같은 날카로운 것에 피부가 베이거나, 물건을 잘라내는 동작입니다.` },
+      { id: 770, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `pain`, speakText: `pain`, pos: `명사`, meaning: `고통, 통증, 아픔`, accept: [`고통`, `통증`, `아픔`, `괴로움`], hint: `다치거나 병에 걸렸을 때 몸이나 마음에 느껴지는 괴로운 아픔입니다.` },
+      { id: 771, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `medicine`, speakText: `medicine`, pos: `명사`, meaning: `약, 의학`, accept: [`약`, `의약품`, `약물`, `의학`, `내과`], hint: `병을 고치거나 증상을 줄이기 위해 먹는 약(take medicine)이나 의학 분야를 뜻합니다.` },
+      { id: 772, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `virus`, speakText: `virus`, pos: `명사`, meaning: `바이러스, 병원체`, accept: [`바이러스`, `병원체`, `감염원`], hint: `감기나 독감 같은 전염병을 일으키는 눈에 보이지 않는 아주 작은 병원체입니다.` },
+      { id: 773, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `ache`, speakText: `ache`, pos: `명사/동사`, meaning: `통증, 쑤심, 아프다`, accept: [`통증`, `아픔`, `쑤심`, `아프다`, `쑤시다`], hint: `headache(두통), toothache(치통)처럼 몸의 특정 부위가 계속 욱신거리며 아픈 느낌입니다.` },
+      { id: 774, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `dizzy`, speakText: `dizzy`, pos: `형용사`, meaning: `어지러운, 현기증이 나는`, accept: [`어지러운`, `현기증이나는`, `아찔한`, `어질어질한`], hint: `갑자기 일어서거나 빙글빙글 돌았을 때 주변이 핑 돌고 균형을 잡기 힘든 상태입니다.` },
+      { id: 775, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `disease`, speakText: `disease`, pos: `명사`, meaning: `질병, 병`, accept: [`질병`, `병`, `질환`], hint: `사람·동물·식물의 몸이 정상적으로 기능하지 못하게 만드는 각종 병과 질환입니다.` },
+      { id: 776, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `cancer`, speakText: `cancer`, pos: `명사`, meaning: `암, 악성 종양`, accept: [`암`, `악성종양`, `암세포`], hint: `몸속 세포가 비정상적으로 계속 자라나 건강을 심각하게 위협하는 질병입니다.` },
+      { id: 777, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `blind`, speakText: `blind`, pos: `형용사`, meaning: `눈이 먼, 시각 장애가 있는`, accept: [`눈이먼`, `눈먼`, `앞을못보는`, `시각장애가있는`, `시각장애인의`, `맹인의`], hint: `시력을 잃어 앞을 볼 수 없거나 시각 장애를 지닌 상태를 뜻합니다.` },
+      { id: 778, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `deaf`, speakText: `deaf`, pos: `형용사`, meaning: `귀가 먼, 청각 장애가 있는`, accept: [`귀가먼`, `귀먼`, `듣지못하는`, `청각장애가있는`, `청각장애인의`], hint: `청력을 잃어 소리를 잘 듣지 못하거나 청각 장애를 지닌 상태를 뜻합니다.` },
+      { id: 779, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `patient`, speakText: `patient`, pos: `명사/형용사`, meaning: `환자, 참을성 있는`, accept: [`환자`, `병자`, `참을성있는`, `인내심있는`], hint: `병원에서 의사나 간호사에게 치료를 받는 사람(환자), 또는 화내지 않고 잘 기다리는 태도입니다.` },
+      { id: 780, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `cure`, speakText: `cure`, pos: `동사/명사`, meaning: `치료하다, 고치다, 치료법`, accept: [`치료하다`, `고치다`, `낫게하다`, `치료법`, `치료약`, `치유`], hint: `아픈 사람이나 질병을 완전히 낫게 고쳐 주거나 그 병을 고치는 치료법·약입니다.` },
+      { id: 781, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `relax`, speakText: `relax`, pos: `동사`, meaning: `긴장을 풀다, 휴식을 취하다`, accept: [`긴장을풀다`, `휴식을취하다`, `쉬다`, `편안히쉬다`, `안심하다`, `느긋해지다`], hint: `피곤하거나 긴장된 몸과 마음의 힘을 빼고 편안하게 쉬는 것입니다.` },
+      { id: 782, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `burn`, speakText: `burn`, pos: `명사/동사`, meaning: `화상, 데다, 태우다`, accept: [`화상`, `화상을입다`, `데다`, `타다`, `태우다`], hint: `뜨거운 불이나 물에 닿아 피부에 입은 화상이나 불에 데고 태우는 동작입니다.` },
+      { id: 783, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `symptom`, speakText: `symptom`, pos: `명사`, meaning: `증상, 징후`, accept: [`증상`, `징후`, `조짐`, `증세`], hint: `기침, 열, 콧물처럼 어떤 병에 걸렸을 때 몸에 겉으로 나타나는 변화와 신호입니다.` },
+      { id: 784, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `wound`, speakText: `wound`, pos: `명사/동사`, meaning: `상처, 부상, 다치게 하다`, accept: [`상처`, `부상`, `외상`, `다치게하다`, `상처를입히다`], hint: `날카로운 물건이나 사고 등으로 살갗이 찢어지거나 깊게 다친 부상입니다.` },
+      { id: 785, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `vomit`, speakText: `vomit`, pos: `동사/명사`, meaning: `토하다, 구토하다, 구토`, accept: [`토하다`, `구토하다`, `게워내다`, `구토`, `토사물`], hint: `속이 메스껍거나 탈이 나서 위 속에 있던 음식을 입 밖으로 게워 내는 것입니다.` },
+      { id: 786, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `sneeze`, speakText: `sneeze`, pos: `동사/명사`, meaning: `재채기하다, 재채기`, accept: [`재채기하다`, `재채기를하다`, `재채기`], hint: `코안이 간질간질할 때 갑자기 '에취!' 하고 숨을 세게 내뿜는 현상입니다.` },
+      { id: 787, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `bruise`, speakText: `bruise`, pos: `명사/동사`, meaning: `멍, 타박상, 멍이 들다`, accept: [`멍`, `타박상`, `멍이들다`, `멍들다`, `멍들게하다`], hint: `어디에 세게 부딪히거나 넘어져 피부 아래가 시퍼렇거나 보랏빛으로 변한 자국입니다.` },
+      { id: 788, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `examine`, speakText: `examine`, pos: `동사`, meaning: `진찰하다, 검사하다, 조사하다`, accept: [`진찰하다`, `검사하다`, `조사하다`, `살펴보다`, `검토하다`], hint: `의사가 환자의 어디가 아픈지 꼼꼼히 살펴보며 진찰하거나 자세히 조사하는 동작입니다.` },
+      { id: 789, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `recover`, speakText: `recover`, pos: `동사`, meaning: `회복하다, 되찾다`, accept: [`회복하다`, `회복되다`, `낫다`, `건강을되찾다`, `되찾다`], hint: `병이나 부상, 피로에서 벗어나 다시 원래의 건강한 상태로 돌아오는 것입니다.` },
+      { id: 790, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `prevent`, speakText: `prevent`, pos: `동사`, meaning: `예방하다, 막다, 방지하다`, accept: [`예방하다`, `막다`, `방지하다`, `못하게하다`], hint: `손을 자주 씻어 감기를 막듯, 병이나 나쁜 일이 아예 일어나지 않도록 미리 막는 것입니다.` },
+      { id: 791, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `medical`, speakText: `medical`, pos: `형용사`, meaning: `의학의, 의료의`, accept: [`의학의`, `의료의`, `의학적인`, `진료의`, `치료의`], hint: `medical center(의료 센터), medical care(의료 서비스)처럼 의학과 치료에 관련된 형용사입니다.` },
+      { id: 792, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `operate`, speakText: `operate`, pos: `동사`, meaning: `수술하다, 작동하다, 운영하다`, accept: [`수술하다`, `작동하다`, `작동시키다`, `조작하다`, `운영하다`], hint: `병원에서 의사가 환자의 아픈 부위를 수술하거나, 기계·회사를 작동하고 운영하는 뜻입니다.` },
+      { id: 793, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `emergency`, speakText: `emergency`, pos: `명사`, meaning: `비상사태, 응급 상황`, accept: [`비상사태`, `응급상황`, `위급상황`, `비상`, `응급`, `긴급사태`], hint: `emergency room(응급실)처럼 즉시 대처해야 하는 아주 위급하고 갑작스러운 상황입니다.` },
+      { id: 794, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `catch a cold`, speakText: `catch a cold`, pos: `숙어/표현`, meaning: `감기에 걸리다`, accept: [`감기에 걸리다`, `감기에걸리다`, `감기걸리다`], hint: `날씨가 추울 때 옷을 얇게 입거나 바이러스에 감염되어 감기에 걸린다는 자주 쓰이는 표현입니다.` },
+      { id: 795, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `see a doctor`, speakText: `see a doctor`, pos: `숙어/표현`, meaning: `의사의 진찰을 받다, 병원에 가다`, accept: [`의사의 진찰을 받다`, `의사의진찰을받다`, `진찰을받다`, `진찰받다`, `병원에가다`, `의사를만나다`], hint: `몸이 아플 때 병원에 가서 의사 선생님께 진찰을 받는다는 뜻의 필수 표현입니다.` }
     ];
 
     const DAY_INFO = {
@@ -2756,6 +2789,7 @@
       13: { en: `At the Supermarket`, kr: `슈퍼마켓` },
       14: { en: `Describing Things`, kr: `사물 묘사` },
       15: { en: `Senses`, kr: `감각` },
+      16: { en: `Health & Illness`, kr: `건강과 질병` },
       33: { en: `Space`, kr: `우주` },
       34: { en: `Energy`, kr: `에너지` },
       35: { en: `Education`, kr: `교육` },
