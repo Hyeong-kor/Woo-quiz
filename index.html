@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="artifact-type" content="tool">
   <meta name="design-style" content="sticker">
-  <title>영어 단어 듣기 퀴즈 — Day 01~16, 33~40 · Lesson 1~5</title>
+  <title>영어 단어 듣기 퀴즈 — Day 01~17, 33~40 · Lesson 1~6</title>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
   <style>
@@ -1535,10 +1535,10 @@
             <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
             <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
           </svg>
-          <span>Previous Check (Day 01–16, 33–40) · Lesson 1–5</span>
+          <span>Previous Check (Day 01–17, 33–40) · Lesson 1–6</span>
         </div>
         <h1 class="display">영단어 <em>듣기</em> 퀴즈</h1>
-        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day(01~16, 33~40 · 720단어)와 Lesson(Lesson 1~5 · 75단어) 총 795개 단어를 따로 또는 함께 선택해 테스트할 수 있습니다. Lesson은 발음·뜻 랜덤 출제와 스펠링 테스트를 지원합니다.</p>
+        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day(01~17, 33~40 · 750단어)와 Lesson(Lesson 1~6 · 90단어) 총 840개 단어를 따로 또는 함께 선택해 테스트할 수 있습니다. Lesson은 발음·뜻 랜덤 출제와 스펠링 테스트를 지원합니다.</p>
       </div>
 
       <nav class="segmented" aria-label="화면 전환">
@@ -1601,13 +1601,13 @@
         <div class="control-group">
           <span class="field-label">
             <span>출제 범위 (Day / Lesson 선택)</span>
-            <span id="pool-size-label">795단어 선택됨</span>
+            <span id="pool-size-label">840단어 선택됨</span>
           </span>
           <div class="chip-row" id="day-filter-chips">
             <button type="button" class="chip selected" data-day="all" onclick="toggleDayFilter('all')">전체 (Day + Lesson)</button>
             <button type="button" class="chip" data-day="group-day" onclick="toggleDayFilter('group-day')">Day 전체</button>
             <button type="button" class="chip" data-day="group-lesson" onclick="toggleDayFilter('group-lesson')">Lesson 전체</button>
-            <div class="chip-group-heading"><span>Day</span><span>720단어</span></div>
+            <div class="chip-group-heading"><span>Day</span><span>750단어</span></div>
             <button type="button" class="chip selected" data-day="1" onclick="toggleDayFilter(1)">Day 01 성격</button>
             <button type="button" class="chip selected" data-day="2" onclick="toggleDayFilter(2)">Day 02 사람 묘사</button>
             <button type="button" class="chip selected" data-day="3" onclick="toggleDayFilter(3)">Day 03 감정</button>
@@ -1624,6 +1624,7 @@
             <button type="button" class="chip selected" data-day="14" onclick="toggleDayFilter(14)">Day 14 사물 묘사</button>
             <button type="button" class="chip selected" data-day="15" onclick="toggleDayFilter(15)">Day 15 감각</button>
             <button type="button" class="chip selected" data-day="16" onclick="toggleDayFilter(16)">Day 16 건강·질병</button>
+            <button type="button" class="chip selected" data-day="17" onclick="toggleDayFilter(17)">Day 17 여행</button>
             <button type="button" class="chip selected" data-day="33" onclick="toggleDayFilter(33)">Day 33 우주</button>
             <button type="button" class="chip selected" data-day="34" onclick="toggleDayFilter(34)">Day 34 에너지</button>
             <button type="button" class="chip selected" data-day="35" onclick="toggleDayFilter(35)">Day 35 교육</button>
@@ -1632,12 +1633,13 @@
             <button type="button" class="chip selected" data-day="38" onclick="toggleDayFilter(38)">Day 38 정치·법률</button>
             <button type="button" class="chip selected" data-day="39" onclick="toggleDayFilter(39)">Day 39 역사·종교</button>
             <button type="button" class="chip selected" data-day="40" onclick="toggleDayFilter(40)">Day 40 세계</button>
-            <div class="chip-group-heading"><span>Lesson</span><span>75단어</span></div>
+            <div class="chip-group-heading"><span>Lesson</span><span>90단어</span></div>
             <button type="button" class="chip selected chip-lesson-wide" data-day="101" onclick="toggleDayFilter(101)">Lesson 1 · Color Me Healthy (15)</button>
             <button type="button" class="chip selected chip-lesson-wide" data-day="102" onclick="toggleDayFilter(102)">Lesson 2 · How to Make Fruit Sweeter (15)</button>
             <button type="button" class="chip selected chip-lesson-wide" data-day="103" onclick="toggleDayFilter(103)">Lesson 3 · Cézanne's Apples (15)</button>
             <button type="button" class="chip selected chip-lesson-wide" data-day="104" onclick="toggleDayFilter(104)">Lesson 4 · A Strawberry and a Spy (15)</button>
             <button type="button" class="chip selected chip-lesson-wide" data-day="105" onclick="toggleDayFilter(105)">Lesson 5 · Supermarket vs. Store Prices (15)</button>
+            <button type="button" class="chip selected chip-lesson-wide" data-day="106" onclick="toggleDayFilter(106)">Lesson 6 · The Grand Bazaar (15)</button>
             <button type="button" class="chip" id="chip-mistakes-only" data-day="mistakes" onclick="toggleDayFilter('mistakes')">오답만 복습</button>
           </div>
         </div>
@@ -1865,9 +1867,9 @@
         <div class="control-group" style="margin-bottom: 0;">
           <span class="field-label">단어장 필터</span>
           <div class="chip-row" id="wb-filter-chips">
-            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (795)</button>
-            <button type="button" class="chip" data-wb="group-day" onclick="setWordbookFilter('group-day')">Day 전체 (720)</button>
-            <button type="button" class="chip" data-wb="group-lesson" onclick="setWordbookFilter('group-lesson')">Lesson 전체 (75)</button>
+            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (840)</button>
+            <button type="button" class="chip" data-wb="group-day" onclick="setWordbookFilter('group-day')">Day 전체 (750)</button>
+            <button type="button" class="chip" data-wb="group-lesson" onclick="setWordbookFilter('group-lesson')">Lesson 전체 (90)</button>
             <button type="button" class="chip" data-wb="1" onclick="setWordbookFilter(1)">Day 01 성격</button>
             <button type="button" class="chip" data-wb="2" onclick="setWordbookFilter(2)">Day 02 사람 묘사</button>
             <button type="button" class="chip" data-wb="3" onclick="setWordbookFilter(3)">Day 03 감정</button>
@@ -1884,6 +1886,7 @@
             <button type="button" class="chip" data-wb="14" onclick="setWordbookFilter(14)">Day 14 사물 묘사</button>
             <button type="button" class="chip" data-wb="15" onclick="setWordbookFilter(15)">Day 15 감각</button>
             <button type="button" class="chip" data-wb="16" onclick="setWordbookFilter(16)">Day 16 건강·질병</button>
+            <button type="button" class="chip" data-wb="17" onclick="setWordbookFilter(17)">Day 17 여행</button>
             <button type="button" class="chip" data-wb="33" onclick="setWordbookFilter(33)">Day 33 우주</button>
             <button type="button" class="chip" data-wb="34" onclick="setWordbookFilter(34)">Day 34 에너지</button>
             <button type="button" class="chip" data-wb="35" onclick="setWordbookFilter(35)">Day 35 교육</button>
@@ -1897,6 +1900,7 @@
             <button type="button" class="chip" data-wb="103" onclick="setWordbookFilter(103)">Lesson 3 Cézanne's Apples</button>
             <button type="button" class="chip" data-wb="104" onclick="setWordbookFilter(104)">Lesson 4 A Strawberry and a Spy</button>
             <button type="button" class="chip" data-wb="105" onclick="setWordbookFilter(105)">Lesson 5 Supermarket vs. Store Prices</button>
+            <button type="button" class="chip" data-wb="106" onclick="setWordbookFilter(106)">Lesson 6 The Grand Bazaar</button>
             <button type="button" class="chip" data-wb="mistakes" onclick="setWordbookFilter('mistakes')">오답 노트</button>
           </div>
         </div>
@@ -1917,12 +1921,12 @@
       <div id="wb-grid" class="card-grid"></div>
       <div id="wb-empty-state" class="empty-state hidden">
         <p style="font-weight: 700; margin: 0;" id="wb-empty-msg">표시할 단어가 없습니다.</p>
-        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 795단어 보기</button>
+        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 840단어 보기</button>
       </div>
     </section>
 
     <footer class="source-footer">
-      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 06 Food · Day 07 Cooking · Day 08 House · Day 09 Transportation · Day 10 In the Office · Day 11 On the Road · Day 12 Housework &amp; Tools · Day 13 At the Supermarket · Day 14 Describing Things · Day 15 Senses · Day 16 Health &amp; Illness · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World · 720단어) &amp; Lesson 1 Color Me Healthy · Lesson 2 How to Make Fruit Sweeter · Lesson 3 Cézanne's Apples · Lesson 4 A Strawberry and a Spy · Lesson 5 Supermarket vs. Store Prices (75단어) 총 795개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
+      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 06 Food · Day 07 Cooking · Day 08 House · Day 09 Transportation · Day 10 In the Office · Day 11 On the Road · Day 12 Housework &amp; Tools · Day 13 At the Supermarket · Day 14 Describing Things · Day 15 Senses · Day 16 Health &amp; Illness · Day 17 Travel · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World · 750단어) &amp; Lesson 1 Color Me Healthy · Lesson 2 How to Make Fruit Sweeter · Lesson 3 Cézanne's Apples · Lesson 4 A Strawberry and a Spy · Lesson 5 Supermarket vs. Store Prices · Lesson 6 The Grand Bazaar (90단어) 총 840개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
     </footer>
   </div>
 
@@ -2770,7 +2774,52 @@
       { id: 792, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `operate`, speakText: `operate`, pos: `동사`, meaning: `수술하다, 작동하다, 운영하다`, accept: [`수술하다`, `작동하다`, `작동시키다`, `조작하다`, `운영하다`], hint: `병원에서 의사가 환자의 아픈 부위를 수술하거나, 기계·회사를 작동하고 운영하는 뜻입니다.` },
       { id: 793, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `emergency`, speakText: `emergency`, pos: `명사`, meaning: `비상사태, 응급 상황`, accept: [`비상사태`, `응급상황`, `위급상황`, `비상`, `응급`, `긴급사태`], hint: `emergency room(응급실)처럼 즉시 대처해야 하는 아주 위급하고 갑작스러운 상황입니다.` },
       { id: 794, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `catch a cold`, speakText: `catch a cold`, pos: `숙어/표현`, meaning: `감기에 걸리다`, accept: [`감기에 걸리다`, `감기에걸리다`, `감기걸리다`], hint: `날씨가 추울 때 옷을 얇게 입거나 바이러스에 감염되어 감기에 걸린다는 자주 쓰이는 표현입니다.` },
-      { id: 795, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `see a doctor`, speakText: `see a doctor`, pos: `숙어/표현`, meaning: `의사의 진찰을 받다, 병원에 가다`, accept: [`의사의 진찰을 받다`, `의사의진찰을받다`, `진찰을받다`, `진찰받다`, `병원에가다`, `의사를만나다`], hint: `몸이 아플 때 병원에 가서 의사 선생님께 진찰을 받는다는 뜻의 필수 표현입니다.` }
+      { id: 795, day: 16, topic: `Health & Illness`, topicKr: `건강과 질병`, word: `see a doctor`, speakText: `see a doctor`, pos: `숙어/표현`, meaning: `의사의 진찰을 받다, 병원에 가다`, accept: [`의사의 진찰을 받다`, `의사의진찰을받다`, `진찰을받다`, `진찰받다`, `병원에가다`, `의사를만나다`], hint: `몸이 아플 때 병원에 가서 의사 선생님께 진찰을 받는다는 뜻의 필수 표현입니다.` },
+      { id: 796, day: 17, topic: `Travel`, topicKr: `여행`, word: `trip`, speakText: `trip`, pos: `명사`, meaning: `여행, 짧은 여행`, accept: [`여행`, `짧은여행`, `소풍`, `출장`], hint: `주말이나 며칠 동안 다른 곳에 다녀오는 비교적 짧은 여행입니다.` },
+      { id: 797, day: 17, topic: `Travel`, topicKr: `여행`, word: `journey`, speakText: `journey`, pos: `명사`, meaning: `여정, 긴 여행`, accept: [`여정`, `긴여행`, `여행`, `장거리여행`], hint: `한곳에서 먼 곳으로 이동하는 긴 여행이나 그 과정 전체를 가리킵니다.` },
+      { id: 798, day: 17, topic: `Travel`, topicKr: `여행`, word: `sightseeing`, speakText: `sightseeing`, pos: `명사`, meaning: `관광, 구경`, accept: [`관광`, `구경`, `유람`, `명소구경`], hint: `여행지에서 유명한 장소나 문화유산, 경치를 구경하고 둘러보는 활동입니다.` },
+      { id: 799, day: 17, topic: `Travel`, topicKr: `여행`, word: `visa`, speakText: `visa`, pos: `명사`, meaning: `비자, 사증`, accept: [`비자`, `사증`, `입국허가증`], hint: `다른 나라에 들어가거나 머물기 위해 여권에 받아야 하는 공식 입국 허가입니다.` },
+      { id: 800, day: 17, topic: `Travel`, topicKr: `여행`, word: `flight`, speakText: `flight`, pos: `명사`, meaning: `비행, 항공편`, accept: [`비행`, `항공편`, `비행기여행`, `비행기편`], hint: `비행기를 타고 하늘을 날아 이동하는 것이나 예약한 비행기 편입니다.` },
+      { id: 801, day: 17, topic: `Travel`, topicKr: `여행`, word: `landscape`, speakText: `landscape`, pos: `명사`, meaning: `풍경, 경치`, accept: [`풍경`, `경치`, `전경`, `풍경화`], hint: `산과 강, 들판 등 눈앞에 넓게 펼쳐진 자연이나 지역의 모습입니다.` },
+      { id: 802, day: 17, topic: `Travel`, topicKr: `여행`, word: `reserve`, speakText: `reserve`, pos: `동사/명사`, meaning: `예약하다, 비축하다`, accept: [`예약하다`, `예매하다`, `비축하다`, `보호구역`, `남겨두다`], hint: `호텔 방이나 비행기 좌석, 식당 자리를 미리 잡아 두는 동작입니다.` },
+      { id: 803, day: 17, topic: `Travel`, topicKr: `여행`, word: `cancel`, speakText: `cancel`, pos: `동사`, meaning: `취소하다`, accept: [`취소하다`, `해약하다`, `철회하다`, `없던일로하다`], hint: `이미 예약하거나 예정되어 있던 일정·항공편을 그만두어 없애는 것입니다.` },
+      { id: 804, day: 17, topic: `Travel`, topicKr: `여행`, word: `scenery`, speakText: `scenery`, pos: `명사`, meaning: `경치, 풍경, 배경`, accept: [`경치`, `풍경`, `자연경관`, `배경`, `무대장치`], hint: `바닷가나 산속처럼 바라보기 아름답고 인상적인 자연의 경관입니다.` },
+      { id: 805, day: 17, topic: `Travel`, topicKr: `여행`, word: `apply`, speakText: `apply`, pos: `동사`, meaning: `신청하다, 지원하다, 적용하다`, accept: [`신청하다`, `지원하다`, `적용하다`, `응모하다`, `바르다`], hint: `비자나 여권, 프로그램 등을 발급·참여하려고 공식적으로 요청하는 것입니다.` },
+      { id: 806, day: 17, topic: `Travel`, topicKr: `여행`, word: `passport`, speakText: `passport`, pos: `명사`, meaning: `여권`, accept: [`여권`, `신분증명서`], hint: `해외여행을 갈 때 국적과 신분을 증명하기 위해 반드시 지참하는 공문서입니다.` },
+      { id: 807, day: 17, topic: `Travel`, topicKr: `여행`, word: `insurance`, speakText: `insurance`, pos: `명사`, meaning: `보험`, accept: [`보험`, `여행자보험`, `보험료`, `보장`], hint: `여행 중 사고나 질병, 분실에 대비해 미리 가입해 보상을 받는 제도입니다.` },
+      { id: 808, day: 17, topic: `Travel`, topicKr: `여행`, word: `reach`, speakText: `reach`, pos: `동사`, meaning: `도착하다, ~에 이르다`, accept: [`도착하다`, `이르다`, `닿다`, `에이르다`, `손이닿다`, `연락하다`], hint: `목적지나 특정 장소에 마침내 닿고 도착하거나 손을 뻗어 닿는 동사입니다.` },
+      { id: 809, day: 17, topic: `Travel`, topicKr: `여행`, word: `attendant`, speakText: `attendant`, pos: `명사`, meaning: `안내원, 승무원, 직원`, accept: [`안내원`, `승무원`, `직원`, `도우미`, `수행원`], hint: `비행기나 기차, 박물관에서 승객과 방문객을 안내하고 돌보는 직원입니다.` },
+      { id: 810, day: 17, topic: `Travel`, topicKr: `여행`, word: `board`, speakText: `board`, pos: `동사/명사`, meaning: `탑승하다, 판자, 위원회`, accept: [`탑승하다`, `타다`, `승선하다`, `판자`, `게시판`, `위원회`], hint: `비행기나 배, 기차에 오르거나 넓은 널빤지·칠판 등을 뜻하는 단어입니다.` },
+      { id: 811, day: 17, topic: `Travel`, topicKr: `여행`, word: `depart`, speakText: `depart`, pos: `동사`, meaning: `출발하다, 떠나다`, accept: [`출발하다`, `떠나다`, `이륙하다`, `출항하다`], hint: `공항이나 역에서 정해진 시각에 목적지를 향해 떠나는 동작입니다.` },
+      { id: 812, day: 17, topic: `Travel`, topicKr: `여행`, word: `arrive`, speakText: `arrive`, pos: `동사`, meaning: `도착하다`, accept: [`도착하다`, `이르다`, `도달하다`, `오다`], hint: `depart(출발하다)의 반대말로, 목적지나 공항에 무사히 닿는 것입니다.` },
+      { id: 813, day: 17, topic: `Travel`, topicKr: `여행`, word: `land`, speakText: `land`, pos: `동사/명사`, meaning: `착륙하다, 육지, 땅`, accept: [`착륙하다`, `내리다`, `상륙하다`, `육지`, `땅`, `토지`], hint: `하늘을 날던 비행기가 공항 활주로 바닥으로 내려앉거나 육지·땅을 뜻합니다.` },
+      { id: 814, day: 17, topic: `Travel`, topicKr: `여행`, word: `abroad`, speakText: `abroad`, pos: `부사`, meaning: `해외로, 해외에서`, accept: [`해외로`, `해외에서`, `해외에`, `외국으로`, `외국에서`, `국외로`], hint: `자신이 사는 나라를 벗어나 다른 나라(외국)로 가거나 머무는 것을 뜻합니다.` },
+      { id: 815, day: 17, topic: `Travel`, topicKr: `여행`, word: `itinerary`, speakText: `itinerary`, pos: `명사`, meaning: `여행 일정표, 여정`, accept: [`여행일정표`, `일정표`, `여정`, `여행계획표`], hint: `날짜별로 어디를 방문하고 몇 시에 이동할지 정리해 둔 상세한 여행 계획표입니다.` },
+      { id: 816, day: 17, topic: `Travel`, topicKr: `여행`, word: `baggage`, speakText: `baggage`, pos: `명사`, meaning: `수하물, 여행 짐`, accept: [`수하물`, `여행짐`, `짐`, `화물`], hint: `공항에서 비행기에 싣거나 들고 타는 여행용 가방과 짐 전체를 말합니다.` },
+      { id: 817, day: 17, topic: `Travel`, topicKr: `여행`, word: `claim`, speakText: `claim`, pos: `동사/명사`, meaning: `청구하다, 주장하다, 수하물 찾는 곳`, accept: [`청구하다`, `주장하다`, `찾다`, `요구하다`, `수하물찾는곳`, `주장`], hint: `비행기에서 내린 뒤 자기 짐을 찾거나, 어떤 사실이나 권리를 요구·주장하는 말입니다.` },
+      { id: 818, day: 17, topic: `Travel`, topicKr: `여행`, word: `check`, speakText: `check`, pos: `동사/명사`, meaning: `확인하다, 수표를 쓰다, 수표`, accept: [`확인하다`, `점검하다`, `체크하다`, `수표`, `계산서`, `맡기다`], hint: `여권이나 항공편, 짐을 이상 없이 꼼꼼히 살피고 확인하거나 수하물을 부치는 뜻입니다.` },
+      { id: 819, day: 17, topic: `Travel`, topicKr: `여행`, word: `destination`, speakText: `destination`, pos: `명사`, meaning: `목적지, 행선지`, accept: [`목적지`, `행선지`, `도착지`], hint: `여행이나 이동을 할 때 최종적으로 도착하려는 목표 장소입니다.` },
+      { id: 820, day: 17, topic: `Travel`, topicKr: `여행`, word: `security`, speakText: `security`, pos: `명사`, meaning: `보안, 안전, 경비`, accept: [`보안`, `안전`, `경비`, `보안검색`, `안보`], hint: `공항의 보안 검색대처럼 위험한 물건이나 사고를 막고 안전을 지키는 일입니다.` },
+      { id: 821, day: 17, topic: `Travel`, topicKr: `여행`, word: `delay`, speakText: `delay`, pos: `명사/동사`, meaning: `지연, 연착, 미루다`, accept: [`지연`, `연착`, `연기`, `미루다`, `늦추다`, `지체되다`], hint: `날씨나 점검 때문에 비행기 출발·도착 시간이 예정보다 늦어지는 것입니다.` },
+      { id: 822, day: 17, topic: `Travel`, topicKr: `여행`, word: `jet lag`, speakText: `jet lag`, pos: `명사`, meaning: `시차, 시차증`, accept: [`시차`, `시차증`, `시차피로`], hint: `장거리 비행으로 시간대가 다른 나라에 갔을 때 몸이 피곤하고 잠이 뒤바뀌는 증상입니다.` },
+      { id: 823, day: 17, topic: `Travel`, topicKr: `여행`, word: `souvenir`, speakText: `souvenir`, pos: `명사`, meaning: `기념품`, accept: [`기념품`, `선물`, `추억의물건`], hint: `여행을 다녀온 기억을 간직하거나 가족·친구에게 주려고 산 특별한 물건입니다.` },
+      { id: 824, day: 17, topic: `Travel`, topicKr: `여행`, word: `all over the world`, speakText: `all over the world`, pos: `숙어/표현`, meaning: `전 세계에, 세계 도처에`, accept: [`전세계에`, `전세계`, `세계도처에`, `온세상에`, `세계각지에`], hint: `어느 한 나라만이 아니라 지구상의 온갖 나라와 곳곳에 널리 퍼져 있음을 말합니다.` },
+      { id: 825, day: 17, topic: `Travel`, topicKr: `여행`, word: `have a good time`, speakText: `have a good time`, pos: `숙어/표현`, meaning: `즐거운 시간을 보내다`, accept: [`즐거운시간을보내다`, `좋은시간을보내다`, `재미있게놀다`, `잘보내다`], hint: `여행이나 파티를 떠나는 사람에게 행복하고 신나게 잘 놀다 오라고 인사할 때 씁니다.` },
+      { id: 826, day: 106, topic: `The Grand Bazaar`, topicKr: `The Grand Bazaar`, word: `traditional`, speakText: `traditional`, pos: `형용사`, meaning: `전통의`, accept: [`전통의`, `전통적인`, `재래의`], hint: `영영 풀이: not modern — 현대적인 것이 아니라 오래전부터 내려온 전통의.` },
+      { id: 827, day: 106, topic: `The Grand Bazaar`, topicKr: `The Grand Bazaar`, word: `market`, speakText: `market`, pos: `명사`, meaning: `시장`, accept: [`시장`, `장터`, `마켓`], hint: `영영 풀이: a place where people can sell and buy things — 사람들이 물건을 사고팔 수 있는 곳.` },
+      { id: 828, day: 106, topic: `The Grand Bazaar`, topicKr: `The Grand Bazaar`, word: `merchant`, speakText: `merchant`, pos: `명사`, meaning: `상인`, accept: [`상인`, `장사꾼`, `무역상`], hint: `영영 풀이: a person who sells things — 가게나 시장에서 물건을 파는 사람.` },
+      { id: 829, day: 106, topic: `The Grand Bazaar`, topicKr: `The Grand Bazaar`, word: `craft`, speakText: `craft`, pos: `명사`, meaning: `수공예(품)`, accept: [`수공예`, `수공예품`, `공예`, `공예품`], hint: `영영 풀이: an object made skillfully by hand — 손재주로 정성껏 만든 수공예 물건.` },
+      { id: 830, day: 106, topic: `The Grand Bazaar`, topicKr: `The Grand Bazaar`, word: `fabric`, speakText: `fabric`, pos: `명사`, meaning: `직물, 천`, accept: [`직물`, `천`, `옷감`, `원단`], hint: `영영 풀이: a material used to make clothes, pillows, etc. — 옷이나 베개 등을 만들 때 쓰는 천·옷감.` },
+      { id: 831, day: 106, topic: `The Grand Bazaar`, topicKr: `The Grand Bazaar`, word: `customer`, speakText: `customer`, pos: `명사`, meaning: `고객, 손님`, accept: [`고객`, `손님`, `구매자`, `소비자`], hint: `영영 풀이: a person who buys things — 가게나 시장에서 물건을 사는 사람.` },
+      { id: 832, day: 106, topic: `The Grand Bazaar`, topicKr: `The Grand Bazaar`, word: `popular`, speakText: `popular`, pos: `형용사`, meaning: `인기 있는`, accept: [`인기있는`, `유명한`, `대중적인`, `사랑받는`], hint: `영영 풀이: being liked by many people — 많은 사람에게 좋아함과 관심을 받는 상태.` },
+      { id: 833, day: 106, topic: `The Grand Bazaar`, topicKr: `The Grand Bazaar`, word: `business`, speakText: `business`, pos: `명사`, meaning: `상업`, accept: [`상업`, `사업`, `장사`, `영업`, `비즈니스`], hint: `영영 풀이: the act of selling things to make money — 돈을 벌기 위해 물건을 사고파는 상업 활동.` },
+      { id: 834, day: 106, topic: `The Grand Bazaar`, topicKr: `The Grand Bazaar`, word: `center`, speakText: `center`, pos: `명사`, meaning: `중심(지)`, accept: [`중심`, `중심지`, `중앙`, `센터`], hint: `영영 풀이: a building used by people for a specific purpose — 특정 목적을 위해 사람들이 모이는 중심 건물·곳.` },
+      { id: 835, day: 106, topic: `The Grand Bazaar`, topicKr: `The Grand Bazaar`, word: `jewelry`, speakText: `jewelry`, pos: `명사`, meaning: `보석`, accept: [`보석`, `보석류`, `장신구`, `액세서리`], hint: `영영 풀이: an object that people wear to decorate their body — 몸을 아름답게 꾸미기 위해 착용하는 보석·장신구.` },
+      { id: 836, day: 106, topic: `The Grand Bazaar`, topicKr: `The Grand Bazaar`, word: `high-quality`, speakText: `high quality`, pos: `형용사`, meaning: `고품질의`, accept: [`고품질의`, `고급의`, `질좋은`, `뛰어난`, `우수한`], hint: `영영 풀이: being excellent — 품질이 매우 뛰어나고 훌륭한 상태.` },
+      { id: 837, day: 106, topic: `The Grand Bazaar`, topicKr: `The Grand Bazaar`, word: `rug`, speakText: `rug`, pos: `명사`, meaning: `러그, 깔개`, accept: [`러그`, `깔개`, `작은양탄자`, `카펫`], hint: `영영 풀이: a material that is used to cover part of a floor — 바닥의 일부분을 덮어 까는 깔개.` },
+      { id: 838, day: 106, topic: `The Grand Bazaar`, topicKr: `The Grand Bazaar`, word: `unique`, speakText: `unique`, pos: `형용사`, meaning: `독특한, 특별한`, accept: [`독특한`, `특별한`, `유일한`, `고유한`, `특이한`], hint: `영영 풀이: very special — 다른 것과 뚜렷이 다르고 매우 특별한 상태.` },
+      { id: 839, day: 106, topic: `The Grand Bazaar`, topicKr: `The Grand Bazaar`, word: `spice`, speakText: `spice`, pos: `명사`, meaning: `향(신)료`, accept: [`향신료`, `향료`, `양념`], hint: `영영 풀이: a powder or seed used to add flavor to food — 음식에 맛과 향을 더하려고 넣는 가루나 씨앗.` },
+      { id: 840, day: 106, topic: `The Grand Bazaar`, topicKr: `The Grand Bazaar`, word: `pottery`, speakText: `pottery`, pos: `명사`, meaning: `도자기(류)`, accept: [`도자기`, `도자기류`, `질그릇`, `토기`], hint: `영영 풀이: an object made of clay and later baked in an oven — 점토로 빚은 뒤 가마에서 구워 만든 도자기.` }
     ];
 
     const DAY_INFO = {
@@ -2790,6 +2839,7 @@
       14: { en: `Describing Things`, kr: `사물 묘사` },
       15: { en: `Senses`, kr: `감각` },
       16: { en: `Health & Illness`, kr: `건강과 질병` },
+      17: { en: `Travel`, kr: `여행` },
       33: { en: `Space`, kr: `우주` },
       34: { en: `Energy`, kr: `에너지` },
       35: { en: `Education`, kr: `교육` },
@@ -2802,7 +2852,8 @@
       102: { en: `How to Make Fruit Sweeter`, kr: `How to Make Fruit Sweeter`, group: `lesson`, label: `Lesson 2` },
       103: { en: `Cézanne's Apples`, kr: `Cézanne's Apples`, group: `lesson`, label: `Lesson 3` },
       104: { en: `A Strawberry and a Spy`, kr: `A Strawberry and a Spy`, group: `lesson`, label: `Lesson 4` },
-      105: { en: `Supermarket vs. Store Prices`, kr: `Supermarket vs. Store Prices`, group: `lesson`, label: `Lesson 5` }
+      105: { en: `Supermarket vs. Store Prices`, kr: `Supermarket vs. Store Prices`, group: `lesson`, label: `Lesson 5` },
+      106: { en: `The Grand Bazaar`, kr: `The Grand Bazaar`, group: `lesson`, label: `Lesson 6` }
     };
     const ALL_DAYS = Object.keys(DAY_INFO).map(Number);
     const DAY_GROUP_IDS = ALL_DAYS.filter(d => (DAY_INFO[d].group || `day`) === `day`);
