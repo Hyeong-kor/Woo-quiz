@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="artifact-type" content="tool">
   <meta name="design-style" content="sticker">
-  <title>영어 단어 듣기 퀴즈 — Day 01~18, 33~40 · Lesson 1~6</title>
+  <title>영어 단어 듣기 퀴즈 — Day 01~19, 33~40 · Lesson 1~7</title>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
   <style>
@@ -1535,10 +1535,10 @@
             <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
             <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
           </svg>
-          <span>Previous Check (Day 01–18, 33–40) · Lesson 1–6</span>
+          <span>Previous Check (Day 01–19, 33–40) · Lesson 1–7</span>
         </div>
         <h1 class="display">영단어 <em>듣기</em> 퀴즈</h1>
-        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day(01~18, 33~40 · 780단어)와 Lesson(Lesson 1~6 · 90단어) 총 870개 단어를 따로 또는 함께 선택해 테스트할 수 있습니다. Lesson은 발음·뜻 랜덤 출제와 스펠링 테스트를 지원합니다.</p>
+        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day(01~19, 33~40 · 810단어)와 Lesson(Lesson 1~7 · 105단어) 총 915개 단어를 따로 또는 함께 선택해 테스트할 수 있습니다. Lesson은 발음·뜻 랜덤 출제와 스펠링 테스트를 지원합니다.</p>
       </div>
 
       <nav class="segmented" aria-label="화면 전환">
@@ -1601,13 +1601,13 @@
         <div class="control-group">
           <span class="field-label">
             <span>출제 범위 (Day / Lesson 선택)</span>
-            <span id="pool-size-label">870단어 선택됨</span>
+            <span id="pool-size-label">915단어 선택됨</span>
           </span>
           <div class="chip-row" id="day-filter-chips">
             <button type="button" class="chip selected" data-day="all" onclick="toggleDayFilter('all')">전체 (Day + Lesson)</button>
             <button type="button" class="chip" data-day="group-day" onclick="toggleDayFilter('group-day')">Day 전체</button>
             <button type="button" class="chip" data-day="group-lesson" onclick="toggleDayFilter('group-lesson')">Lesson 전체</button>
-            <div class="chip-group-heading"><span>Day</span><span>780단어</span></div>
+            <div class="chip-group-heading"><span>Day</span><span>810단어</span></div>
             <button type="button" class="chip selected" data-day="1" onclick="toggleDayFilter(1)">Day 01 성격</button>
             <button type="button" class="chip selected" data-day="2" onclick="toggleDayFilter(2)">Day 02 사람 묘사</button>
             <button type="button" class="chip selected" data-day="3" onclick="toggleDayFilter(3)">Day 03 감정</button>
@@ -1626,6 +1626,7 @@
             <button type="button" class="chip selected" data-day="16" onclick="toggleDayFilter(16)">Day 16 건강·질병</button>
             <button type="button" class="chip selected" data-day="17" onclick="toggleDayFilter(17)">Day 17 여행</button>
             <button type="button" class="chip selected" data-day="18" onclick="toggleDayFilter(18)">Day 18 취미</button>
+            <button type="button" class="chip selected" data-day="19" onclick="toggleDayFilter(19)">Day 19 운동</button>
             <button type="button" class="chip selected" data-day="33" onclick="toggleDayFilter(33)">Day 33 우주</button>
             <button type="button" class="chip selected" data-day="34" onclick="toggleDayFilter(34)">Day 34 에너지</button>
             <button type="button" class="chip selected" data-day="35" onclick="toggleDayFilter(35)">Day 35 교육</button>
@@ -1634,13 +1635,14 @@
             <button type="button" class="chip selected" data-day="38" onclick="toggleDayFilter(38)">Day 38 정치·법률</button>
             <button type="button" class="chip selected" data-day="39" onclick="toggleDayFilter(39)">Day 39 역사·종교</button>
             <button type="button" class="chip selected" data-day="40" onclick="toggleDayFilter(40)">Day 40 세계</button>
-            <div class="chip-group-heading"><span>Lesson</span><span>90단어</span></div>
+            <div class="chip-group-heading"><span>Lesson</span><span>105단어</span></div>
             <button type="button" class="chip selected chip-lesson-wide" data-day="101" onclick="toggleDayFilter(101)">Lesson 1 · Color Me Healthy (15)</button>
             <button type="button" class="chip selected chip-lesson-wide" data-day="102" onclick="toggleDayFilter(102)">Lesson 2 · How to Make Fruit Sweeter (15)</button>
             <button type="button" class="chip selected chip-lesson-wide" data-day="103" onclick="toggleDayFilter(103)">Lesson 3 · Cézanne's Apples (15)</button>
             <button type="button" class="chip selected chip-lesson-wide" data-day="104" onclick="toggleDayFilter(104)">Lesson 4 · A Strawberry and a Spy (15)</button>
             <button type="button" class="chip selected chip-lesson-wide" data-day="105" onclick="toggleDayFilter(105)">Lesson 5 · Supermarket vs. Store Prices (15)</button>
             <button type="button" class="chip selected chip-lesson-wide" data-day="106" onclick="toggleDayFilter(106)">Lesson 6 · The Grand Bazaar (15)</button>
+            <button type="button" class="chip selected chip-lesson-wide" data-day="107" onclick="toggleDayFilter(107)">Lesson 7 · Music and Shopping (15)</button>
             <button type="button" class="chip" id="chip-mistakes-only" data-day="mistakes" onclick="toggleDayFilter('mistakes')">오답만 복습</button>
           </div>
         </div>
@@ -1868,9 +1870,9 @@
         <div class="control-group" style="margin-bottom: 0;">
           <span class="field-label">단어장 필터</span>
           <div class="chip-row" id="wb-filter-chips">
-            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (870)</button>
-            <button type="button" class="chip" data-wb="group-day" onclick="setWordbookFilter('group-day')">Day 전체 (780)</button>
-            <button type="button" class="chip" data-wb="group-lesson" onclick="setWordbookFilter('group-lesson')">Lesson 전체 (90)</button>
+            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (915)</button>
+            <button type="button" class="chip" data-wb="group-day" onclick="setWordbookFilter('group-day')">Day 전체 (810)</button>
+            <button type="button" class="chip" data-wb="group-lesson" onclick="setWordbookFilter('group-lesson')">Lesson 전체 (105)</button>
             <button type="button" class="chip" data-wb="1" onclick="setWordbookFilter(1)">Day 01 성격</button>
             <button type="button" class="chip" data-wb="2" onclick="setWordbookFilter(2)">Day 02 사람 묘사</button>
             <button type="button" class="chip" data-wb="3" onclick="setWordbookFilter(3)">Day 03 감정</button>
@@ -1889,6 +1891,7 @@
             <button type="button" class="chip" data-wb="16" onclick="setWordbookFilter(16)">Day 16 건강·질병</button>
             <button type="button" class="chip" data-wb="17" onclick="setWordbookFilter(17)">Day 17 여행</button>
             <button type="button" class="chip" data-wb="18" onclick="setWordbookFilter(18)">Day 18 취미</button>
+            <button type="button" class="chip" data-wb="19" onclick="setWordbookFilter(19)">Day 19 운동</button>
             <button type="button" class="chip" data-wb="33" onclick="setWordbookFilter(33)">Day 33 우주</button>
             <button type="button" class="chip" data-wb="34" onclick="setWordbookFilter(34)">Day 34 에너지</button>
             <button type="button" class="chip" data-wb="35" onclick="setWordbookFilter(35)">Day 35 교육</button>
@@ -1903,6 +1906,7 @@
             <button type="button" class="chip" data-wb="104" onclick="setWordbookFilter(104)">Lesson 4 A Strawberry and a Spy</button>
             <button type="button" class="chip" data-wb="105" onclick="setWordbookFilter(105)">Lesson 5 Supermarket vs. Store Prices</button>
             <button type="button" class="chip" data-wb="106" onclick="setWordbookFilter(106)">Lesson 6 The Grand Bazaar</button>
+            <button type="button" class="chip" data-wb="107" onclick="setWordbookFilter(107)">Lesson 7 Music and Shopping</button>
             <button type="button" class="chip" data-wb="mistakes" onclick="setWordbookFilter('mistakes')">오답 노트</button>
           </div>
         </div>
@@ -1923,12 +1927,12 @@
       <div id="wb-grid" class="card-grid"></div>
       <div id="wb-empty-state" class="empty-state hidden">
         <p style="font-weight: 700; margin: 0;" id="wb-empty-msg">표시할 단어가 없습니다.</p>
-        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 870단어 보기</button>
+        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 915단어 보기</button>
       </div>
     </section>
 
     <footer class="source-footer">
-      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 06 Food · Day 07 Cooking · Day 08 House · Day 09 Transportation · Day 10 In the Office · Day 11 On the Road · Day 12 Housework &amp; Tools · Day 13 At the Supermarket · Day 14 Describing Things · Day 15 Senses · Day 16 Health &amp; Illness · Day 17 Travel · Day 18 Hobbies · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World · 780단어) &amp; Lesson 1 Color Me Healthy · Lesson 2 How to Make Fruit Sweeter · Lesson 3 Cézanne's Apples · Lesson 4 A Strawberry and a Spy · Lesson 5 Supermarket vs. Store Prices · Lesson 6 The Grand Bazaar (90단어) 총 870개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
+      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 06 Food · Day 07 Cooking · Day 08 House · Day 09 Transportation · Day 10 In the Office · Day 11 On the Road · Day 12 Housework &amp; Tools · Day 13 At the Supermarket · Day 14 Describing Things · Day 15 Senses · Day 16 Health &amp; Illness · Day 17 Travel · Day 18 Hobbies · Day 19 Sports · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World · 810단어) &amp; Lesson 1 Color Me Healthy · Lesson 2 How to Make Fruit Sweeter · Lesson 3 Cézanne's Apples · Lesson 4 A Strawberry and a Spy · Lesson 5 Supermarket vs. Store Prices · Lesson 6 The Grand Bazaar · Lesson 7 Music and Shopping (105단어) 총 915개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
     </footer>
   </div>
 
@@ -2851,7 +2855,52 @@
       { id: 867, day: 18, topic: `Hobbies`, topicKr: `취미`, word: `involve`, speakText: `involve`, pos: `동사`, meaning: `포함하다, 관련시키다, 참여시키다`, accept: [`포함하다`, `관련시키다`, `참여시키다`, `수반하다`, `연루시키다`], hint: `어떤 활동이나 사건이 특정 요소를 포함하거나 사람을 함께 참여하게 만드는 것입니다.` },
       { id: 868, day: 18, topic: `Hobbies`, topicKr: `취미`, word: `spend ... on ~ing`, speakText: `spend time on doing something`, pos: `숙어/표현`, meaning: `~하는 데 ...을 쓰다`, accept: [`~하는 데 ...을 쓰다`, `하는데을쓰다`, `~하는데시간을쓰다`, `시간을쓰다`, `돈을쓰다`], hint: `취미나 특정 일을 하는 데 시간이나 돈(...)을 들인다는 뜻의 중요 구문입니다.` },
       { id: 869, day: 18, topic: `Hobbies`, topicKr: `취미`, word: `go (out) for a walk`, speakText: `go out for a walk`, pos: `숙어/표현`, meaning: `산책하러 나가다`, accept: [`산책하러나가다`, `산책하다`, `산책하러가다`, `걸으러나가다`], hint: `기분 전환이나 가벼운 운동을 하려고 집 밖으로 걸으러 나간다는 표현입니다.` },
-      { id: 870, day: 18, topic: `Hobbies`, topicKr: `취미`, word: `from time to time`, speakText: `from time to time`, pos: `숙어/표현`, meaning: `때때로, 가끔`, accept: [`때때로`, `가끔`, `이따금`, `종종`], hint: `항상은 아니지만 시간이 날 때마다 가끔씩 되풀이된다는 뜻의 표현입니다.` }
+      { id: 870, day: 18, topic: `Hobbies`, topicKr: `취미`, word: `from time to time`, speakText: `from time to time`, pos: `숙어/표현`, meaning: `때때로, 가끔`, accept: [`때때로`, `가끔`, `이따금`, `종종`], hint: `항상은 아니지만 시간이 날 때마다 가끔씩 되풀이된다는 뜻의 표현입니다.` },
+      { id: 871, day: 19, topic: `Sports`, topicKr: `운동`, word: `stretch`, speakText: `stretch`, pos: `동사/명사`, meaning: `스트레칭하다, 뻗다, 늘이다`, accept: [`스트레칭하다`, `뻗다`, `늘이다`, `쭉펴다`, `스트레칭`, `늘어나다`], hint: `운동 전후에 근육이 다치지 않도록 팔다리를 길게 뻗어 풀어 주는 동작입니다.` },
+      { id: 872, day: 19, topic: `Sports`, topicKr: `운동`, word: `swim`, speakText: `swim`, pos: `동사/명사`, meaning: `수영하다, 헤엄치다`, accept: [`수영하다`, `헤엄치다`, `수영`], hint: `팔과 다리를 움직여 물속이나 물 위를 앞으로 나아가는 운동입니다.` },
+      { id: 873, day: 19, topic: `Sports`, topicKr: `운동`, word: `kick`, speakText: `kick`, pos: `동사/명사`, meaning: `차다, 발로 차기`, accept: [`차다`, `발로차다`, `발길질하다`, `발로차기`, `킥`], hint: `축구 경기에서 공을 발로 힘차게 내질러 차는 동작입니다.` },
+      { id: 874, day: 19, topic: `Sports`, topicKr: `운동`, word: `outdoor`, speakText: `outdoor`, pos: `형용사`, meaning: `야외의, 실외의`, accept: [`야외의`, `실외의`, `바깥의`, `옥외의`], hint: `건물 안(실내)이 아니라 운동장이나 공원 같은 바깥에서 하는 활동입니다.` },
+      { id: 875, day: 19, topic: `Sports`, topicKr: `운동`, word: `player`, speakText: `player`, pos: `명사`, meaning: `선수, 연주자`, accept: [`선수`, `운동선수`, `경기자`, `연주자`, `플레이어`], hint: `팀에 소속되어 스포츠 경기에 직접 참여해 뛰는 사람입니다.` },
+      { id: 876, day: 19, topic: `Sports`, topicKr: `운동`, word: `bowling`, speakText: `bowling`, pos: `명사`, meaning: `볼링`, accept: [`볼링`], hint: `무거운 공을 레인 위로 굴려 끝에 세워 둔 10개의 핀을 쓰러뜨리는 실내 스포츠입니다.` },
+      { id: 877, day: 19, topic: `Sports`, topicKr: `운동`, word: `prize`, speakText: `prize`, pos: `명사`, meaning: `상, 상품`, accept: [`상`, `상품`, `상금`, `포상`], hint: `대회나 경기에서 뛰어난 성적을 거두어 우승하거나 입상했을 때 받는 상입니다.` },
+      { id: 878, day: 19, topic: `Sports`, topicKr: `운동`, word: `competition`, speakText: `competition`, pos: `명사`, meaning: `대회, 시합, 경쟁`, accept: [`대회`, `시합`, `경기`, `경쟁`, `경연대회`], hint: `실력을 겨루어 승자나 순위를 가리는 공식 스포츠 대회나 경쟁입니다.` },
+      { id: 879, day: 19, topic: `Sports`, topicKr: `운동`, word: `goal`, speakText: `goal`, pos: `명사`, meaning: `골, 득점, 목표`, accept: [`골`, `득점`, `골대`, `목표`, `결승점`], hint: `축구·농구 등에서 공을 넣어 얻은 점수나 이루고자 하는 목표입니다.` },
+      { id: 880, day: 19, topic: `Sports`, topicKr: `운동`, word: `shoot`, speakText: `shoot`, pos: `동사/명사`, meaning: `슛을 하다, 쏘다`, accept: [`슛을하다`, `슛하다`, `쏘다`, `발사하다`, `슛`, `던지다`], hint: `축구·농구에서 득점을 노리고 골대를 향해 공을 힘껏 차거나 던지는 동작입니다.` },
+      { id: 881, day: 19, topic: `Sports`, topicKr: `운동`, word: `coach`, speakText: `coach`, pos: `명사/동사`, meaning: `코치, 지도자, 지도하다`, accept: [`코치`, `지도자`, `감독`, `지도하다`, `훈련시키다`], hint: `선수나 팀을 훈련시키고 경기 전략을 가르쳐 이끄는 지도자입니다.` },
+      { id: 882, day: 19, topic: `Sports`, topicKr: `운동`, word: `basketball`, speakText: `basketball`, pos: `명사`, meaning: `농구`, accept: [`농구`, `농구공`], hint: `공을 드리블하고 패스해 높은 곳에 달린 링(바스켓)에 넣어 겨루는 구기 종목입니다.` },
+      { id: 883, day: 19, topic: `Sports`, topicKr: `운동`, word: `baseball`, speakText: `baseball`, pos: `명사`, meaning: `야구`, accept: [`야구`, `야구공`], hint: `두 팀이 공격과 수비를 번갈아 하며 배트로 공을 치고 루를 돌아 득점하는 경기입니다.` },
+      { id: 884, day: 19, topic: `Sports`, topicKr: `운동`, word: `base`, speakText: `base`, pos: `명사`, meaning: `베이스, 루, 토대`, accept: [`베이스`, `루`, `기지`, `토대`, `밑바닥`, `기초`], hint: `야구장에서 타자가 공을 치고 밟아 돌아야 하는 1루·2루·3루·홈의 각 지점입니다.` },
+      { id: 885, day: 19, topic: `Sports`, topicKr: `운동`, word: `match`, speakText: `match`, pos: `명사/동사`, meaning: `시합, 경기, 어울리다`, accept: [`시합`, `경기`, `성냥`, `어울리다`, `일치하다`, `대결`], hint: `두 선수나 두 팀이 서로 맞붙어 승부를 겨루는 스포츠 경기입니다.` },
+      { id: 886, day: 19, topic: `Sports`, topicKr: `운동`, word: `batter`, speakText: `batter`, pos: `명사`, meaning: `타자`, accept: [`타자`, `배터`, `반죽`], hint: `야구에서 홈 플레이트에 서서 투수가 던진 공을 배트로 치는 공격수입니다.` },
+      { id: 887, day: 19, topic: `Sports`, topicKr: `운동`, word: `throw`, speakText: `throw`, pos: `동사/명사`, meaning: `던지다, 투구하다`, accept: [`던지다`, `투구하다`, `내던지다`, `던지기`], hint: `손에 쥔 공이나 물건을 힘껏 휘둘러 공중으로 멀리 보내는 동작입니다.` },
+      { id: 888, day: 19, topic: `Sports`, topicKr: `운동`, word: `catch`, speakText: `catch`, pos: `동사/명사`, meaning: `잡다, 받다`, accept: [`잡다`, `받다`, `붙잡다`, `포구하다`, `걸리다`], hint: `날아오는 공이나 움직이는 대상을 손으로 정확히 받아 잡는 동작입니다.` },
+      { id: 889, day: 19, topic: `Sports`, topicKr: `운동`, word: `racket`, speakText: `racket`, pos: `명사`, meaning: `라켓`, accept: [`라켓`, `채`, `소음`], hint: `테니스나 배드민턴, 탁구에서 공이나 셔틀콕을 받아 칠 때 손에 쥐는 도구입니다.` },
+      { id: 890, day: 19, topic: `Sports`, topicKr: `운동`, word: `athlete`, speakText: `athlete`, pos: `명사`, meaning: `운동선수`, accept: [`운동선수`, `선수`, `육상선수`, `스포츠선수`], hint: `체력과 기술을 꾸준히 단련해 올림픽이나 각종 스포츠 경기에 나가는 선수입니다.` },
+      { id: 891, day: 19, topic: `Sports`, topicKr: `운동`, word: `defender`, speakText: `defender`, pos: `명사`, meaning: `수비수, 옹호자`, accept: [`수비수`, `수비자`, `수호자`, `옹호자`], hint: `축구·농구 등에서 상대 팀의 공격을 막아 내어 자기 팀 골문을 지키는 선수입니다.` },
+      { id: 892, day: 19, topic: `Sports`, topicKr: `운동`, word: `score`, speakText: `score`, pos: `명사/동사`, meaning: `점수, 득점하다`, accept: [`점수`, `득점`, `스코어`, `득점하다`, `점수를얻다`], hint: `경기나 시험에서 얻은 점수, 또는 골을 넣어 점수를 올리는 동작입니다.` },
+      { id: 893, day: 19, topic: `Sports`, topicKr: `운동`, word: `referee`, speakText: `referee`, pos: `명사`, meaning: `심판`, accept: [`심판`, `심판관`, `주심`, `레프리`], hint: `경기 규칙이 잘 지켜지는지 감시하고 반칙이나 득점을 판정하는 사람입니다.` },
+      { id: 894, day: 19, topic: `Sports`, topicKr: `운동`, word: `champion`, speakText: `champion`, pos: `명사`, meaning: `챔피언, 우승자`, accept: [`챔피언`, `우승자`, `우승팀`, `1위`, `옹호자`], hint: `치열한 대회의 모든 경기를 이기고 최종 1등을 차지한 최고 우승자입니다.` },
+      { id: 895, day: 19, topic: `Sports`, topicKr: `운동`, word: `sweat`, speakText: `sweat`, pos: `명사/동사`, meaning: `땀, 땀을 흘리다`, accept: [`땀`, `땀을흘리다`, `땀나다`, `진땀`], hint: `운동을 열심히 하거나 날씨가 더울 때 피부의 땀샘에서 배어 나오는 물기입니다.` },
+      { id: 896, day: 19, topic: `Sports`, topicKr: `운동`, word: `dive`, speakText: `dive`, pos: `동사/명사`, meaning: `다이빙하다, 뛰어들다`, accept: [`다이빙하다`, `뛰어들다`, `잠수하다`, `다이빙`, `입수`], hint: `머리나 몸을 앞으로 던져 높은 곳에서 물속으로 힘차게 뛰어드는 동작입니다.` },
+      { id: 897, day: 19, topic: `Sports`, topicKr: `운동`, word: `skate`, speakText: `skate`, pos: `명사/동사`, meaning: `스케이트, 스케이트를 타다`, accept: [`스케이트`, `스케이트를타다`, `얼음지치다`, `롤러스케이트`], hint: `날이 달린 신발이나 바퀴 달린 신발을 신고 얼음판·바닥 위를 미끄러지듯 타는 것입니다.` },
+      { id: 898, day: 19, topic: `Sports`, topicKr: `운동`, word: `surf`, speakText: `surf`, pos: `동사/명사`, meaning: `서핑하다, 파도타기를 하다`, accept: [`서핑하다`, `파도타기를하다`, `파도타기`, `서핑`, `인터넷을검색하다`], hint: `바다 위에서 서핑보드 위에 서서 밀려오는 파도를 타고 미끄러져 나가는 스포츠입니다.` },
+      { id: 899, day: 19, topic: `Sports`, topicKr: `운동`, word: `warm up`, speakText: `warm up`, pos: `숙어/표현`, meaning: `준비 운동을 하다`, accept: [`준비운동을하다`, `준비운동하다`, `워밍업하다`, `몸을풀다`, `데우다`], hint: `본격적인 운동 전에 몸을 따뜻하게 하고 관절과 근육을 풀어 주는 표현입니다.` },
+      { id: 900, day: 19, topic: `Sports`, topicKr: `운동`, word: `up and down`, speakText: `up and down`, pos: `숙어/표현`, meaning: `위아래로, 오르락내리락`, accept: [`위아래로`, `오르락내리락`, `위아래`, `이리저리`], hint: `줄넘기를 하거나 공이 튈 때처럼 위쪽과 아래쪽을 번갈아 움직이는 모습입니다.` },
+      { id: 901, day: 107, topic: `Music and Shopping`, topicKr: `Music and Shopping`, word: `entertainment`, speakText: `entertainment`, pos: `명사`, meaning: `오락, 여흥`, accept: [`오락`, `여흥`, `즐거움`, `연예`, `엔터테인먼트`], hint: `영영 풀이: a thing that people do for fun — 사람들이 재미와 즐거움을 위해 하는 오락이나 공연.` },
+      { id: 902, day: 107, topic: `Music and Shopping`, topicKr: `Music and Shopping`, word: `useful`, speakText: `useful`, pos: `형용사`, meaning: `유용한`, accept: [`유용한`, `도움이되는`, `쓸모있는`, `유익한`], hint: `영영 풀이: helpful — 어떤 일을 하는 데 실제로 도움이 되고 쓸모 있는 상태.` },
+      { id: 903, day: 107, topic: `Music and Shopping`, topicKr: `Music and Shopping`, word: `element`, speakText: `element`, pos: `명사`, meaning: `요소`, accept: [`요소`, `성분`, `원소`, `부분`], hint: `영영 풀이: a specific part of something — 전체를 이루는 특정한 부분이나 구성 요소.` },
+      { id: 904, day: 107, topic: `Music and Shopping`, topicKr: `Music and Shopping`, word: `affect`, speakText: `affect`, pos: `동사`, meaning: `영향을 미치다`, accept: [`영향을미치다`, `영향을주다`, `작용하다`, `변화시키다`], hint: `영영 풀이: to cause something to change — 어떤 것이 변하도록 원인이나 영향을 끼치는 것.` },
+      { id: 905, day: 107, topic: `Music and Shopping`, topicKr: `Music and Shopping`, word: `habit`, speakText: `habit`, pos: `명사`, meaning: `습관`, accept: [`습관`, `버릇`, `관습`], hint: `영영 풀이: a behavior that someone does often — 어떤 사람이 자주 되풀이해서 하는 행동.` },
+      { id: 906, day: 107, topic: `Music and Shopping`, topicKr: `Music and Shopping`, word: `tempo`, speakText: `tempo`, pos: `명사`, meaning: `박자, 속도`, accept: [`박자`, `속도`, `템포`, `음악의속도`], hint: `영영 풀이: the speed at which a song is played — 노래나 음악이 연주되는 빠르기.` },
+      { id: 907, day: 107, topic: `Music and Shopping`, topicKr: `Music and Shopping`, word: `product`, speakText: `product`, pos: `명사`, meaning: `생산품, 물품`, accept: [`생산품`, `물품`, `제품`, `상품`], hint: `영영 풀이: a thing that is for sale — 만들어서 판매하기 위해 내놓은 제품·상품.` },
+      { id: 908, day: 107, topic: `Music and Shopping`, topicKr: `Music and Shopping`, word: `tend`, speakText: `tend`, pos: `동사`, meaning: `...하는 경향이 있다`, accept: [`...하는 경향이 있다`, `~하는 경향이 있다`, `하는경향이있다`, `경향이있다`, `하기쉽다`], hint: `영영 풀이: to be likely to happen — 어떤 일이 흔히 일어나기 쉽거나 그런 성향을 띠는 것.` },
+      { id: 909, day: 107, topic: `Music and Shopping`, topicKr: `Music and Shopping`, word: `volume`, speakText: `volume`, pos: `명사`, meaning: `(소리의) 크기`, accept: [`소리의크기`, `음량`, `볼륨`, `크기`, `부피`], hint: `영영 풀이: the amount of sound — 음악이나 스피커에서 나오는 소리의 양과 크기.` },
+      { id: 910, day: 107, topic: `Music and Shopping`, topicKr: `Music and Shopping`, word: `loud`, speakText: `loud`, pos: `형용사`, meaning: `소리가 큰`, accept: [`소리가큰`, `시끄러운`, `큰소리의`, `요란한`], hint: `영영 풀이: making a lot of noise — 큰 소리나 많은 소음을 내는 상태.` },
+      { id: 911, day: 107, topic: `Music and Shopping`, topicKr: `Music and Shopping`, word: `manager`, speakText: `manager`, pos: `명사`, meaning: `운영자`, accept: [`운영자`, `매니저`, `관리자`, `점장`, `지배인`], hint: `영영 풀이: an employee who is in charge of a business — 가게나 사업 운영을 책임지고 이끄는 직원.` },
+      { id: 912, day: 107, topic: `Music and Shopping`, topicKr: `Music and Shopping`, word: `prefer`, speakText: `prefer`, pos: `동사`, meaning: `선호하다`, accept: [`선호하다`, `더좋아하다`, `더바라다`], hint: `영영 풀이: to like something more — 다른 것보다 어느 한쪽을 더 좋아하고 고르는 것.` },
+      { id: 913, day: 107, topic: `Music and Shopping`, topicKr: `Music and Shopping`, word: `employee`, speakText: `employee`, pos: `명사`, meaning: `직원`, accept: [`직원`, `종업원`, `회사원`, `근로자`], hint: `영영 풀이: a person who works and gets paid money for their work — 일을 하고 그 대가로 급여를 받는 사람.` },
+      { id: 914, day: 107, topic: `Music and Shopping`, topicKr: `Music and Shopping`, word: `taste`, speakText: `taste`, pos: `명사`, meaning: `취향`, accept: [`취향`, `기호`, `안목`, `맛`], hint: `영영 풀이: the feeling that someone has about what they like — 어떤 사람이 좋아하는 것에 대해 느끼는 개인적 취향.` },
+      { id: 915, day: 107, topic: `Music and Shopping`, topicKr: `Music and Shopping`, word: `welcome`, speakText: `welcome`, pos: `형용사`, meaning: `환영받는`, accept: [`환영받는`, `기꺼이맞이하는`, `반가운`, `환영하다`], hint: `영영 풀이: making someone feel happy to come to a place — 어떤 곳에 찾아왔을 때 반갑고 기분 좋게 맞이받는 상태.` }
     ];
 
     const DAY_INFO = {
@@ -2873,6 +2922,7 @@
       16: { en: `Health & Illness`, kr: `건강과 질병` },
       17: { en: `Travel`, kr: `여행` },
       18: { en: `Hobbies`, kr: `취미` },
+      19: { en: `Sports`, kr: `운동` },
       33: { en: `Space`, kr: `우주` },
       34: { en: `Energy`, kr: `에너지` },
       35: { en: `Education`, kr: `교육` },
@@ -2886,7 +2936,8 @@
       103: { en: `Cézanne's Apples`, kr: `Cézanne's Apples`, group: `lesson`, label: `Lesson 3` },
       104: { en: `A Strawberry and a Spy`, kr: `A Strawberry and a Spy`, group: `lesson`, label: `Lesson 4` },
       105: { en: `Supermarket vs. Store Prices`, kr: `Supermarket vs. Store Prices`, group: `lesson`, label: `Lesson 5` },
-      106: { en: `The Grand Bazaar`, kr: `The Grand Bazaar`, group: `lesson`, label: `Lesson 6` }
+      106: { en: `The Grand Bazaar`, kr: `The Grand Bazaar`, group: `lesson`, label: `Lesson 6` },
+      107: { en: `Music and Shopping`, kr: `Music and Shopping`, group: `lesson`, label: `Lesson 7` }
     };
     const ALL_DAYS = Object.keys(DAY_INFO).map(Number);
     const DAY_GROUP_IDS = ALL_DAYS.filter(d => (DAY_INFO[d].group || `day`) === `day`);
