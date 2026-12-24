@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="artifact-type" content="tool">
   <meta name="design-style" content="sticker">
-  <title>영어 단어 듣기 퀴즈 — Day 01~19, 33~40 · Lesson 1~7</title>
+  <title>영어 단어 듣기 퀴즈 — Day 01~20, 33~40 · Lesson 1~7</title>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
   <style>
@@ -1535,10 +1535,10 @@
             <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
             <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
           </svg>
-          <span>Previous Check (Day 01–19, 33–40) · Lesson 1–7</span>
+          <span>Previous Check (Day 01–20, 33–40) · Lesson 1–7</span>
         </div>
         <h1 class="display">영단어 <em>듣기</em> 퀴즈</h1>
-        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day(01~19, 33~40 · 810단어)와 Lesson(Lesson 1~7 · 105단어) 총 915개 단어를 따로 또는 함께 선택해 테스트할 수 있습니다. Lesson은 발음·뜻 랜덤 출제와 스펠링 테스트를 지원합니다.</p>
+        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day(01~20, 33~40 · 840단어)와 Lesson(Lesson 1~7 · 105단어) 총 945개 단어를 따로 또는 함께 선택해 테스트할 수 있습니다. Lesson은 발음·뜻 랜덤 출제와 스펠링 테스트를 지원합니다.</p>
       </div>
 
       <nav class="segmented" aria-label="화면 전환">
@@ -1601,13 +1601,13 @@
         <div class="control-group">
           <span class="field-label">
             <span>출제 범위 (Day / Lesson 선택)</span>
-            <span id="pool-size-label">915단어 선택됨</span>
+            <span id="pool-size-label">945단어 선택됨</span>
           </span>
           <div class="chip-row" id="day-filter-chips">
             <button type="button" class="chip selected" data-day="all" onclick="toggleDayFilter('all')">전체 (Day + Lesson)</button>
             <button type="button" class="chip" data-day="group-day" onclick="toggleDayFilter('group-day')">Day 전체</button>
             <button type="button" class="chip" data-day="group-lesson" onclick="toggleDayFilter('group-lesson')">Lesson 전체</button>
-            <div class="chip-group-heading"><span>Day</span><span>810단어</span></div>
+            <div class="chip-group-heading"><span>Day</span><span>840단어</span></div>
             <button type="button" class="chip selected" data-day="1" onclick="toggleDayFilter(1)">Day 01 성격</button>
             <button type="button" class="chip selected" data-day="2" onclick="toggleDayFilter(2)">Day 02 사람 묘사</button>
             <button type="button" class="chip selected" data-day="3" onclick="toggleDayFilter(3)">Day 03 감정</button>
@@ -1627,6 +1627,7 @@
             <button type="button" class="chip selected" data-day="17" onclick="toggleDayFilter(17)">Day 17 여행</button>
             <button type="button" class="chip selected" data-day="18" onclick="toggleDayFilter(18)">Day 18 취미</button>
             <button type="button" class="chip selected" data-day="19" onclick="toggleDayFilter(19)">Day 19 운동</button>
+            <button type="button" class="chip selected" data-day="20" onclick="toggleDayFilter(20)">Day 20 쇼핑</button>
             <button type="button" class="chip selected" data-day="33" onclick="toggleDayFilter(33)">Day 33 우주</button>
             <button type="button" class="chip selected" data-day="34" onclick="toggleDayFilter(34)">Day 34 에너지</button>
             <button type="button" class="chip selected" data-day="35" onclick="toggleDayFilter(35)">Day 35 교육</button>
@@ -1870,8 +1871,8 @@
         <div class="control-group" style="margin-bottom: 0;">
           <span class="field-label">단어장 필터</span>
           <div class="chip-row" id="wb-filter-chips">
-            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (915)</button>
-            <button type="button" class="chip" data-wb="group-day" onclick="setWordbookFilter('group-day')">Day 전체 (810)</button>
+            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (945)</button>
+            <button type="button" class="chip" data-wb="group-day" onclick="setWordbookFilter('group-day')">Day 전체 (840)</button>
             <button type="button" class="chip" data-wb="group-lesson" onclick="setWordbookFilter('group-lesson')">Lesson 전체 (105)</button>
             <button type="button" class="chip" data-wb="1" onclick="setWordbookFilter(1)">Day 01 성격</button>
             <button type="button" class="chip" data-wb="2" onclick="setWordbookFilter(2)">Day 02 사람 묘사</button>
@@ -1892,6 +1893,7 @@
             <button type="button" class="chip" data-wb="17" onclick="setWordbookFilter(17)">Day 17 여행</button>
             <button type="button" class="chip" data-wb="18" onclick="setWordbookFilter(18)">Day 18 취미</button>
             <button type="button" class="chip" data-wb="19" onclick="setWordbookFilter(19)">Day 19 운동</button>
+            <button type="button" class="chip" data-wb="20" onclick="setWordbookFilter(20)">Day 20 쇼핑</button>
             <button type="button" class="chip" data-wb="33" onclick="setWordbookFilter(33)">Day 33 우주</button>
             <button type="button" class="chip" data-wb="34" onclick="setWordbookFilter(34)">Day 34 에너지</button>
             <button type="button" class="chip" data-wb="35" onclick="setWordbookFilter(35)">Day 35 교육</button>
@@ -1927,12 +1929,12 @@
       <div id="wb-grid" class="card-grid"></div>
       <div id="wb-empty-state" class="empty-state hidden">
         <p style="font-weight: 700; margin: 0;" id="wb-empty-msg">표시할 단어가 없습니다.</p>
-        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 915단어 보기</button>
+        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 945단어 보기</button>
       </div>
     </section>
 
     <footer class="source-footer">
-      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 06 Food · Day 07 Cooking · Day 08 House · Day 09 Transportation · Day 10 In the Office · Day 11 On the Road · Day 12 Housework &amp; Tools · Day 13 At the Supermarket · Day 14 Describing Things · Day 15 Senses · Day 16 Health &amp; Illness · Day 17 Travel · Day 18 Hobbies · Day 19 Sports · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World · 810단어) &amp; Lesson 1 Color Me Healthy · Lesson 2 How to Make Fruit Sweeter · Lesson 3 Cézanne's Apples · Lesson 4 A Strawberry and a Spy · Lesson 5 Supermarket vs. Store Prices · Lesson 6 The Grand Bazaar · Lesson 7 Music and Shopping (105단어) 총 915개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
+      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 06 Food · Day 07 Cooking · Day 08 House · Day 09 Transportation · Day 10 In the Office · Day 11 On the Road · Day 12 Housework &amp; Tools · Day 13 At the Supermarket · Day 14 Describing Things · Day 15 Senses · Day 16 Health &amp; Illness · Day 17 Travel · Day 18 Hobbies · Day 19 Sports · Day 20 Shopping · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World · 840단어) &amp; Lesson 1 Color Me Healthy · Lesson 2 How to Make Fruit Sweeter · Lesson 3 Cézanne's Apples · Lesson 4 A Strawberry and a Spy · Lesson 5 Supermarket vs. Store Prices · Lesson 6 The Grand Bazaar · Lesson 7 Music and Shopping (105단어) 총 945개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
     </footer>
   </div>
 
@@ -2900,7 +2902,37 @@
       { id: 912, day: 107, topic: `Music and Shopping`, topicKr: `Music and Shopping`, word: `prefer`, speakText: `prefer`, pos: `동사`, meaning: `선호하다`, accept: [`선호하다`, `더좋아하다`, `더바라다`], hint: `영영 풀이: to like something more — 다른 것보다 어느 한쪽을 더 좋아하고 고르는 것.` },
       { id: 913, day: 107, topic: `Music and Shopping`, topicKr: `Music and Shopping`, word: `employee`, speakText: `employee`, pos: `명사`, meaning: `직원`, accept: [`직원`, `종업원`, `회사원`, `근로자`], hint: `영영 풀이: a person who works and gets paid money for their work — 일을 하고 그 대가로 급여를 받는 사람.` },
       { id: 914, day: 107, topic: `Music and Shopping`, topicKr: `Music and Shopping`, word: `taste`, speakText: `taste`, pos: `명사`, meaning: `취향`, accept: [`취향`, `기호`, `안목`, `맛`], hint: `영영 풀이: the feeling that someone has about what they like — 어떤 사람이 좋아하는 것에 대해 느끼는 개인적 취향.` },
-      { id: 915, day: 107, topic: `Music and Shopping`, topicKr: `Music and Shopping`, word: `welcome`, speakText: `welcome`, pos: `형용사`, meaning: `환영받는`, accept: [`환영받는`, `기꺼이맞이하는`, `반가운`, `환영하다`], hint: `영영 풀이: making someone feel happy to come to a place — 어떤 곳에 찾아왔을 때 반갑고 기분 좋게 맞이받는 상태.` }
+      { id: 915, day: 107, topic: `Music and Shopping`, topicKr: `Music and Shopping`, word: `welcome`, speakText: `welcome`, pos: `형용사`, meaning: `환영받는`, accept: [`환영받는`, `기꺼이맞이하는`, `반가운`, `환영하다`], hint: `영영 풀이: making someone feel happy to come to a place — 어떤 곳에 찾아왔을 때 반갑고 기분 좋게 맞이받는 상태.` },
+      { id: 916, day: 20, topic: `Shopping`, topicKr: `쇼핑`, word: `store`, speakText: `store`, pos: `명사/동사`, meaning: `가게, 상점, 저장하다`, accept: [`가게`, `상점`, `매장`, `저장하다`, `보관하다`], hint: `물건을 진열해 손님에게 판매하는 상점이거나 물건·정보를 보관하는 뜻입니다.` },
+      { id: 917, day: 20, topic: `Shopping`, topicKr: `쇼핑`, word: `gift`, speakText: `gift`, pos: `명사`, meaning: `선물, 재능`, accept: [`선물`, `기프트`, `재능`, `타고난능력`], hint: `생일이나 특별한 날에 정성과 마음을 담아 다른 사람에게 주는 물건입니다.` },
+      { id: 918, day: 20, topic: `Shopping`, topicKr: `쇼핑`, word: `cheap`, speakText: `cheap`, pos: `형용사`, meaning: `값싼, 저렴한`, accept: [`값싼`, `싼`, `저렴한`, `가격이싼`], hint: `비슷한 다른 물건보다 가격이 훨씬 낮고 돈이 적게 드는 상태입니다.` },
+      { id: 919, day: 20, topic: `Shopping`, topicKr: `쇼핑`, word: `expensive`, speakText: `expensive`, pos: `형용사`, meaning: `비싼, 비용이 많이 드는`, accept: [`비싼`, `값비싼`, `비용이많이드는`, `고가인`], hint: `cheap(값싼)의 반대말로, 사려면 아주 많은 돈을 내야 하는 상태입니다.` },
+      { id: 920, day: 20, topic: `Shopping`, topicKr: `쇼핑`, word: `sale`, speakText: `sale`, pos: `명사`, meaning: `판매, 할인 판매, 세일`, accept: [`판매`, `할인판매`, `세일`, `특가판매`, `매출`], hint: `물건을 파는 일이나 정해진 기간 동안 값을 깎아 싸게 파는 행사입니다.` },
+      { id: 921, day: 20, topic: `Shopping`, topicKr: `쇼핑`, word: `sell`, speakText: `sell`, pos: `동사`, meaning: `팔다, 판매하다`, accept: [`팔다`, `판매하다`, `팔리다`, `매각하다`], hint: `돈을 받고 손님에게 상품이나 물건을 넘겨주는 상거래 동작입니다.` },
+      { id: 922, day: 20, topic: `Shopping`, topicKr: `쇼핑`, word: `choose`, speakText: `choose`, pos: `동사`, meaning: `고르다, 선택하다`, accept: [`고르다`, `선택하다`, `뽑다`, `결정하다`], hint: `여러 물건이나 방법 가운데 마음에 드는 하나를 살펴서 뽑는 것입니다.` },
+      { id: 923, day: 20, topic: `Shopping`, topicKr: `쇼핑`, word: `pay`, speakText: `pay`, pos: `동사/명사`, meaning: `지불하다, 값을 치르다, 급료`, accept: [`지불하다`, `값을치르다`, `결제하다`, `돈을내다`, `급료`, `임금`], hint: `가게에서 산 물건 값이나 서비스 요금을 현금이나 카드로 내는 것입니다.` },
+      { id: 924, day: 20, topic: `Shopping`, topicKr: `쇼핑`, word: `business`, speakText: `business`, pos: `명사`, meaning: `사업, 사업체, 업무`, accept: [`사업`, `사업체`, `기업`, `장사`, `업무`, `일`], hint: `이익을 내기 위해 물건을 팔거나 서비스를 제공하는 기업 활동이나 회사입니다.` },
+      { id: 925, day: 20, topic: `Shopping`, topicKr: `쇼핑`, word: `tax`, speakText: `tax`, pos: `명사/동사`, meaning: `세금, 세금을 매기다`, accept: [`세금`, `조세`, `부가세`, `세금을매기다`, `과세하다`], hint: `물건 값에 덧붙어 내거나 나라·지방 자치 단체가 공공을 위해 걷는 돈입니다.` },
+      { id: 926, day: 20, topic: `Shopping`, topicKr: `쇼핑`, word: `exchange`, speakText: `exchange`, pos: `동사/명사`, meaning: `교환하다, 환전하다, 교환`, accept: [`교환하다`, `맞바꾸다`, `환전하다`, `교환`, `환전`, `주고받다`], hint: `산 물건의 크기·색을 다른 것으로 바꾸거나 나라의 돈을 다른 화폐로 바꾸는 일입니다.` },
+      { id: 927, day: 20, topic: `Shopping`, topicKr: `쇼핑`, word: `select`, speakText: `select`, pos: `동사/형용사`, meaning: `선택하다, 선발하다, 엄선된`, accept: [`선택하다`, `고르다`, `선발하다`, `엄선된`, `선별하다`], hint: `여럿 중에서 기준에 맞게 신중하게 살펴 뽑고 고르는 뜻입니다.` },
+      { id: 928, day: 20, topic: `Shopping`, topicKr: `쇼핑`, word: `goods`, speakText: `goods`, pos: `명사`, meaning: `상품, 물품, 재화`, accept: [`상품`, `물품`, `제품`, `재화`, `물건`, `굿즈`], hint: `상점이나 온라인에서 사고팔기 위해 만들어 내놓은 물건 전체입니다.` },
+      { id: 929, day: 20, topic: `Shopping`, topicKr: `쇼핑`, word: `tag`, speakText: `tag`, pos: `명사/동사`, meaning: `꼬리표, 가격표, 태그`, accept: [`꼬리표`, `가격표`, `이름표`, `태그`, `꼬리표를붙이다`], hint: `옷이나 가방에 달려 가격·크기·재질 등을 적어 놓은 작은 표입니다.` },
+      { id: 930, day: 20, topic: `Shopping`, topicKr: `쇼핑`, word: `medium`, speakText: `medium`, pos: `형용사/명사`, meaning: `중간의, 보통 크기의, 매체`, accept: [`중간의`, `보통크기의`, `보통`, `중간`, `미디엄`, `매체`], hint: `크기나 정도가 스몰(작음)과 라지(큼) 사이의 알맞은 중간 사이즈입니다.` },
+      { id: 931, day: 20, topic: `Shopping`, topicKr: `쇼핑`, word: `cash`, speakText: `cash`, pos: `명사/동사`, meaning: `현금, 현금으로 바꾸다`, accept: [`현금`, `지폐`, `동전`, `현찰`, `현금으로바꾸다`], hint: `신용카드나 모바일 결제가 아니라 지폐와 동전으로 직접 내는 돈입니다.` },
+      { id: 932, day: 20, topic: `Shopping`, topicKr: `쇼핑`, word: `change`, speakText: `change`, pos: `명사/동사`, meaning: `거스름돈, 잔돈, 바꾸다`, accept: [`거스름돈`, `잔돈`, `동전`, `변화`, `바꾸다`, `갈아입다`], hint: `물건 값보다 큰 돈을 내고 돌려받는 돈이거나 상태·옷 등을 바꾸는 것입니다.` },
+      { id: 933, day: 20, topic: `Shopping`, topicKr: `쇼핑`, word: `customer`, speakText: `customer`, pos: `명사`, meaning: `손님, 고객, 단골`, accept: [`손님`, `고객`, `소비자`, `구매자`, `단골`], hint: `가게나 백화점, 음식점에 들러 물건을 사거나 서비스를 이용하는 사람입니다.` },
+      { id: 934, day: 20, topic: `Shopping`, topicKr: `쇼핑`, word: `display`, speakText: `display`, pos: `동사/명사`, meaning: `진열하다, 전시하다, 진열`, accept: [`진열하다`, `전시하다`, `보여주다`, `진열`, `전시`, `화면`], hint: `손님이 잘 볼 수 있게 상품을 매장 선반이나 쇼윈도에 보기 좋게 놓아두는 것입니다.` },
+      { id: 935, day: 20, topic: `Shopping`, topicKr: `쇼핑`, word: `stand`, speakText: `stand`, pos: `명사/동사`, meaning: `가판대, 매점, 서다, 참다`, accept: [`가판대`, `매점`, `진열대`, `관람석`, `서다`, `참다`, `견디다`], hint: `거리나 행사장에서 물건·간식을 파는 작은 노점대나 받침대, 또는 서 있다라는 뜻입니다.` },
+      { id: 936, day: 20, topic: `Shopping`, topicKr: `쇼핑`, word: `retail`, speakText: `retail`, pos: `명사/형용사/동사`, meaning: `소매, 소매의, 소매하다`, accept: [`소매`, `소매업`, `소매의`, `소매하다`, `소매가격`], hint: `도매와 달리 일반 소비자에게 물건을 하나씩 낱개로 직접 파는 판매 방식입니다.` },
+      { id: 937, day: 20, topic: `Shopping`, topicKr: `쇼핑`, word: `discount`, speakText: `discount`, pos: `명사/동사`, meaning: `할인, 할인하다`, accept: [`할인`, `에누리`, `할인하다`, `값을깎다`], hint: `원래 정해진 가격에서 일정 금액이나 비율만큼 값을 내려 싸게 파는 것입니다.` },
+      { id: 938, day: 20, topic: `Shopping`, topicKr: `쇼핑`, word: `receipt`, speakText: `receipt`, pos: `명사`, meaning: `영수증`, accept: [`영수증`, `수령`, `계산서`], hint: `물건을 사고 돈을 지불했다는 증거로 가게에서 발급해 주는 종이입니다.` },
+      { id: 939, day: 20, topic: `Shopping`, topicKr: `쇼핑`, word: `brand-name`, speakText: `brand name`, pos: `형용사/명사`, meaning: `유명 상표의, 브랜드의`, accept: [`유명상표의`, `브랜드의`, `유명브랜드의`, `상표명`, `브랜드명`], hint: `많은 사람이 잘 알고 신뢰하는 유명한 회사 이름이나 상표가 붙은 상품입니다.` },
+      { id: 940, day: 20, topic: `Shopping`, topicKr: `쇼핑`, word: `auction`, speakText: `auction`, pos: `명사/동사`, meaning: `경매, 경매에 부치다`, accept: [`경매`, `공매`, `경매에부치다`, `경매하다`], hint: `여러 사람이 가격을 부르다가 가장 높은 값을 제시한 사람에게 물건을 파는 방식입니다.` },
+      { id: 941, day: 20, topic: `Shopping`, topicKr: `쇼핑`, word: `reasonable`, speakText: `reasonable`, pos: `형용사`, meaning: `(가격이) 적당한, 합리적인`, accept: [`적당한`, `가격이적당한`, `합리적인`, `타당한`, `알맞은`], hint: `너무 비싸지 않고 품질에 비해 가격이나 생각이 알맞고 이치에 맞는 상태입니다.` },
+      { id: 942, day: 20, topic: `Shopping`, topicKr: `쇼핑`, word: `catalog`, speakText: `catalog`, pos: `명사`, meaning: `상품 목록, 카탈로그`, accept: [`상품목록`, `카탈로그`, `안내책자`, `목록`, `도서목록`], hint: `가게에서 파는 여러 물건의 사진·설명·가격을 순서대로 모아 정리한 목록 책자입니다.` },
+      { id: 943, day: 20, topic: `Shopping`, topicKr: `쇼핑`, word: `quality`, speakText: `quality`, pos: `명사`, meaning: `품질, 질, 특성`, accept: [`품질`, `질`, `우수성`, `특성`, `자질`], hint: `물건이 얼마나 튼튼하고 훌륭하게 잘 만들어졌는지 나타내는 수준과 상태입니다.` },
+      { id: 944, day: 20, topic: `Shopping`, topicKr: `쇼핑`, word: `look around`, speakText: `look around`, pos: `숙어/표현`, meaning: `둘러보다, 구경하다`, accept: [`둘러보다`, `구경하다`, `돌아보다`, `살펴보다`], hint: `가게에 들어가 물건을 바로 사기보다 여기저기 천천히 구경하며 살펴보는 표현입니다.` },
+      { id: 945, day: 20, topic: `Shopping`, topicKr: `쇼핑`, word: `drop by`, speakText: `drop by`, pos: `숙어/표현`, meaning: `잠깐 들르다`, accept: [`잠깐들르다`, `잠시들르다`, `들르다`, `잠깐방문하다`], hint: `지나가는 길에 오래 머물지 않고 가볍게 잠깐 들러 얼굴을 보거나 볼일을 보는 표현입니다.` }
     ];
 
     const DAY_INFO = {
@@ -2923,6 +2955,7 @@
       17: { en: `Travel`, kr: `여행` },
       18: { en: `Hobbies`, kr: `취미` },
       19: { en: `Sports`, kr: `운동` },
+      20: { en: `Shopping`, kr: `쇼핑` },
       33: { en: `Space`, kr: `우주` },
       34: { en: `Energy`, kr: `에너지` },
       35: { en: `Education`, kr: `교육` },
