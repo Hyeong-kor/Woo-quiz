@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="artifact-type" content="tool">
   <meta name="design-style" content="sticker">
-  <title>영어 단어 듣기 퀴즈 — Day 01~22, 33~40 · Lesson 1~8</title>
+  <title>영어 단어 듣기 퀴즈 — Day 01~23, 33~40 · Lesson 1~9</title>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
   <style>
@@ -1535,10 +1535,10 @@
             <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
             <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
           </svg>
-          <span>Previous Check (Day 01–22, 33–40) · Lesson 1–8</span>
+          <span>Previous Check (Day 01–23, 33–40) · Lesson 1–9</span>
         </div>
         <h1 class="display">영단어 <em>듣기</em> 퀴즈</h1>
-        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day(01~22, 33~40 · 900단어)와 Lesson(Lesson 1~8 · 120단어) 총 1020개 단어를 따로 또는 함께 선택해 테스트할 수 있습니다. Lesson은 발음·뜻 랜덤 출제와 스펠링 테스트를 지원합니다.</p>
+        <p class="subtitle">컴퓨터가 읽어주는 영어 발음을 듣고 한국어 뜻을 맞혀보세요. Day(01~23, 33~40 · 930단어)와 Lesson(Lesson 1~9 · 135단어) 총 1065개 단어를 따로 또는 함께 선택해 테스트할 수 있습니다. Lesson은 발음·뜻 랜덤 출제와 스펠링 테스트를 지원합니다.</p>
       </div>
 
       <nav class="segmented" aria-label="화면 전환">
@@ -1601,13 +1601,13 @@
         <div class="control-group">
           <span class="field-label">
             <span>출제 범위 (Day / Lesson 선택)</span>
-            <span id="pool-size-label">1020단어 선택됨</span>
+            <span id="pool-size-label">1065단어 선택됨</span>
           </span>
           <div class="chip-row" id="day-filter-chips">
             <button type="button" class="chip selected" data-day="all" onclick="toggleDayFilter('all')">전체 (Day + Lesson)</button>
             <button type="button" class="chip" data-day="group-day" onclick="toggleDayFilter('group-day')">Day 전체</button>
             <button type="button" class="chip" data-day="group-lesson" onclick="toggleDayFilter('group-lesson')">Lesson 전체</button>
-            <div class="chip-group-heading"><span>Day</span><span>900단어</span></div>
+            <div class="chip-group-heading"><span>Day</span><span>930단어</span></div>
             <button type="button" class="chip selected" data-day="1" onclick="toggleDayFilter(1)">Day 01 성격</button>
             <button type="button" class="chip selected" data-day="2" onclick="toggleDayFilter(2)">Day 02 사람 묘사</button>
             <button type="button" class="chip selected" data-day="3" onclick="toggleDayFilter(3)">Day 03 감정</button>
@@ -1630,6 +1630,7 @@
             <button type="button" class="chip selected" data-day="20" onclick="toggleDayFilter(20)">Day 20 쇼핑</button>
             <button type="button" class="chip selected" data-day="21" onclick="toggleDayFilter(21)">Day 21 식당</button>
             <button type="button" class="chip selected" data-day="22" onclick="toggleDayFilter(22)">Day 22 해변</button>
+            <button type="button" class="chip selected" data-day="23" onclick="toggleDayFilter(23)">Day 23 특별한 날</button>
             <button type="button" class="chip selected" data-day="33" onclick="toggleDayFilter(33)">Day 33 우주</button>
             <button type="button" class="chip selected" data-day="34" onclick="toggleDayFilter(34)">Day 34 에너지</button>
             <button type="button" class="chip selected" data-day="35" onclick="toggleDayFilter(35)">Day 35 교육</button>
@@ -1638,7 +1639,7 @@
             <button type="button" class="chip selected" data-day="38" onclick="toggleDayFilter(38)">Day 38 정치·법률</button>
             <button type="button" class="chip selected" data-day="39" onclick="toggleDayFilter(39)">Day 39 역사·종교</button>
             <button type="button" class="chip selected" data-day="40" onclick="toggleDayFilter(40)">Day 40 세계</button>
-            <div class="chip-group-heading"><span>Lesson</span><span>120단어</span></div>
+            <div class="chip-group-heading"><span>Lesson</span><span>135단어</span></div>
             <button type="button" class="chip selected chip-lesson-wide" data-day="101" onclick="toggleDayFilter(101)">Lesson 1 · Color Me Healthy (15)</button>
             <button type="button" class="chip selected chip-lesson-wide" data-day="102" onclick="toggleDayFilter(102)">Lesson 2 · How to Make Fruit Sweeter (15)</button>
             <button type="button" class="chip selected chip-lesson-wide" data-day="103" onclick="toggleDayFilter(103)">Lesson 3 · Cézanne's Apples (15)</button>
@@ -1647,6 +1648,7 @@
             <button type="button" class="chip selected chip-lesson-wide" data-day="106" onclick="toggleDayFilter(106)">Lesson 6 · The Grand Bazaar (15)</button>
             <button type="button" class="chip selected chip-lesson-wide" data-day="107" onclick="toggleDayFilter(107)">Lesson 7 · Music and Shopping (15)</button>
             <button type="button" class="chip selected chip-lesson-wide" data-day="108" onclick="toggleDayFilter(108)">Lesson 8 · Everyday Market Items in Art (15)</button>
+            <button type="button" class="chip selected chip-lesson-wide" data-day="109" onclick="toggleDayFilter(109)">Lesson 9 · How Snow Works (15)</button>
             <button type="button" class="chip" id="chip-mistakes-only" data-day="mistakes" onclick="toggleDayFilter('mistakes')">오답만 복습</button>
           </div>
         </div>
@@ -1874,9 +1876,9 @@
         <div class="control-group" style="margin-bottom: 0;">
           <span class="field-label">단어장 필터</span>
           <div class="chip-row" id="wb-filter-chips">
-            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (1020)</button>
-            <button type="button" class="chip" data-wb="group-day" onclick="setWordbookFilter('group-day')">Day 전체 (900)</button>
-            <button type="button" class="chip" data-wb="group-lesson" onclick="setWordbookFilter('group-lesson')">Lesson 전체 (120)</button>
+            <button type="button" class="chip selected" data-wb="all" onclick="setWordbookFilter('all')">전체 (1065)</button>
+            <button type="button" class="chip" data-wb="group-day" onclick="setWordbookFilter('group-day')">Day 전체 (930)</button>
+            <button type="button" class="chip" data-wb="group-lesson" onclick="setWordbookFilter('group-lesson')">Lesson 전체 (135)</button>
             <button type="button" class="chip" data-wb="1" onclick="setWordbookFilter(1)">Day 01 성격</button>
             <button type="button" class="chip" data-wb="2" onclick="setWordbookFilter(2)">Day 02 사람 묘사</button>
             <button type="button" class="chip" data-wb="3" onclick="setWordbookFilter(3)">Day 03 감정</button>
@@ -1899,6 +1901,7 @@
             <button type="button" class="chip" data-wb="20" onclick="setWordbookFilter(20)">Day 20 쇼핑</button>
             <button type="button" class="chip" data-wb="21" onclick="setWordbookFilter(21)">Day 21 식당</button>
             <button type="button" class="chip" data-wb="22" onclick="setWordbookFilter(22)">Day 22 해변</button>
+            <button type="button" class="chip" data-wb="23" onclick="setWordbookFilter(23)">Day 23 특별한 날</button>
             <button type="button" class="chip" data-wb="33" onclick="setWordbookFilter(33)">Day 33 우주</button>
             <button type="button" class="chip" data-wb="34" onclick="setWordbookFilter(34)">Day 34 에너지</button>
             <button type="button" class="chip" data-wb="35" onclick="setWordbookFilter(35)">Day 35 교육</button>
@@ -1915,6 +1918,7 @@
             <button type="button" class="chip" data-wb="106" onclick="setWordbookFilter(106)">Lesson 6 The Grand Bazaar</button>
             <button type="button" class="chip" data-wb="107" onclick="setWordbookFilter(107)">Lesson 7 Music and Shopping</button>
             <button type="button" class="chip" data-wb="108" onclick="setWordbookFilter(108)">Lesson 8 Everyday Market Items in Art</button>
+            <button type="button" class="chip" data-wb="109" onclick="setWordbookFilter(109)">Lesson 9 How Snow Works</button>
             <button type="button" class="chip" data-wb="mistakes" onclick="setWordbookFilter('mistakes')">오답 노트</button>
           </div>
         </div>
@@ -1935,12 +1939,12 @@
       <div id="wb-grid" class="card-grid"></div>
       <div id="wb-empty-state" class="empty-state hidden">
         <p style="font-weight: 700; margin: 0;" id="wb-empty-msg">표시할 단어가 없습니다.</p>
-        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 1020단어 보기</button>
+        <button type="button" class="btn btn-primary" onclick="setWordbookFilter('all')">전체 1065단어 보기</button>
       </div>
     </section>
 
     <footer class="source-footer">
-      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 06 Food · Day 07 Cooking · Day 08 House · Day 09 Transportation · Day 10 In the Office · Day 11 On the Road · Day 12 Housework &amp; Tools · Day 13 At the Supermarket · Day 14 Describing Things · Day 15 Senses · Day 16 Health &amp; Illness · Day 17 Travel · Day 18 Hobbies · Day 19 Sports · Day 20 Shopping · Day 21 At the Restaurant · Day 22 At the Beach · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World · 900단어) &amp; Lesson 1 Color Me Healthy · Lesson 2 How to Make Fruit Sweeter · Lesson 3 Cézanne's Apples · Lesson 4 A Strawberry and a Spy · Lesson 5 Supermarket vs. Store Prices · Lesson 6 The Grand Bazaar · Lesson 7 Music and Shopping · Lesson 8 Everyday Market Items in Art (120단어) 총 1020개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
+      출처: 사용자 제공 교과서 Previous Check (Day 01 Characters · Day 02 Describing People · Day 03 Emotions · Day 04 Jobs · Day 05 Clothes · Day 06 Food · Day 07 Cooking · Day 08 House · Day 09 Transportation · Day 10 In the Office · Day 11 On the Road · Day 12 Housework &amp; Tools · Day 13 At the Supermarket · Day 14 Describing Things · Day 15 Senses · Day 16 Health &amp; Illness · Day 17 Travel · Day 18 Hobbies · Day 19 Sports · Day 20 Shopping · Day 21 At the Restaurant · Day 22 At the Beach · Day 23 Special Days · Day 33 Space · Day 34 Energy · Day 35 Education · Day 36 School · Day 37 Society &amp; Economy · Day 38 Politics &amp; Law · Day 39 History &amp; Religion · Day 40 The World · 930단어) &amp; Lesson 1 Color Me Healthy · Lesson 2 How to Make Fruit Sweeter · Lesson 3 Cézanne's Apples · Lesson 4 A Strawberry and a Spy · Lesson 5 Supermarket vs. Store Prices · Lesson 6 The Grand Bazaar · Lesson 7 Music and Shopping · Lesson 8 Everyday Market Items in Art · Lesson 9 How Snow Works (135단어) 총 1065개 영단어 · 음성 합성은 브라우저 내장 Web Speech API를 사용합니다.
     </footer>
   </div>
 
@@ -3013,7 +3017,52 @@
       { id: 1017, day: 22, topic: `At the Beach`, topicKr: `해변`, word: `expose`, speakText: `expose`, pos: `동사`, meaning: `노출시키다, 드러내다, 폭로하다`, accept: [`노출시키다`, `노출하다`, `드러내다`, `폭로하다`, `쬐다`], hint: `가려져 있던 피부를 햇볕에 그대로 드러내거나 숨겨진 사실을 밝히는 동사입니다.` },
       { id: 1018, day: 22, topic: `At the Beach`, topicKr: `해변`, word: `all day long`, speakText: `all day long`, pos: `숙어/표현`, meaning: `하루 종일`, accept: [`하루종일`, `온종일`, `내내`, `종일`], hint: `아침부터 밤까지 쉬지 않고 하루 온종일 내내 이어졌음을 강조하는 표현입니다.` },
       { id: 1019, day: 22, topic: `At the Beach`, topicKr: `해변`, word: `look forward to ~ing`, speakText: `look forward to doing something`, pos: `숙어/표현`, meaning: `~하기를 고대하다, 학수고대하다`, accept: [`~하기를 고대하다`, `하기를고대하다`, `고대하다`, `학수고대하다`, `기대하다`, `손꼽아기다리다`], hint: `다가올 휴가나 즐거운 일을 설레는 마음으로 몹시 손꼽아 기다린다는 표현입니다.` },
-      { id: 1020, day: 22, topic: `At the Beach`, topicKr: `해변`, word: `throw away`, speakText: `throw away`, pos: `숙어/표현`, meaning: `버리다, 내던지다`, accept: [`버리다`, `내던지다`, `내다버리다`, `폐기하다`], hint: `해변에 남은 쓰레기를 아무 데나 두지 않고 쓰레기통에 깔끔히 버릴 때 쓰는 표현입니다.` }
+      { id: 1020, day: 22, topic: `At the Beach`, topicKr: `해변`, word: `throw away`, speakText: `throw away`, pos: `숙어/표현`, meaning: `버리다, 내던지다`, accept: [`버리다`, `내던지다`, `내다버리다`, `폐기하다`], hint: `해변에 남은 쓰레기를 아무 데나 두지 않고 쓰레기통에 깔끔히 버릴 때 쓰는 표현입니다.` },
+      { id: 1021, day: 23, topic: `Special Days`, topicKr: `특별한 날`, word: `festival`, speakText: `festival`, pos: `명사`, meaning: `축제, 잔치`, accept: [`축제`, `잔치`, `페스티벌`, `기념제`], hint: `많은 사람이 모여 즐기는 음악회나 지역·전통 기념 축제입니다.` },
+      { id: 1022, day: 23, topic: `Special Days`, topicKr: `특별한 날`, word: `Valentine`, speakText: `Valentine`, pos: `명사`, meaning: `밸런타인데이, 연인`, accept: [`밸런타인데이`, `발렌타인데이`, `밸런타인`, `발렌타인`, `연인`], hint: `2월 14일에 사랑하는 사람에게 초콜릿이나 카드를 전하는 특별한 날이나 연인입니다.` },
+      { id: 1023, day: 23, topic: `Special Days`, topicKr: `특별한 날`, word: `blow`, speakText: `blow`, pos: `동사`, meaning: `불다, (촛불을) 끄다`, accept: [`불다`, `촛불을끄다`, `불어끄다`, `바람이불다`], hint: `생일 케이크의 촛불을 입으로 후 불어 끄거나 바람이 세게 부는 동작입니다.` },
+      { id: 1024, day: 23, topic: `Special Days`, topicKr: `특별한 날`, word: `Christmas`, speakText: `Christmas`, pos: `명사`, meaning: `크리스마스, 성탄절`, accept: [`크리스마스`, `성탄절`, `엑스마스`], hint: `매년 12월 25일, 트리를 꾸미고 선물을 나누며 기념하는 명절입니다.` },
+      { id: 1025, day: 23, topic: `Special Days`, topicKr: `특별한 날`, word: `candy`, speakText: `candy`, pos: `명사`, meaning: `사탕, 캔디`, accept: [`사탕`, `캔디`, `과자`], hint: `할로윈이나 특별한 날에 아이들이 받고 좋아하는 달콤한 사탕입니다.` },
+      { id: 1026, day: 23, topic: `Special Days`, topicKr: `특별한 날`, word: `year`, speakText: `year`, pos: `명사`, meaning: `해, 년, 1년`, accept: [`해`, `년`, `1년`, `연도`, `한해`], hint: `1월부터 12월까지 열두 달(365일)이 지나는 한 해의 단위입니다.` },
+      { id: 1027, day: 23, topic: `Special Days`, topicKr: `특별한 날`, word: `wish`, speakText: `wish`, pos: `명사/동사`, meaning: `소원, 바라다, 기원하다`, accept: [`소원`, `바람`, `희망`, `바라다`, `기원하다`, `원하다`], hint: `생일 촛불을 끄거나 새해를 맞이하며 마음속으로 간절히 바라는 소원입니다.` },
+      { id: 1028, day: 23, topic: `Special Days`, topicKr: `특별한 날`, word: `mask`, speakText: `mask`, pos: `명사`, meaning: `가면, 마스크`, accept: [`가면`, `탈`, `마스크`, `복면`], hint: `얼굴을 가리거나 변장·분장을 하기 위해 쓰는 가면이나 마스크입니다.` },
+      { id: 1029, day: 23, topic: `Special Days`, topicKr: `특별한 날`, word: `celebrate`, speakText: `celebrate`, pos: `동사`, meaning: `축하하다, 기념하다`, accept: [`축하하다`, `기념하다`, `축하파티를하다`], hint: `생일, 기념일, 명절 같은 기쁜 날을 맞아 함께 파티를 열고 즐겁게 기념하는 것입니다.` },
+      { id: 1030, day: 23, topic: `Special Days`, topicKr: `특별한 날`, word: `gather`, speakText: `gather`, pos: `동사/명사`, meaning: `모이다, 모으다, 모임`, accept: [`모이다`, `모으다`, `수집하다`, `모임`, `집합하다`], hint: `명절이나 잔치에 가족과 친구들이 한곳으로 모두 모여드는 동작입니다.` },
+      { id: 1031, day: 23, topic: `Special Days`, topicKr: `특별한 날`, word: `honeymoon`, speakText: `honeymoon`, pos: `명사`, meaning: `신혼여행`, accept: [`신혼여행`, `허니문`], hint: `결혼식을 올린 신랑과 신부가 축하하며 함께 떠나는 첫 여행입니다.` },
+      { id: 1032, day: 23, topic: `Special Days`, topicKr: `특별한 날`, word: `Easter`, speakText: `Easter`, pos: `명사`, meaning: `부활절`, accept: [`부활절`, `이스터`], hint: `봄철에 색칠한 달걀을 숨기고 찾으며 기념하는 서양의 명절입니다.` },
+      { id: 1033, day: 23, topic: `Special Days`, topicKr: `특별한 날`, word: `hide`, speakText: `hide`, pos: `동사`, meaning: `숨기다, 숨다`, accept: [`숨기다`, `감추다`, `숨다`, `피하다`], hint: `부활절 달걀 찾기처럼 남이 못 보게 물건을 감추거나 몸을 숨기는 동작입니다.` },
+      { id: 1034, day: 23, topic: `Special Days`, topicKr: `특별한 날`, word: `invitation`, speakText: `invitation`, pos: `명사`, meaning: `초대, 초대장`, accept: [`초대`, `초대장`, `초청장`, `청첩장`], hint: `파티나 결혼식, 행사에 와 달라고 시간과 장소를 적어 보내는 카드입니다.` },
+      { id: 1035, day: 23, topic: `Special Days`, topicKr: `특별한 날`, word: `Eve`, speakText: `Eve`, pos: `명사`, meaning: `전날 밤, 이브`, accept: [`전날밤`, `전날`, `이브`, `크리스마스이브`], hint: `크리스마스나 새해 같은 특별한 날이 오기 바로 하루 전날이나 그날 밤입니다.` },
+      { id: 1036, day: 23, topic: `Special Days`, topicKr: `특별한 날`, word: `decorate`, speakText: `decorate`, pos: `동사`, meaning: `장식하다, 꾸미다`, accept: [`장식하다`, `꾸미다`, `치장하다`], hint: `방이나 트리에 풍선, 전구, 리본을 달아 예쁘고 화려하게 꾸미는 일입니다.` },
+      { id: 1037, day: 23, topic: `Special Days`, topicKr: `특별한 날`, word: `witch`, speakText: `witch`, pos: `명사`, meaning: `마녀`, accept: [`마녀`, `여자마법사`], hint: `할로윈 이야기에서 뾰족한 모자를 쓰고 빗자루를 타고 다니는 마법사입니다.` },
+      { id: 1038, day: 23, topic: `Special Days`, topicKr: `특별한 날`, word: `trick`, speakText: `trick`, pos: `명사/동사`, meaning: `장난, 속임수, 속이다`, accept: [`장난`, `속임수`, `마술`, `비결`, `속이다`, `장난치다`], hint: `할로윈의 ‘trick or treat’처럼 남에게 치는 짓궂은 장난이나 교묘한 속임수입니다.` },
+      { id: 1039, day: 23, topic: `Special Days`, topicKr: `특별한 날`, word: `costume`, speakText: `costume`, pos: `명사`, meaning: `의상, 분장 복장`, accept: [`의상`, `분장복장`, `복장`, `코스튬`, `분장옷`], hint: `할로윈 파티나 공연에서 특정 인물·동물로 변신하려고 입는 특별한 옷입니다.` },
+      { id: 1040, day: 23, topic: `Special Days`, topicKr: `특별한 날`, word: `turkey`, speakText: `turkey`, pos: `명사`, meaning: `칠면조`, accept: [`칠면조`, `칠면조고기`], hint: `추수감사절 식탁에 구워 올리는 크고 둥근 새이자 그 고기 요리입니다.` },
+      { id: 1041, day: 23, topic: `Special Days`, topicKr: `특별한 날`, word: `anniversary`, speakText: `anniversary`, pos: `명사`, meaning: `기념일`, accept: [`기념일`, `주년`, `결혼기념일`], hint: `결혼식이나 개교처럼 중요한 사건이 있었던 날을 매년 다시 돌아와 기념하는 날입니다.` },
+      { id: 1042, day: 23, topic: `Special Days`, topicKr: `특별한 날`, word: `congratulate`, speakText: `congratulate`, pos: `동사`, meaning: `축하하다`, accept: [`축하하다`, `축하해주다`, `경하하다`], hint: `졸업, 생일, 우승 등 기쁜 일이 생긴 사람에게 진심으로 축하의 말을 전하는 것입니다.` },
+      { id: 1043, day: 23, topic: `Special Days`, topicKr: `특별한 날`, word: `Thanksgiving`, speakText: `Thanksgiving`, pos: `명사`, meaning: `추수감사절`, accept: [`추수감사절`, `감사절`], hint: `한 해의 풍성한 수확에 감사하며 가족이 모여 칠면조를 먹는 명절입니다.` },
+      { id: 1044, day: 23, topic: `Special Days`, topicKr: `특별한 날`, word: `Halloween`, speakText: `Halloween`, pos: `명사`, meaning: `할로윈`, accept: [`할로윈`, `핼러윈`, `할로윈데이`], hint: `10월 31일 밤에 분장 의상을 입고 호박 등불을 꾸미며 사탕을 받는 축제일입니다.` },
+      { id: 1045, day: 23, topic: `Special Days`, topicKr: `특별한 날`, word: `reindeer`, speakText: `reindeer`, pos: `명사`, meaning: `순록`, accept: [`순록`, `사슴`], hint: `크리스마스 이야기에 산타클로스의 썰매를 끄는 크고 멋진 뿔이 달린 사슴입니다.` },
+      { id: 1046, day: 23, topic: `Special Days`, topicKr: `특별한 날`, word: `lantern`, speakText: `lantern`, pos: `명사`, meaning: `등불, 랜턴, 초롱`, accept: [`등불`, `랜턴`, `초롱`, `등`, `호박등`], hint: `어두운 밤이나 축제 때 안에 불빛을 넣어 들고 다니거나 매달아 밝히는 등입니다.` },
+      { id: 1047, day: 23, topic: `Special Days`, topicKr: `특별한 날`, word: `stuff`, speakText: `stuff`, pos: `명사/동사`, meaning: `물건, 것들, 속을 채우다`, accept: [`물건`, `것들`, `소지품`, `재료`, `속을채우다`, `채우다`], hint: `여러 가지 물건을 통틀어 이르거나 칠면조·인형 속에 재료를 꽉 채워 넣는 뜻입니다.` },
+      { id: 1048, day: 23, topic: `Special Days`, topicKr: `특별한 날`, word: `crowded`, speakText: `crowded`, pos: `형용사`, meaning: `붐비는, 혼잡한`, accept: [`붐비는`, `혼잡한`, `복잡한`, `사람이많은`, `꽉찬`], hint: `축제나 행사장에 구경 온 사람들이 잔뜩 몰려들어 발 디딜 틈 없이 복잡한 상태입니다.` },
+      { id: 1049, day: 23, topic: `Special Days`, topicKr: `특별한 날`, word: `take place`, speakText: `take place`, pos: `숙어/표현`, meaning: `개최되다, 일어나다`, accept: [`개최되다`, `일어나다`, `열리다`, `벌어지다`], hint: `축제나 경기, 회의 같은 행사가 정해진 날짜와 장소에서 열리고 진행된다는 표현입니다.` },
+      { id: 1050, day: 23, topic: `Special Days`, topicKr: `특별한 날`, word: `be similar to`, speakText: `be similar to`, pos: `숙어/표현`, meaning: `~와 비슷하다`, accept: [`~와 비슷하다`, `~과 비슷하다`, `와비슷하다`, `과비슷하다`, `비슷하다`, `닮았다`], hint: `두 명절이나 풍습, 물건이 똑같지는 않지만 여러 특징이 서로 닮았을 때 씁니다.` },
+      { id: 1051, day: 109, topic: `How Snow Works`, topicKr: `How Snow Works`, word: `science`, speakText: `science`, pos: `명사`, meaning: `과학`, accept: [`과학`, `자연과학`, `사이언스`], hint: `영영 풀이: the study of nature through experiments — 실험과 관찰을 통해 자연을 탐구하는 학문.` },
+      { id: 1052, day: 109, topic: `How Snow Works`, topicKr: `How Snow Works`, word: `form`, speakText: `form`, pos: `동사`, meaning: `구성되다`, accept: [`구성되다`, `형성되다`, `이루어지다`, `만들어지다`, `형태`], hint: `영영 풀이: to be made from — 어떤 재료나 요소로 이루어지고 만들어지는 것.` },
+      { id: 1053, day: 109, topic: `How Snow Works`, topicKr: `How Snow Works`, word: `drop`, speakText: `drop`, pos: `명사`, meaning: `(액체) 방울`, accept: [`액체방울`, `방울`, `물방울`, `한방울`], hint: `영영 풀이: a tiny amount of liquid that is usually round in shape — 보통 둥근 모양을 띤 아주 작은 액체 방울.` },
+      { id: 1054, day: 109, topic: `How Snow Works`, topicKr: `How Snow Works`, word: `heavy`, speakText: `heavy`, pos: `형용사`, meaning: `무거운`, accept: [`무거운`, `묵직한`, `심한`], hint: `영영 풀이: having a lot of weight — 무게가 많이 나가는 상태.` },
+      { id: 1055, day: 109, topic: `How Snow Works`, topicKr: `How Snow Works`, word: `case`, speakText: `case`, pos: `명사`, meaning: `경우, 예시`, accept: [`경우`, `예시`, `사례`, `상황`], hint: `영영 풀이: a situation — 어떤 일이나 조건이 놓여 있는 특정한 상황이나 사례.` },
+      { id: 1056, day: 109, topic: `How Snow Works`, topicKr: `How Snow Works`, word: `sleet`, speakText: `sleet`, pos: `명사`, meaning: `진눈깨비`, accept: [`진눈깨비`, `얼음비`, `눈비`], hint: `영영 풀이: frozen rain — 내리다가 차가운 공기에 얼어붙은 비나 눈이 섞인 비.` },
+      { id: 1057, day: 109, topic: `How Snow Works`, topicKr: `How Snow Works`, word: `freeze`, speakText: `freeze`, pos: `동사`, meaning: `얼다`, accept: [`얼다`, `얼리다`, `얼어붙다`, `결빙하다`], hint: `영영 풀이: to become solid due to very cold temperatures — 매우 낮은 온도 때문에 딱딱한 고체로 얼어붙는 것.` },
+      { id: 1058, day: 109, topic: `How Snow Works`, topicKr: `How Snow Works`, word: `reach`, speakText: `reach`, pos: `동사`, meaning: `도달하다, 다다르다`, accept: [`도달하다`, `다다르다`, `도착하다`, `이르다`, `닿다`], hint: `영영 풀이: to arrive at — 어떤 장소나 높이에 마침내 도착하고 다다르는 것.` },
+      { id: 1059, day: 109, topic: `How Snow Works`, topicKr: `How Snow Works`, word: `snowflake`, speakText: `snowflake`, pos: `명사`, meaning: `눈꽃`, accept: [`눈꽃`, `눈송이`, `눈결정`], hint: `영영 풀이: a flake of snow that has a beautiful feathery design — 깃털처럼 아름다운 무늬를 가진 눈 송이·눈꽃.` },
+      { id: 1060, day: 109, topic: `How Snow Works`, topicKr: `How Snow Works`, word: `powdery`, speakText: `powdery`, pos: `형용사`, meaning: `가루 같은`, accept: [`가루같은`, `보슬보슬한`, `분말같은`, `가루모양의`], hint: `영영 풀이: feeling and looking like flour — 밀가루처럼 보송보송하고 고운 가루 느낌의.` },
+      { id: 1061, day: 109, topic: `How Snow Works`, topicKr: `How Snow Works`, word: `fluffy`, speakText: `fluffy`, pos: `형용사`, meaning: `솜털 같은`, accept: [`솜털같은`, `푹신한`, `부슬부슬한`, `보드라운`], hint: `영영 풀이: being light and soft like cotton — 솜처럼 가볍고 부드럽고 폭신한 상태.` },
+      { id: 1062, day: 109, topic: `How Snow Works`, topicKr: `How Snow Works`, word: `moisture`, speakText: `moisture`, pos: `명사`, meaning: `수분, 습기`, accept: [`수분`, `습기`, `물기`, `촉촉함`], hint: `영영 풀이: the amount of liquid in something — 공기나 눈, 물체 속에 들어 있는 물기의 양.` },
+      { id: 1063, day: 109, topic: `How Snow Works`, topicKr: `How Snow Works`, word: `stick`, speakText: `stick`, pos: `동사`, meaning: `달라붙다, 달라붙는`, accept: [`달라붙는`, `달라붙다`, `붙다`, `붙이다`, `들러붙다`], hint: `영영 풀이: to attach — 다른 물체 표면에 찰싹 들러붙어 떨어지지 않는 것.` },
+      { id: 1064, day: 109, topic: `How Snow Works`, topicKr: `How Snow Works`, word: `light`, speakText: `light`, pos: `형용사`, meaning: `가벼운`, accept: [`가벼운`, `무게가적은`, `가뜬한`], hint: `영영 풀이: having little weight — 무게가 거의 나가지 않아 가벼운 상태.` },
+      { id: 1065, day: 109, topic: `How Snow Works`, topicKr: `How Snow Works`, word: `smooth`, speakText: `smooth`, pos: `형용사`, meaning: `매끄러운`, accept: [`매끄러운`, `매끈한`, `부드러운`, `고른`], hint: `영영 풀이: having no bumps — 울퉁불퉁하게 튀어나온 곳 없이 반듯하고 매끈한 표면.` }
     ];
 
     const DAY_INFO = {
@@ -3039,6 +3088,7 @@
       20: { en: `Shopping`, kr: `쇼핑` },
       21: { en: `At the Restaurant`, kr: `식당` },
       22: { en: `At the Beach`, kr: `해변` },
+      23: { en: `Special Days`, kr: `특별한 날` },
       33: { en: `Space`, kr: `우주` },
       34: { en: `Energy`, kr: `에너지` },
       35: { en: `Education`, kr: `교육` },
@@ -3054,7 +3104,8 @@
       105: { en: `Supermarket vs. Store Prices`, kr: `Supermarket vs. Store Prices`, group: `lesson`, label: `Lesson 5` },
       106: { en: `The Grand Bazaar`, kr: `The Grand Bazaar`, group: `lesson`, label: `Lesson 6` },
       107: { en: `Music and Shopping`, kr: `Music and Shopping`, group: `lesson`, label: `Lesson 7` },
-      108: { en: `Everyday Market Items in Art`, kr: `Everyday Market Items in Art`, group: `lesson`, label: `Lesson 8` }
+      108: { en: `Everyday Market Items in Art`, kr: `Everyday Market Items in Art`, group: `lesson`, label: `Lesson 8` },
+      109: { en: `How Snow Works`, kr: `How Snow Works`, group: `lesson`, label: `Lesson 9` }
     };
     const ALL_DAYS = Object.keys(DAY_INFO).map(Number);
     const DAY_GROUP_IDS = ALL_DAYS.filter(d => (DAY_INFO[d].group || `day`) === `day`);
